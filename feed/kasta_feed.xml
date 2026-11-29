@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-11-29 20:34">
+<yml_catalog date="2026-11-29 20:36">
 <shop>
 <currencies>
 <currency id="UAH" rate="1"/>
@@ -32668,6 +32668,148 @@
 <param name="Комплектація">Світшот, штани</param>
 <param name="Застібка">Блискавка</param>
 <param name="Комір">Стійка</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.9</param>
+<param name="Габарити в упаковці, см">35х30х8</param>
+</offer>
+<offer id="VS054b1368GRY4244" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>5</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1290</price>
+<old_price>1790</old_price>
+<price_promo>1190</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/054b1368_grey_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/054b1368_grey_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/054b1368_grey_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/054b1368_grey_4.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/054b1368_grey_5.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>054b1368</article>
+<name_ua>Утеплений спортивний костюм з тринитки на флісі: світшот з круглим вирізом і джогери з принтом</name_ua>
+<name_ru>Утепленный спортивный костюм из трехнитки на флисе: свитшот с круглым вырезом и джоггеры с принтом</name_ru>
+<description_ua>Повсякденний комплект на холодну погоду: тринитка з флісовим начосом зсередини зберігає тепло, а вільний крій не сковує рухів.
+
+Світшот прямий, з круглою горловиною і великим накатом-написом у студентському стилі на грудях. Джогери з резинкою на поясі і манжетами внизу, на штанині невеликий принт у тон. Під світшот легко вдягнути сорочку чи футболку з комірцем, як на фото.
+
+Тканина: тринитка на флісі.</description_ua>
+<description_ru>Повседневный комплект на холодную погоду: трехнитка с флисовым начесом изнутри сохраняет тепло, а свободный крой не сковывает движений.
+
+Свитшот прямой, с круглой горловиной и крупным накатом-надписью в студенческом стиле на груди. Джоггеры с резинкой на поясе и манжетами внизу, на штанине небольшой принт в тон. Под свитшот легко надеть рубашку или футболку с воротничком, как на фото.
+
+Ткань: трехнитка на флисе.</description_ru>
+<param name="Колір">Сірий меланж</param>
+<param name="Розмір">42-44</param>
+<param name="Склад">тринитка на флісі</param>
+<param name="Тканина">Тринитка на флісі</param>
+<param name="Комплектація">Світшот, штани</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.9</param>
+<param name="Габарити в упаковці, см">35х30х8</param>
+</offer>
+<offer id="VS054b1368GRY4648" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>5</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1290</price>
+<old_price>1790</old_price>
+<price_promo>1190</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/054b1368_grey_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/054b1368_grey_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/054b1368_grey_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/054b1368_grey_4.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/054b1368_grey_5.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>054b1368</article>
+<name_ua>Утеплений спортивний костюм з тринитки на флісі: світшот з круглим вирізом і джогери з принтом</name_ua>
+<name_ru>Утепленный спортивный костюм из трехнитки на флисе: свитшот с круглым вырезом и джоггеры с принтом</name_ru>
+<description_ua>Повсякденний комплект на холодну погоду: тринитка з флісовим начосом зсередини зберігає тепло, а вільний крій не сковує рухів.
+
+Світшот прямий, з круглою горловиною і великим накатом-написом у студентському стилі на грудях. Джогери з резинкою на поясі і манжетами внизу, на штанині невеликий принт у тон. Під світшот легко вдягнути сорочку чи футболку з комірцем, як на фото.
+
+Тканина: тринитка на флісі.</description_ua>
+<description_ru>Повседневный комплект на холодную погоду: трехнитка с флисовым начесом изнутри сохраняет тепло, а свободный крой не сковывает движений.
+
+Свитшот прямой, с круглой горловиной и крупным накатом-надписью в студенческом стиле на груди. Джоггеры с резинкой на поясе и манжетами внизу, на штанине небольшой принт в тон. Под свитшот легко надеть рубашку или футболку с воротничком, как на фото.
+
+Ткань: трехнитка на флисе.</description_ru>
+<param name="Колір">Сірий меланж</param>
+<param name="Розмір">46-48</param>
+<param name="Склад">тринитка на флісі</param>
+<param name="Тканина">Тринитка на флісі</param>
+<param name="Комплектація">Світшот, штани</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.9</param>
+<param name="Габарити в упаковці, см">35х30х8</param>
+</offer>
+<offer id="VS054b1368NVY4244" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>5</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1290</price>
+<old_price>1790</old_price>
+<price_promo>1190</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/054b1368_navy_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/054b1368_navy_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/054b1368_navy_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/054b1368_navy_4.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/054b1368_navy_5.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/054b1368_navy_6.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>054b1368</article>
+<name_ua>Утеплений спортивний костюм з тринитки на флісі: світшот з круглим вирізом і джогери з принтом</name_ua>
+<name_ru>Утепленный спортивный костюм из трехнитки на флисе: свитшот с круглым вырезом и джоггеры с принтом</name_ru>
+<description_ua>Повсякденний комплект на холодну погоду: тринитка з флісовим начосом зсередини зберігає тепло, а вільний крій не сковує рухів.
+
+Світшот прямий, з круглою горловиною і великим накатом-написом у студентському стилі на грудях. Джогери з резинкою на поясі і манжетами внизу, на штанині невеликий принт у тон. Під світшот легко вдягнути сорочку чи футболку з комірцем, як на фото.
+
+Тканина: тринитка на флісі.</description_ua>
+<description_ru>Повседневный комплект на холодную погоду: трехнитка с флисовым начесом изнутри сохраняет тепло, а свободный крой не сковывает движений.
+
+Свитшот прямой, с круглой горловиной и крупным накатом-надписью в студенческом стиле на груди. Джоггеры с резинкой на поясе и манжетами внизу, на штанине небольшой принт в тон. Под свитшот легко надеть рубашку или футболку с воротничком, как на фото.
+
+Ткань: трехнитка на флисе.</description_ru>
+<param name="Колір">Темно-синій</param>
+<param name="Розмір">42-44</param>
+<param name="Склад">тринитка на флісі</param>
+<param name="Тканина">Тринитка на флісі</param>
+<param name="Комплектація">Світшот, штани</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.9</param>
+<param name="Габарити в упаковці, см">35х30х8</param>
+</offer>
+<offer id="VS054b1368NVY4648" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>5</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1290</price>
+<old_price>1790</old_price>
+<price_promo>1190</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/054b1368_navy_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/054b1368_navy_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/054b1368_navy_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/054b1368_navy_4.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/054b1368_navy_5.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/054b1368_navy_6.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>054b1368</article>
+<name_ua>Утеплений спортивний костюм з тринитки на флісі: світшот з круглим вирізом і джогери з принтом</name_ua>
+<name_ru>Утепленный спортивный костюм из трехнитки на флисе: свитшот с круглым вырезом и джоггеры с принтом</name_ru>
+<description_ua>Повсякденний комплект на холодну погоду: тринитка з флісовим начосом зсередини зберігає тепло, а вільний крій не сковує рухів.
+
+Світшот прямий, з круглою горловиною і великим накатом-написом у студентському стилі на грудях. Джогери з резинкою на поясі і манжетами внизу, на штанині невеликий принт у тон. Під світшот легко вдягнути сорочку чи футболку з комірцем, як на фото.
+
+Тканина: тринитка на флісі.</description_ua>
+<description_ru>Повседневный комплект на холодную погоду: трехнитка с флисовым начесом изнутри сохраняет тепло, а свободный крой не сковывает движений.
+
+Свитшот прямой, с круглой горловиной и крупным накатом-надписью в студенческом стиле на груди. Джоггеры с резинкой на поясе и манжетами внизу, на штанине небольшой принт в тон. Под свитшот легко надеть рубашку или футболку с воротничком, как на фото.
+
+Ткань: трехнитка на флисе.</description_ru>
+<param name="Колір">Темно-синій</param>
+<param name="Розмір">46-48</param>
+<param name="Склад">тринитка на флісі</param>
+<param name="Тканина">Тринитка на флісі</param>
+<param name="Комплектація">Світшот, штани</param>
 <param name="Країна виробництва">Україна</param>
 <param name="Вага в упаковці, кг">0.9</param>
 <param name="Габарити в упаковці, см">35х30х8</param>
