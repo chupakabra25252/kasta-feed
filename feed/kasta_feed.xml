@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-01 11:06">
+<yml_catalog date="2026-12-01 11:12">
 <shop>
 <currencies>
 <currency id="UAH" rate="1"/>
@@ -35608,6 +35608,102 @@
 <param name="Посадка">Висока</param>
 <param name="Країна виробництва">Україна</param>
 <param name="Вага в упаковці, кг">0.9</param>
+<param name="Габарити в упаковці, см">35х30х10</param>
+</offer>
+<offer id="VS195GRY4248" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>4</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1060</price>
+<old_price>1560</old_price>
+<price_promo>960</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/195_grey_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/195_grey_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/195_grey_3.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>195</article>
+<name_ua>Тепле худі тедді з капюшоном і кишенею-кенгуру</name_ua>
+<name_ru>Теплое худи тедди с капюшоном и карманом-кенгуру</name_ru>
+<description_ua>Хутро тедді м'яке і пухнасте, приємне до тіла — у такому худі хочеться провести весь холодний день.
+
+Модель з капюшоном на довгих контрастних шнурках, спереду велика кишеня-кенгуру, рукави довгі. Розмір універсальний, 42-48: худі сідає вільно, без прилягання. Поєднується з джинсами, джогерами чи лосинами, зручне і вдома, і на прогулянці осінню.
+
+Тканина: хутро тедді.</description_ua>
+<description_ru>Мех тедди мягкий и пушистый, приятный к телу — в таком худи хочется провести весь холодный день.
+
+Модель с капюшоном на длинных контрастных шнурках, спереди большой карман-кенгуру, рукава длинные. Размер универсальный, 42-48: худи садится свободно, без прилегания. Сочетается с джинсами, джоггерами или лосинами, удобно и дома, и на прогулке осенью.
+
+Ткань: мех тедди.</description_ru>
+<param name="Колір">Сірий</param>
+<param name="Розмір">42-48</param>
+<param name="Склад">хутро тедді</param>
+<param name="Тканина">Хутро тедді</param>
+<param name="Рукав">Довгий</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.7</param>
+<param name="Габарити в упаковці, см">35х30х10</param>
+</offer>
+<offer id="VS195BLK4248" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>4</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1060</price>
+<old_price>1560</old_price>
+<price_promo>960</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/195_black_1.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>195</article>
+<name_ua>Тепле худі тедді з капюшоном і кишенею-кенгуру</name_ua>
+<name_ru>Теплое худи тедди с капюшоном и карманом-кенгуру</name_ru>
+<description_ua>Хутро тедді м'яке і пухнасте, приємне до тіла — у такому худі хочеться провести весь холодний день.
+
+Модель з капюшоном на довгих контрастних шнурках, спереду велика кишеня-кенгуру, рукави довгі. Розмір універсальний, 42-48: худі сідає вільно, без прилягання. Поєднується з джинсами, джогерами чи лосинами, зручне і вдома, і на прогулянці осінню.
+
+Тканина: хутро тедді.</description_ua>
+<description_ru>Мех тедди мягкий и пушистый, приятный к телу — в таком худи хочется провести весь холодный день.
+
+Модель с капюшоном на длинных контрастных шнурках, спереди большой карман-кенгуру, рукава длинные. Размер универсальный, 42-48: худи садится свободно, без прилегания. Сочетается с джинсами, джоггерами или лосинами, удобно и дома, и на прогулке осенью.
+
+Ткань: мех тедди.</description_ru>
+<param name="Колір">Чорний</param>
+<param name="Розмір">42-48</param>
+<param name="Склад">хутро тедді</param>
+<param name="Тканина">Хутро тедді</param>
+<param name="Рукав">Довгий</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.7</param>
+<param name="Габарити в упаковці, см">35х30х10</param>
+</offer>
+<offer id="VS195MLK4248" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>4</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1060</price>
+<old_price>1560</old_price>
+<price_promo>960</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/195_milk_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/195_milk_2.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>195</article>
+<name_ua>Тепле худі тедді з капюшоном і кишенею-кенгуру</name_ua>
+<name_ru>Теплое худи тедди с капюшоном и карманом-кенгуру</name_ru>
+<description_ua>Хутро тедді м'яке і пухнасте, приємне до тіла — у такому худі хочеться провести весь холодний день.
+
+Модель з капюшоном на довгих контрастних шнурках, спереду велика кишеня-кенгуру, рукави довгі. Розмір універсальний, 42-48: худі сідає вільно, без прилягання. Поєднується з джинсами, джогерами чи лосинами, зручне і вдома, і на прогулянці осінню.
+
+Тканина: хутро тедді.</description_ua>
+<description_ru>Мех тедди мягкий и пушистый, приятный к телу — в таком худи хочется провести весь холодный день.
+
+Модель с капюшоном на длинных контрастных шнурках, спереди большой карман-кенгуру, рукава длинные. Размер универсальный, 42-48: худи садится свободно, без прилегания. Сочетается с джинсами, джоггерами или лосинами, удобно и дома, и на прогулке осенью.
+
+Ткань: мех тедди.</description_ru>
+<param name="Колір">Молочний</param>
+<param name="Розмір">42-48</param>
+<param name="Склад">хутро тедді</param>
+<param name="Тканина">Хутро тедді</param>
+<param name="Рукав">Довгий</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.7</param>
 <param name="Габарити в упаковці, см">35х30х10</param>
 </offer>
 </offers>
