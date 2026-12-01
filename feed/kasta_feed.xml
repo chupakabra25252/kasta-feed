@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-01 11:41">
+<yml_catalog date="2026-12-01 11:44">
 <shop>
 <currencies>
 <currency id="UAH" rate="1"/>
@@ -35987,6 +35987,170 @@
 <param name="Країна виробництва">Україна</param>
 <param name="Вага в упаковці, кг">1.0</param>
 <param name="Габарити в упаковці, см">35х30х8</param>
+</offer>
+<offer id="VS349BEG4244" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>7</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1610</price>
+<old_price>2110</old_price>
+<price_promo>1510</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/349_beige_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/349_beige_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/349_beige_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/349_beige_4.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/349_beige_5.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/349_beige_6.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>349</article>
+<name_ua>Тепла махрова піжама трійка: топ, кофта з капюшоном і штани на резинці</name_ua>
+<name_ru>Теплая махровая пижама тройка: топ, кофта с капюшоном и брюки на резинке</name_ru>
+<description_ua>Три речі в одному комплекті на зимові вечори вдома: короткий топ, кофта з капюшоном і довгі штани.
+
+Турецька махра пухнаста з обох боків, тож піжама м'яка і зовні, і до тіла. Топ без рукавів, на широких бретелях, низ зібраний на резинку. Кофта вільна, з довгим рукавом, її зручно накинути поверх. Штани прямі, з широкою резинкою на талії та манжетами внизу. Гарний варіант і для себе, і в подарунок.
+
+Розміри: 42-44, 46-48.
+
+Тканина: двостороння махра.</description_ua>
+<description_ru>Три вещи в одном комплекте на зимние вечера дома: короткий топ, кофта с капюшоном и длинные брюки.
+
+Турецкая махра пушистая с обеих сторон, поэтому пижама мягкая и снаружи, и к телу. Топ без рукавов, на широких бретелях, низ собран на резинку. Кофта свободная, с длинным рукавом, ее удобно накинуть сверху. Брюки прямые, с широкой резинкой на талии и манжетами внизу. Хороший вариант и для себя, и в подарок.
+
+Размеры: 42-44, 46-48.
+
+Ткань: двусторонняя махра.</description_ru>
+<param name="Колір">Бежевий</param>
+<param name="Розмір">42-44</param>
+<param name="Склад">махра</param>
+<param name="Тканина">Махра</param>
+<param name="Країна виробництва тканини">Туреччина</param>
+<param name="Комплектація">Топ, кофта, штани</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">1.0</param>
+<param name="Габарити в упаковці, см">35х30х12</param>
+</offer>
+<offer id="VS349BEG4648" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>7</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1610</price>
+<old_price>2110</old_price>
+<price_promo>1510</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/349_beige_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/349_beige_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/349_beige_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/349_beige_4.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/349_beige_5.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/349_beige_6.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>349</article>
+<name_ua>Тепла махрова піжама трійка: топ, кофта з капюшоном і штани на резинці</name_ua>
+<name_ru>Теплая махровая пижама тройка: топ, кофта с капюшоном и брюки на резинке</name_ru>
+<description_ua>Три речі в одному комплекті на зимові вечори вдома: короткий топ, кофта з капюшоном і довгі штани.
+
+Турецька махра пухнаста з обох боків, тож піжама м'яка і зовні, і до тіла. Топ без рукавів, на широких бретелях, низ зібраний на резинку. Кофта вільна, з довгим рукавом, її зручно накинути поверх. Штани прямі, з широкою резинкою на талії та манжетами внизу. Гарний варіант і для себе, і в подарунок.
+
+Розміри: 42-44, 46-48.
+
+Тканина: двостороння махра.</description_ua>
+<description_ru>Три вещи в одном комплекте на зимние вечера дома: короткий топ, кофта с капюшоном и длинные брюки.
+
+Турецкая махра пушистая с обеих сторон, поэтому пижама мягкая и снаружи, и к телу. Топ без рукавов, на широких бретелях, низ собран на резинку. Кофта свободная, с длинным рукавом, ее удобно накинуть сверху. Брюки прямые, с широкой резинкой на талии и манжетами внизу. Хороший вариант и для себя, и в подарок.
+
+Размеры: 42-44, 46-48.
+
+Ткань: двусторонняя махра.</description_ru>
+<param name="Колір">Бежевий</param>
+<param name="Розмір">46-48</param>
+<param name="Склад">махра</param>
+<param name="Тканина">Махра</param>
+<param name="Країна виробництва тканини">Туреччина</param>
+<param name="Комплектація">Топ, кофта, штани</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">1.0</param>
+<param name="Габарити в упаковці, см">35х30х12</param>
+</offer>
+<offer id="VS349MLK4244" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>7</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1610</price>
+<old_price>2110</old_price>
+<price_promo>1510</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/349_milk_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/349_milk_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/349_milk_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/349_milk_4.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/349_milk_5.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/349_milk_6.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>349</article>
+<name_ua>Тепла махрова піжама трійка: топ, кофта з капюшоном і штани на резинці</name_ua>
+<name_ru>Теплая махровая пижама тройка: топ, кофта с капюшоном и брюки на резинке</name_ru>
+<description_ua>Три речі в одному комплекті на зимові вечори вдома: короткий топ, кофта з капюшоном і довгі штани.
+
+Турецька махра пухнаста з обох боків, тож піжама м'яка і зовні, і до тіла. Топ без рукавів, на широких бретелях, низ зібраний на резинку. Кофта вільна, з довгим рукавом, її зручно накинути поверх. Штани прямі, з широкою резинкою на талії та манжетами внизу. Гарний варіант і для себе, і в подарунок.
+
+Розміри: 42-44, 46-48.
+
+Тканина: двостороння махра.</description_ua>
+<description_ru>Три вещи в одном комплекте на зимние вечера дома: короткий топ, кофта с капюшоном и длинные брюки.
+
+Турецкая махра пушистая с обеих сторон, поэтому пижама мягкая и снаружи, и к телу. Топ без рукавов, на широких бретелях, низ собран на резинку. Кофта свободная, с длинным рукавом, ее удобно накинуть сверху. Брюки прямые, с широкой резинкой на талии и манжетами внизу. Хороший вариант и для себя, и в подарок.
+
+Размеры: 42-44, 46-48.
+
+Ткань: двусторонняя махра.</description_ru>
+<param name="Колір">Молочний</param>
+<param name="Розмір">42-44</param>
+<param name="Склад">махра</param>
+<param name="Тканина">Махра</param>
+<param name="Країна виробництва тканини">Туреччина</param>
+<param name="Комплектація">Топ, кофта, штани</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">1.0</param>
+<param name="Габарити в упаковці, см">35х30х12</param>
+</offer>
+<offer id="VS349MLK4648" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>7</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1610</price>
+<old_price>2110</old_price>
+<price_promo>1510</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/349_milk_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/349_milk_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/349_milk_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/349_milk_4.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/349_milk_5.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/349_milk_6.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>349</article>
+<name_ua>Тепла махрова піжама трійка: топ, кофта з капюшоном і штани на резинці</name_ua>
+<name_ru>Теплая махровая пижама тройка: топ, кофта с капюшоном и брюки на резинке</name_ru>
+<description_ua>Три речі в одному комплекті на зимові вечори вдома: короткий топ, кофта з капюшоном і довгі штани.
+
+Турецька махра пухнаста з обох боків, тож піжама м'яка і зовні, і до тіла. Топ без рукавів, на широких бретелях, низ зібраний на резинку. Кофта вільна, з довгим рукавом, її зручно накинути поверх. Штани прямі, з широкою резинкою на талії та манжетами внизу. Гарний варіант і для себе, і в подарунок.
+
+Розміри: 42-44, 46-48.
+
+Тканина: двостороння махра.</description_ua>
+<description_ru>Три вещи в одном комплекте на зимние вечера дома: короткий топ, кофта с капюшоном и длинные брюки.
+
+Турецкая махра пушистая с обеих сторон, поэтому пижама мягкая и снаружи, и к телу. Топ без рукавов, на широких бретелях, низ собран на резинку. Кофта свободная, с длинным рукавом, ее удобно накинуть сверху. Брюки прямые, с широкой резинкой на талии и манжетами внизу. Хороший вариант и для себя, и в подарок.
+
+Размеры: 42-44, 46-48.
+
+Ткань: двусторонняя махра.</description_ru>
+<param name="Колір">Молочний</param>
+<param name="Розмір">46-48</param>
+<param name="Склад">махра</param>
+<param name="Тканина">Махра</param>
+<param name="Країна виробництва тканини">Туреччина</param>
+<param name="Комплектація">Топ, кофта, штани</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">1.0</param>
+<param name="Габарити в упаковці, см">35х30х12</param>
 </offer>
 </offers>
 </shop>
