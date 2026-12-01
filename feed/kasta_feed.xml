@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-01 12:07">
+<yml_catalog date="2026-12-01 12:10">
 <shop>
 <currencies>
 <currency id="UAH" rate="1"/>
@@ -36744,6 +36744,228 @@
 
 Ткань: велюр.</description_ru>
 <param name="Колір">Чорний</param>
+<param name="Розмір">134-140</param>
+<param name="Склад">велюр</param>
+<param name="Тканина">Велюр</param>
+<param name="Комплектація">Кофта, штани</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.4</param>
+<param name="Габарити в упаковці, см">30х25х5</param>
+</offer>
+<offer id="VS2283CWHT116122" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>61</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>900</price>
+<old_price>1400</old_price>
+<price_promo>800</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/2283C_white_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/2283C_white_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/2283C_white_3.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>2283C</article>
+<name_ua>Дитяча велюрова піжама для дівчинки в рожеві сердечка: кофта і довгі штани</name_ua>
+<name_ru>Детская велюровая пижама для девочки в розовые сердечки: кофта и длинные брюки</name_ru>
+<description_ua>Біла піжама в яскраві рожеві сердечка для маленької модниці: у ній приємно і засинати, і снідати у вихідний.
+
+Кофта прямого крою з довгим рукавом і круглою горловиною, штани довгі. Велюр м'який і ніжний на дотик. На сердечках є напис.
+
+Розміри на зріст: 116-122 см, 128-134 см, 134-140 см.
+
+Тканина: велюр.</description_ua>
+<description_ru>Белая пижама в яркие розовые сердечки для маленькой модницы: в ней приятно и засыпать, и завтракать в выходной.
+
+Кофта прямого кроя с длинным рукавом и круглой горловиной, брюки длинные. Велюр мягкий и нежный на ощупь. На сердечках есть надпись.
+
+Размеры на рост: 116-122 см, 128-134 см, 134-140 см.
+
+Ткань: велюр.</description_ru>
+<param name="Колір">Білий</param>
+<param name="Розмір">116-122</param>
+<param name="Склад">велюр</param>
+<param name="Тканина">Велюр</param>
+<param name="Комплектація">Кофта, штани</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.4</param>
+<param name="Габарити в упаковці, см">30х25х5</param>
+</offer>
+<offer id="VS2283CWHT128134" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>61</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>900</price>
+<old_price>1400</old_price>
+<price_promo>800</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/2283C_white_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/2283C_white_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/2283C_white_3.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>2283C</article>
+<name_ua>Дитяча велюрова піжама для дівчинки в рожеві сердечка: кофта і довгі штани</name_ua>
+<name_ru>Детская велюровая пижама для девочки в розовые сердечки: кофта и длинные брюки</name_ru>
+<description_ua>Біла піжама в яскраві рожеві сердечка для маленької модниці: у ній приємно і засинати, і снідати у вихідний.
+
+Кофта прямого крою з довгим рукавом і круглою горловиною, штани довгі. Велюр м'який і ніжний на дотик. На сердечках є напис.
+
+Розміри на зріст: 116-122 см, 128-134 см, 134-140 см.
+
+Тканина: велюр.</description_ua>
+<description_ru>Белая пижама в яркие розовые сердечки для маленькой модницы: в ней приятно и засыпать, и завтракать в выходной.
+
+Кофта прямого кроя с длинным рукавом и круглой горловиной, брюки длинные. Велюр мягкий и нежный на ощупь. На сердечках есть надпись.
+
+Размеры на рост: 116-122 см, 128-134 см, 134-140 см.
+
+Ткань: велюр.</description_ru>
+<param name="Колір">Білий</param>
+<param name="Розмір">128-134</param>
+<param name="Склад">велюр</param>
+<param name="Тканина">Велюр</param>
+<param name="Комплектація">Кофта, штани</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.4</param>
+<param name="Габарити в упаковці, см">30х25х5</param>
+</offer>
+<offer id="VS2283CWHT134140" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>61</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>900</price>
+<old_price>1400</old_price>
+<price_promo>800</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/2283C_white_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/2283C_white_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/2283C_white_3.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>2283C</article>
+<name_ua>Дитяча велюрова піжама для дівчинки в рожеві сердечка: кофта і довгі штани</name_ua>
+<name_ru>Детская велюровая пижама для девочки в розовые сердечки: кофта и длинные брюки</name_ru>
+<description_ua>Біла піжама в яскраві рожеві сердечка для маленької модниці: у ній приємно і засинати, і снідати у вихідний.
+
+Кофта прямого крою з довгим рукавом і круглою горловиною, штани довгі. Велюр м'який і ніжний на дотик. На сердечках є напис.
+
+Розміри на зріст: 116-122 см, 128-134 см, 134-140 см.
+
+Тканина: велюр.</description_ua>
+<description_ru>Белая пижама в яркие розовые сердечки для маленькой модницы: в ней приятно и засыпать, и завтракать в выходной.
+
+Кофта прямого кроя с длинным рукавом и круглой горловиной, брюки длинные. Велюр мягкий и нежный на ощупь. На сердечках есть надпись.
+
+Размеры на рост: 116-122 см, 128-134 см, 134-140 см.
+
+Ткань: велюр.</description_ru>
+<param name="Колір">Білий</param>
+<param name="Розмір">134-140</param>
+<param name="Склад">велюр</param>
+<param name="Тканина">Велюр</param>
+<param name="Комплектація">Кофта, штани</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.4</param>
+<param name="Габарити в упаковці, см">30х25х5</param>
+</offer>
+<offer id="VS2283STWHT116122" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>61</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>900</price>
+<old_price>1400</old_price>
+<price_promo>800</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/2283ST_white_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/2283ST_white_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/2283ST_white_3.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>2283ST</article>
+<name_ua>Дитяча піжама з велюру для дівчинки з яскравим мультяшним принтом: кофта і штани</name_ua>
+<name_ru>Детская пижама из велюра для девочки с ярким мультяшным принтом: кофта и брюки</name_ru>
+<description_ua>Веселий мультяшний малюнок на світлому фоні робить цю піжаму улюбленою для затишних вечорів удома.
+
+Комплект складається з кофти з довгим рукавом і довгих штанів, обидві речі в одному принті. М'який велюр приємний до тіла, рухам ніщо не заважає.
+
+Розміри на зріст: 116-122 см, 128-134 см, 134-140 см.
+
+Тканина: велюр.</description_ua>
+<description_ru>Веселый мультяшный рисунок на светлом фоне делает эту пижаму любимой для уютных вечеров дома.
+
+Комплект состоит из кофты с длинным рукавом и длинных брюк, обе вещи в одном принте. Мягкий велюр приятен к телу, движениям ничто не мешает.
+
+Размеры на рост: 116-122 см, 128-134 см, 134-140 см.
+
+Ткань: велюр.</description_ru>
+<param name="Колір">Білий</param>
+<param name="Розмір">116-122</param>
+<param name="Склад">велюр</param>
+<param name="Тканина">Велюр</param>
+<param name="Комплектація">Кофта, штани</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.4</param>
+<param name="Габарити в упаковці, см">30х25х5</param>
+</offer>
+<offer id="VS2283STWHT128134" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>61</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>900</price>
+<old_price>1400</old_price>
+<price_promo>800</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/2283ST_white_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/2283ST_white_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/2283ST_white_3.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>2283ST</article>
+<name_ua>Дитяча піжама з велюру для дівчинки з яскравим мультяшним принтом: кофта і штани</name_ua>
+<name_ru>Детская пижама из велюра для девочки с ярким мультяшным принтом: кофта и брюки</name_ru>
+<description_ua>Веселий мультяшний малюнок на світлому фоні робить цю піжаму улюбленою для затишних вечорів удома.
+
+Комплект складається з кофти з довгим рукавом і довгих штанів, обидві речі в одному принті. М'який велюр приємний до тіла, рухам ніщо не заважає.
+
+Розміри на зріст: 116-122 см, 128-134 см, 134-140 см.
+
+Тканина: велюр.</description_ua>
+<description_ru>Веселый мультяшный рисунок на светлом фоне делает эту пижаму любимой для уютных вечеров дома.
+
+Комплект состоит из кофты с длинным рукавом и длинных брюк, обе вещи в одном принте. Мягкий велюр приятен к телу, движениям ничто не мешает.
+
+Размеры на рост: 116-122 см, 128-134 см, 134-140 см.
+
+Ткань: велюр.</description_ru>
+<param name="Колір">Білий</param>
+<param name="Розмір">128-134</param>
+<param name="Склад">велюр</param>
+<param name="Тканина">Велюр</param>
+<param name="Комплектація">Кофта, штани</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.4</param>
+<param name="Габарити в упаковці, см">30х25х5</param>
+</offer>
+<offer id="VS2283STWHT134140" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>61</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>900</price>
+<old_price>1400</old_price>
+<price_promo>800</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/2283ST_white_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/2283ST_white_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/2283ST_white_3.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>2283ST</article>
+<name_ua>Дитяча піжама з велюру для дівчинки з яскравим мультяшним принтом: кофта і штани</name_ua>
+<name_ru>Детская пижама из велюра для девочки с ярким мультяшным принтом: кофта и брюки</name_ru>
+<description_ua>Веселий мультяшний малюнок на світлому фоні робить цю піжаму улюбленою для затишних вечорів удома.
+
+Комплект складається з кофти з довгим рукавом і довгих штанів, обидві речі в одному принті. М'який велюр приємний до тіла, рухам ніщо не заважає.
+
+Розміри на зріст: 116-122 см, 128-134 см, 134-140 см.
+
+Тканина: велюр.</description_ua>
+<description_ru>Веселый мультяшный рисунок на светлом фоне делает эту пижаму любимой для уютных вечеров дома.
+
+Комплект состоит из кофты с длинным рукавом и длинных брюк, обе вещи в одном принте. Мягкий велюр приятен к телу, движениям ничто не мешает.
+
+Размеры на рост: 116-122 см, 128-134 см, 134-140 см.
+
+Ткань: велюр.</description_ru>
+<param name="Колір">Білий</param>
 <param name="Розмір">134-140</param>
 <param name="Склад">велюр</param>
 <param name="Тканина">Велюр</param>
