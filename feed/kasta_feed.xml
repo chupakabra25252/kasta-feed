@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-01 13:00">
+<yml_catalog date="2026-12-04 14:58">
 <shop>
 <currencies>
 <currency id="UAH" rate="1"/>
@@ -38605,6 +38605,162 @@
 <param name="Країна виробництва">Україна</param>
 <param name="Вага в упаковці, кг">0.6</param>
 <param name="Габарити в упаковці, см">30х25х8</param>
+</offer>
+<offer id="VS0609PNK4244" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>7</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1480</price>
+<old_price>1980</old_price>
+<price_promo>1380</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0609_pink_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0609_pink_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0609_pink_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0609_pink_4.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0609_pink_5.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>0609</article>
+<name_ua>Плюшева піжама з рельєфним візерунком: сорочка на ґудзиках і штани</name_ua>
+<name_ru>Плюшевая пижама с рельефным узором: рубашка на пуговицах и брюки</name_ru>
+<description_ua>Класичний піжамний крій, але з теплого плюшу: такий комплект гріє в прохолодній квартирі й приємно торкається шкіри.
+
+Сорочка застібається на ґудзики, має відкладний комір і кишеню на грудях. Штани вільні, тримаються на м'якій резинці й не тиснуть на талії. По всьому полотну йде об'ємний тиснений візерунок, тож піжама виглядає охайно навіть без прасування.
+
+Розміри: 42-44, 46-48.
+
+Тканина: плюш.</description_ua>
+<description_ru>Классический пижамный крой, но из теплого плюша: такой комплект греет в прохладной квартире и приятно касается кожи.
+
+Рубашка застегивается на пуговицы, у нее отложной воротник и карман на груди. Брюки свободные, держатся на мягкой резинке и не давят на талии. По всему полотну идет объемный тисненый узор, поэтому пижама выглядит аккуратно даже без глажки.
+
+Размеры: 42-44, 46-48.
+
+Ткань: плюш.</description_ru>
+<param name="Колір">Рожевий</param>
+<param name="Розмір">42-44</param>
+<param name="Склад">плюш</param>
+<param name="Тканина">Плюш</param>
+<param name="Комплектація">Сорочка, штани</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.8</param>
+<param name="Габарити в упаковці, см">35х30х10</param>
+</offer>
+<offer id="VS0609PNK4648" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>7</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1480</price>
+<old_price>1980</old_price>
+<price_promo>1380</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0609_pink_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0609_pink_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0609_pink_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0609_pink_4.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0609_pink_5.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>0609</article>
+<name_ua>Плюшева піжама з рельєфним візерунком: сорочка на ґудзиках і штани</name_ua>
+<name_ru>Плюшевая пижама с рельефным узором: рубашка на пуговицах и брюки</name_ru>
+<description_ua>Класичний піжамний крій, але з теплого плюшу: такий комплект гріє в прохолодній квартирі й приємно торкається шкіри.
+
+Сорочка застібається на ґудзики, має відкладний комір і кишеню на грудях. Штани вільні, тримаються на м'якій резинці й не тиснуть на талії. По всьому полотну йде об'ємний тиснений візерунок, тож піжама виглядає охайно навіть без прасування.
+
+Розміри: 42-44, 46-48.
+
+Тканина: плюш.</description_ua>
+<description_ru>Классический пижамный крой, но из теплого плюша: такой комплект греет в прохладной квартире и приятно касается кожи.
+
+Рубашка застегивается на пуговицы, у нее отложной воротник и карман на груди. Брюки свободные, держатся на мягкой резинке и не давят на талии. По всему полотну идет объемный тисненый узор, поэтому пижама выглядит аккуратно даже без глажки.
+
+Размеры: 42-44, 46-48.
+
+Ткань: плюш.</description_ru>
+<param name="Колір">Рожевий</param>
+<param name="Розмір">46-48</param>
+<param name="Склад">плюш</param>
+<param name="Тканина">Плюш</param>
+<param name="Комплектація">Сорочка, штани</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.8</param>
+<param name="Габарити в упаковці, см">35х30х10</param>
+</offer>
+<offer id="VS0609WHT4244" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>7</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1480</price>
+<old_price>1980</old_price>
+<price_promo>1380</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0609_white_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0609_white_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0609_white_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0609_white_4.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0609_white_5.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>0609</article>
+<name_ua>Плюшева піжама з рельєфним візерунком: сорочка на ґудзиках і штани</name_ua>
+<name_ru>Плюшевая пижама с рельефным узором: рубашка на пуговицах и брюки</name_ru>
+<description_ua>Класичний піжамний крій, але з теплого плюшу: такий комплект гріє в прохолодній квартирі й приємно торкається шкіри.
+
+Сорочка застібається на ґудзики, має відкладний комір і кишеню на грудях. Штани вільні, тримаються на м'якій резинці й не тиснуть на талії. По всьому полотну йде об'ємний тиснений візерунок, тож піжама виглядає охайно навіть без прасування.
+
+Розміри: 42-44, 46-48.
+
+Тканина: плюш.</description_ua>
+<description_ru>Классический пижамный крой, но из теплого плюша: такой комплект греет в прохладной квартире и приятно касается кожи.
+
+Рубашка застегивается на пуговицы, у нее отложной воротник и карман на груди. Брюки свободные, держатся на мягкой резинке и не давят на талии. По всему полотну идет объемный тисненый узор, поэтому пижама выглядит аккуратно даже без глажки.
+
+Размеры: 42-44, 46-48.
+
+Ткань: плюш.</description_ru>
+<param name="Колір">Білий</param>
+<param name="Розмір">42-44</param>
+<param name="Склад">плюш</param>
+<param name="Тканина">Плюш</param>
+<param name="Комплектація">Сорочка, штани</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.8</param>
+<param name="Габарити в упаковці, см">35х30х10</param>
+</offer>
+<offer id="VS0609WHT4648" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>7</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1480</price>
+<old_price>1980</old_price>
+<price_promo>1380</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0609_white_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0609_white_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0609_white_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0609_white_4.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0609_white_5.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>0609</article>
+<name_ua>Плюшева піжама з рельєфним візерунком: сорочка на ґудзиках і штани</name_ua>
+<name_ru>Плюшевая пижама с рельефным узором: рубашка на пуговицах и брюки</name_ru>
+<description_ua>Класичний піжамний крій, але з теплого плюшу: такий комплект гріє в прохолодній квартирі й приємно торкається шкіри.
+
+Сорочка застібається на ґудзики, має відкладний комір і кишеню на грудях. Штани вільні, тримаються на м'якій резинці й не тиснуть на талії. По всьому полотну йде об'ємний тиснений візерунок, тож піжама виглядає охайно навіть без прасування.
+
+Розміри: 42-44, 46-48.
+
+Тканина: плюш.</description_ua>
+<description_ru>Классический пижамный крой, но из теплого плюша: такой комплект греет в прохладной квартире и приятно касается кожи.
+
+Рубашка застегивается на пуговицы, у нее отложной воротник и карман на груди. Брюки свободные, держатся на мягкой резинке и не давят на талии. По всему полотну идет объемный тисненый узор, поэтому пижама выглядит аккуратно даже без глажки.
+
+Размеры: 42-44, 46-48.
+
+Ткань: плюш.</description_ru>
+<param name="Колір">Білий</param>
+<param name="Розмір">46-48</param>
+<param name="Склад">плюш</param>
+<param name="Тканина">Плюш</param>
+<param name="Комплектація">Сорочка, штани</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.8</param>
+<param name="Габарити в упаковці, см">35х30х10</param>
 </offer>
 </offers>
 </shop>
