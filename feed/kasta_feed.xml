@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-04 15:58">
+<yml_catalog date="2026-12-04 16:14">
 <shop>
 <currencies>
 <currency id="UAH" rate="1"/>
@@ -39945,6 +39945,338 @@
 <param name="Країна виробництва">Україна</param>
 <param name="Вага в упаковці, кг">0.8</param>
 <param name="Габарити в упаковці, см">35х30х10</param>
+</offer>
+<offer id="VS050GRF4244" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>5</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1420</price>
+<old_price>1920</old_price>
+<price_promo>1320</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/050_graphite_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/050_graphite_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/050_graphite_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/050_graphite_4.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/050_graphite_5.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/050_graphite_6.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>050</article>
+<name_ua>Флісовий спортивний костюм: вкорочена кофта на блискавці з коміром-стійкою і джогери</name_ua>
+<name_ru>Флисовый спортивный костюм: укороченная кофта на молнии с воротником-стойкой и джоггеры</name_ru>
+<description_ua>Двосторонній фліс м'який і зсередини, і зовні, тому костюм легко носити на голе тіло чи поверх топу.
+
+Кофта вкорочена й об'ємна, з опущеною лінією плеча. Застібається на блискавку до самого верху, високий комір-стійка закриває шию від вітру. Є кишені, рукави на манжетах, низ можна підтягнути шнурком. Штани-джогери з високою посадкою, широкою резинкою на поясі та манжетами внизу. Підходить для прогулянок, дороги й теплих вихідних удома.
+
+Розміри: 42-44, 46-48.
+
+Тканина: двосторонній фліс.</description_ua>
+<description_ru>Двусторонний флис мягкий и изнутри, и снаружи, поэтому костюм легко носить на голое тело или поверх топа.
+
+Кофта укороченная и объемная, со спущенной линией плеча. Застегивается на молнию до самого верха, высокий воротник-стойка закрывает шею от ветра. Есть карманы, рукава на манжетах, низ можно подтянуть шнурком. Брюки-джоггеры с высокой посадкой, широкой резинкой на поясе и манжетами внизу. Подходит для прогулок, дороги и теплых выходных дома.
+
+Размеры: 42-44, 46-48.
+
+Ткань: двусторонний флис.</description_ru>
+<param name="Колір">Графітовий</param>
+<param name="Розмір">42-44</param>
+<param name="Склад">двосторонній фліс</param>
+<param name="Тканина">Фліс</param>
+<param name="Комплектація">Кофта, штани</param>
+<param name="Застібка">Блискавка</param>
+<param name="Комір">Стійка</param>
+<param name="Посадка">Висока</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.9</param>
+<param name="Габарити в упаковці, см">35х30х8</param>
+</offer>
+<offer id="VS050GRF4648" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>5</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1420</price>
+<old_price>1920</old_price>
+<price_promo>1320</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/050_graphite_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/050_graphite_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/050_graphite_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/050_graphite_4.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/050_graphite_5.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/050_graphite_6.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>050</article>
+<name_ua>Флісовий спортивний костюм: вкорочена кофта на блискавці з коміром-стійкою і джогери</name_ua>
+<name_ru>Флисовый спортивный костюм: укороченная кофта на молнии с воротником-стойкой и джоггеры</name_ru>
+<description_ua>Двосторонній фліс м'який і зсередини, і зовні, тому костюм легко носити на голе тіло чи поверх топу.
+
+Кофта вкорочена й об'ємна, з опущеною лінією плеча. Застібається на блискавку до самого верху, високий комір-стійка закриває шию від вітру. Є кишені, рукави на манжетах, низ можна підтягнути шнурком. Штани-джогери з високою посадкою, широкою резинкою на поясі та манжетами внизу. Підходить для прогулянок, дороги й теплих вихідних удома.
+
+Розміри: 42-44, 46-48.
+
+Тканина: двосторонній фліс.</description_ua>
+<description_ru>Двусторонний флис мягкий и изнутри, и снаружи, поэтому костюм легко носить на голое тело или поверх топа.
+
+Кофта укороченная и объемная, со спущенной линией плеча. Застегивается на молнию до самого верха, высокий воротник-стойка закрывает шею от ветра. Есть карманы, рукава на манжетах, низ можно подтянуть шнурком. Брюки-джоггеры с высокой посадкой, широкой резинкой на поясе и манжетами внизу. Подходит для прогулок, дороги и теплых выходных дома.
+
+Размеры: 42-44, 46-48.
+
+Ткань: двусторонний флис.</description_ru>
+<param name="Колір">Графітовий</param>
+<param name="Розмір">46-48</param>
+<param name="Склад">двосторонній фліс</param>
+<param name="Тканина">Фліс</param>
+<param name="Комплектація">Кофта, штани</param>
+<param name="Застібка">Блискавка</param>
+<param name="Комір">Стійка</param>
+<param name="Посадка">Висока</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.9</param>
+<param name="Габарити в упаковці, см">35х30х8</param>
+</offer>
+<offer id="VS050MLK4244" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>5</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1420</price>
+<old_price>1920</old_price>
+<price_promo>1320</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/050_milk_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/050_milk_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/050_milk_3.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>050</article>
+<name_ua>Флісовий спортивний костюм: вкорочена кофта на блискавці з коміром-стійкою і джогери</name_ua>
+<name_ru>Флисовый спортивный костюм: укороченная кофта на молнии с воротником-стойкой и джоггеры</name_ru>
+<description_ua>Двосторонній фліс м'який і зсередини, і зовні, тому костюм легко носити на голе тіло чи поверх топу.
+
+Кофта вкорочена й об'ємна, з опущеною лінією плеча. Застібається на блискавку до самого верху, високий комір-стійка закриває шию від вітру. Є кишені, рукави на манжетах, низ можна підтягнути шнурком. Штани-джогери з високою посадкою, широкою резинкою на поясі та манжетами внизу. Підходить для прогулянок, дороги й теплих вихідних удома.
+
+Розміри: 42-44, 46-48.
+
+Тканина: двосторонній фліс.</description_ua>
+<description_ru>Двусторонний флис мягкий и изнутри, и снаружи, поэтому костюм легко носить на голое тело или поверх топа.
+
+Кофта укороченная и объемная, со спущенной линией плеча. Застегивается на молнию до самого верха, высокий воротник-стойка закрывает шею от ветра. Есть карманы, рукава на манжетах, низ можно подтянуть шнурком. Брюки-джоггеры с высокой посадкой, широкой резинкой на поясе и манжетами внизу. Подходит для прогулок, дороги и теплых выходных дома.
+
+Размеры: 42-44, 46-48.
+
+Ткань: двусторонний флис.</description_ru>
+<param name="Колір">Молочний</param>
+<param name="Розмір">42-44</param>
+<param name="Склад">двосторонній фліс</param>
+<param name="Тканина">Фліс</param>
+<param name="Комплектація">Кофта, штани</param>
+<param name="Застібка">Блискавка</param>
+<param name="Комір">Стійка</param>
+<param name="Посадка">Висока</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.9</param>
+<param name="Габарити в упаковці, см">35х30х8</param>
+</offer>
+<offer id="VS050MLK4648" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>5</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1420</price>
+<old_price>1920</old_price>
+<price_promo>1320</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/050_milk_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/050_milk_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/050_milk_3.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>050</article>
+<name_ua>Флісовий спортивний костюм: вкорочена кофта на блискавці з коміром-стійкою і джогери</name_ua>
+<name_ru>Флисовый спортивный костюм: укороченная кофта на молнии с воротником-стойкой и джоггеры</name_ru>
+<description_ua>Двосторонній фліс м'який і зсередини, і зовні, тому костюм легко носити на голе тіло чи поверх топу.
+
+Кофта вкорочена й об'ємна, з опущеною лінією плеча. Застібається на блискавку до самого верху, високий комір-стійка закриває шию від вітру. Є кишені, рукави на манжетах, низ можна підтягнути шнурком. Штани-джогери з високою посадкою, широкою резинкою на поясі та манжетами внизу. Підходить для прогулянок, дороги й теплих вихідних удома.
+
+Розміри: 42-44, 46-48.
+
+Тканина: двосторонній фліс.</description_ua>
+<description_ru>Двусторонний флис мягкий и изнутри, и снаружи, поэтому костюм легко носить на голое тело или поверх топа.
+
+Кофта укороченная и объемная, со спущенной линией плеча. Застегивается на молнию до самого верха, высокий воротник-стойка закрывает шею от ветра. Есть карманы, рукава на манжетах, низ можно подтянуть шнурком. Брюки-джоггеры с высокой посадкой, широкой резинкой на поясе и манжетами внизу. Подходит для прогулок, дороги и теплых выходных дома.
+
+Размеры: 42-44, 46-48.
+
+Ткань: двусторонний флис.</description_ru>
+<param name="Колір">Молочний</param>
+<param name="Розмір">46-48</param>
+<param name="Склад">двосторонній фліс</param>
+<param name="Тканина">Фліс</param>
+<param name="Комплектація">Кофта, штани</param>
+<param name="Застібка">Блискавка</param>
+<param name="Комір">Стійка</param>
+<param name="Посадка">Висока</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.9</param>
+<param name="Габарити в упаковці, см">35х30х8</param>
+</offer>
+<offer id="VS050KHK4244" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>5</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1420</price>
+<old_price>1920</old_price>
+<price_promo>1320</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/050_khaki_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/050_khaki_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/050_khaki_3.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>050</article>
+<name_ua>Флісовий спортивний костюм: вкорочена кофта на блискавці з коміром-стійкою і джогери</name_ua>
+<name_ru>Флисовый спортивный костюм: укороченная кофта на молнии с воротником-стойкой и джоггеры</name_ru>
+<description_ua>Двосторонній фліс м'який і зсередини, і зовні, тому костюм легко носити на голе тіло чи поверх топу.
+
+Кофта вкорочена й об'ємна, з опущеною лінією плеча. Застібається на блискавку до самого верху, високий комір-стійка закриває шию від вітру. Є кишені, рукави на манжетах, низ можна підтягнути шнурком. Штани-джогери з високою посадкою, широкою резинкою на поясі та манжетами внизу. Підходить для прогулянок, дороги й теплих вихідних удома.
+
+Розміри: 42-44, 46-48.
+
+Тканина: двосторонній фліс.</description_ua>
+<description_ru>Двусторонний флис мягкий и изнутри, и снаружи, поэтому костюм легко носить на голое тело или поверх топа.
+
+Кофта укороченная и объемная, со спущенной линией плеча. Застегивается на молнию до самого верха, высокий воротник-стойка закрывает шею от ветра. Есть карманы, рукава на манжетах, низ можно подтянуть шнурком. Брюки-джоггеры с высокой посадкой, широкой резинкой на поясе и манжетами внизу. Подходит для прогулок, дороги и теплых выходных дома.
+
+Размеры: 42-44, 46-48.
+
+Ткань: двусторонний флис.</description_ru>
+<param name="Колір">Хакі</param>
+<param name="Розмір">42-44</param>
+<param name="Склад">двосторонній фліс</param>
+<param name="Тканина">Фліс</param>
+<param name="Комплектація">Кофта, штани</param>
+<param name="Застібка">Блискавка</param>
+<param name="Комір">Стійка</param>
+<param name="Посадка">Висока</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.9</param>
+<param name="Габарити в упаковці, см">35х30х8</param>
+</offer>
+<offer id="VS050KHK4648" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>5</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1420</price>
+<old_price>1920</old_price>
+<price_promo>1320</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/050_khaki_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/050_khaki_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/050_khaki_3.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>050</article>
+<name_ua>Флісовий спортивний костюм: вкорочена кофта на блискавці з коміром-стійкою і джогери</name_ua>
+<name_ru>Флисовый спортивный костюм: укороченная кофта на молнии с воротником-стойкой и джоггеры</name_ru>
+<description_ua>Двосторонній фліс м'який і зсередини, і зовні, тому костюм легко носити на голе тіло чи поверх топу.
+
+Кофта вкорочена й об'ємна, з опущеною лінією плеча. Застібається на блискавку до самого верху, високий комір-стійка закриває шию від вітру. Є кишені, рукави на манжетах, низ можна підтягнути шнурком. Штани-джогери з високою посадкою, широкою резинкою на поясі та манжетами внизу. Підходить для прогулянок, дороги й теплих вихідних удома.
+
+Розміри: 42-44, 46-48.
+
+Тканина: двосторонній фліс.</description_ua>
+<description_ru>Двусторонний флис мягкий и изнутри, и снаружи, поэтому костюм легко носить на голое тело или поверх топа.
+
+Кофта укороченная и объемная, со спущенной линией плеча. Застегивается на молнию до самого верха, высокий воротник-стойка закрывает шею от ветра. Есть карманы, рукава на манжетах, низ можно подтянуть шнурком. Брюки-джоггеры с высокой посадкой, широкой резинкой на поясе и манжетами внизу. Подходит для прогулок, дороги и теплых выходных дома.
+
+Размеры: 42-44, 46-48.
+
+Ткань: двусторонний флис.</description_ru>
+<param name="Колір">Хакі</param>
+<param name="Розмір">46-48</param>
+<param name="Склад">двосторонній фліс</param>
+<param name="Тканина">Фліс</param>
+<param name="Комплектація">Кофта, штани</param>
+<param name="Застібка">Блискавка</param>
+<param name="Комір">Стійка</param>
+<param name="Посадка">Висока</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.9</param>
+<param name="Габарити в упаковці, см">35х30х8</param>
+</offer>
+<offer id="VS050BLK4244" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>5</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1420</price>
+<old_price>1920</old_price>
+<price_promo>1320</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/050_black_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/050_black_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/050_black_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/050_black_4.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/050_black_5.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/050_black_6.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>050</article>
+<name_ua>Флісовий спортивний костюм: вкорочена кофта на блискавці з коміром-стійкою і джогери</name_ua>
+<name_ru>Флисовый спортивный костюм: укороченная кофта на молнии с воротником-стойкой и джоггеры</name_ru>
+<description_ua>Двосторонній фліс м'який і зсередини, і зовні, тому костюм легко носити на голе тіло чи поверх топу.
+
+Кофта вкорочена й об'ємна, з опущеною лінією плеча. Застібається на блискавку до самого верху, високий комір-стійка закриває шию від вітру. Є кишені, рукави на манжетах, низ можна підтягнути шнурком. Штани-джогери з високою посадкою, широкою резинкою на поясі та манжетами внизу. Підходить для прогулянок, дороги й теплих вихідних удома.
+
+Розміри: 42-44, 46-48.
+
+Тканина: двосторонній фліс.</description_ua>
+<description_ru>Двусторонний флис мягкий и изнутри, и снаружи, поэтому костюм легко носить на голое тело или поверх топа.
+
+Кофта укороченная и объемная, со спущенной линией плеча. Застегивается на молнию до самого верха, высокий воротник-стойка закрывает шею от ветра. Есть карманы, рукава на манжетах, низ можно подтянуть шнурком. Брюки-джоггеры с высокой посадкой, широкой резинкой на поясе и манжетами внизу. Подходит для прогулок, дороги и теплых выходных дома.
+
+Размеры: 42-44, 46-48.
+
+Ткань: двусторонний флис.</description_ru>
+<param name="Колір">Чорний</param>
+<param name="Розмір">42-44</param>
+<param name="Склад">двосторонній фліс</param>
+<param name="Тканина">Фліс</param>
+<param name="Комплектація">Кофта, штани</param>
+<param name="Застібка">Блискавка</param>
+<param name="Комір">Стійка</param>
+<param name="Посадка">Висока</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.9</param>
+<param name="Габарити в упаковці, см">35х30х8</param>
+</offer>
+<offer id="VS050BLK4648" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>5</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1420</price>
+<old_price>1920</old_price>
+<price_promo>1320</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/050_black_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/050_black_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/050_black_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/050_black_4.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/050_black_5.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/050_black_6.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>050</article>
+<name_ua>Флісовий спортивний костюм: вкорочена кофта на блискавці з коміром-стійкою і джогери</name_ua>
+<name_ru>Флисовый спортивный костюм: укороченная кофта на молнии с воротником-стойкой и джоггеры</name_ru>
+<description_ua>Двосторонній фліс м'який і зсередини, і зовні, тому костюм легко носити на голе тіло чи поверх топу.
+
+Кофта вкорочена й об'ємна, з опущеною лінією плеча. Застібається на блискавку до самого верху, високий комір-стійка закриває шию від вітру. Є кишені, рукави на манжетах, низ можна підтягнути шнурком. Штани-джогери з високою посадкою, широкою резинкою на поясі та манжетами внизу. Підходить для прогулянок, дороги й теплих вихідних удома.
+
+Розміри: 42-44, 46-48.
+
+Тканина: двосторонній фліс.</description_ua>
+<description_ru>Двусторонний флис мягкий и изнутри, и снаружи, поэтому костюм легко носить на голое тело или поверх топа.
+
+Кофта укороченная и объемная, со спущенной линией плеча. Застегивается на молнию до самого верха, высокий воротник-стойка закрывает шею от ветра. Есть карманы, рукава на манжетах, низ можно подтянуть шнурком. Брюки-джоггеры с высокой посадкой, широкой резинкой на поясе и манжетами внизу. Подходит для прогулок, дороги и теплых выходных дома.
+
+Размеры: 42-44, 46-48.
+
+Ткань: двусторонний флис.</description_ru>
+<param name="Колір">Чорний</param>
+<param name="Розмір">46-48</param>
+<param name="Склад">двосторонній фліс</param>
+<param name="Тканина">Фліс</param>
+<param name="Комплектація">Кофта, штани</param>
+<param name="Застібка">Блискавка</param>
+<param name="Комір">Стійка</param>
+<param name="Посадка">Висока</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.9</param>
+<param name="Габарити в упаковці, см">35х30х8</param>
 </offer>
 </offers>
 </shop>
