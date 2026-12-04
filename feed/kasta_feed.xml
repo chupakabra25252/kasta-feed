@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-04 16:14">
+<yml_catalog date="2026-12-04 16:16">
 <shop>
 <currencies>
 <currency id="UAH" rate="1"/>
@@ -40277,6 +40277,164 @@
 <param name="Країна виробництва">Україна</param>
 <param name="Вага в упаковці, кг">0.9</param>
 <param name="Габарити в упаковці, см">35х30х8</param>
+</offer>
+<offer id="VS111GRF4244" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>5</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1740</price>
+<old_price>2240</old_price>
+<price_promo>1640</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/111_graphite_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/111_graphite_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/111_graphite_3.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>111</article>
+<name_ua>Флісовий спортивний костюм з вишивкою: худі на блискавці та широкі штани</name_ua>
+<name_ru>Флисовый спортивный костюм с вышивкой: худи на молнии и широкие брюки</name_ru>
+<description_ua>Костюм у стилі оверсайз, де головна деталь — світла вишивка-емблема на грудях кофти і на штанині.
+
+Худі на блискавці, з капюшоном на шнурку та кишенями, сідає вільно, з опущеним плечем. Штани широкі й прямі, з резинкою та шнурком на поясі. Турецький двосторонній фліс теплий і приємний до тіла. Фурнітура якісна, блискавка йде легко.
+
+Розміри: 42-44, 46-48.
+
+Тканина: двосторонній фліс, Туреччина.</description_ua>
+<description_ru>Костюм в стиле оверсайз, где главная деталь — светлая вышивка-эмблема на груди кофты и на штанине.
+
+Худи на молнии, с капюшоном на шнурке и карманами, садится свободно, со спущенным плечом. Брюки широкие и прямые, с резинкой и шнурком на поясе. Турецкий двусторонний флис теплый и приятный к телу. Фурнитура качественная, молния идет легко.
+
+Размеры: 42-44, 46-48.
+
+Ткань: двусторонний флис, Турция.</description_ru>
+<param name="Колір">Графітовий</param>
+<param name="Розмір">42-44</param>
+<param name="Склад">двосторонній фліс</param>
+<param name="Тканина">Фліс</param>
+<param name="Країна виробництва тканини">Туреччина</param>
+<param name="Комплектація">Худі, штани</param>
+<param name="Застібка">Блискавка</param>
+<param name="Капюшон">Є</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">1.0</param>
+<param name="Габарити в упаковці, см">35х30х10</param>
+</offer>
+<offer id="VS111GRF4648" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>5</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1740</price>
+<old_price>2240</old_price>
+<price_promo>1640</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/111_graphite_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/111_graphite_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/111_graphite_3.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>111</article>
+<name_ua>Флісовий спортивний костюм з вишивкою: худі на блискавці та широкі штани</name_ua>
+<name_ru>Флисовый спортивный костюм с вышивкой: худи на молнии и широкие брюки</name_ru>
+<description_ua>Костюм у стилі оверсайз, де головна деталь — світла вишивка-емблема на грудях кофти і на штанині.
+
+Худі на блискавці, з капюшоном на шнурку та кишенями, сідає вільно, з опущеним плечем. Штани широкі й прямі, з резинкою та шнурком на поясі. Турецький двосторонній фліс теплий і приємний до тіла. Фурнітура якісна, блискавка йде легко.
+
+Розміри: 42-44, 46-48.
+
+Тканина: двосторонній фліс, Туреччина.</description_ua>
+<description_ru>Костюм в стиле оверсайз, где главная деталь — светлая вышивка-эмблема на груди кофты и на штанине.
+
+Худи на молнии, с капюшоном на шнурке и карманами, садится свободно, со спущенным плечом. Брюки широкие и прямые, с резинкой и шнурком на поясе. Турецкий двусторонний флис теплый и приятный к телу. Фурнитура качественная, молния идет легко.
+
+Размеры: 42-44, 46-48.
+
+Ткань: двусторонний флис, Турция.</description_ru>
+<param name="Колір">Графітовий</param>
+<param name="Розмір">46-48</param>
+<param name="Склад">двосторонній фліс</param>
+<param name="Тканина">Фліс</param>
+<param name="Країна виробництва тканини">Туреччина</param>
+<param name="Комплектація">Худі, штани</param>
+<param name="Застібка">Блискавка</param>
+<param name="Капюшон">Є</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">1.0</param>
+<param name="Габарити в упаковці, см">35х30х10</param>
+</offer>
+<offer id="VS111CHO4244" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>5</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1740</price>
+<old_price>2240</old_price>
+<price_promo>1640</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/111_chocolate_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/111_chocolate_2.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>111</article>
+<name_ua>Флісовий спортивний костюм з вишивкою: худі на блискавці та широкі штани</name_ua>
+<name_ru>Флисовый спортивный костюм с вышивкой: худи на молнии и широкие брюки</name_ru>
+<description_ua>Костюм у стилі оверсайз, де головна деталь — світла вишивка-емблема на грудях кофти і на штанині.
+
+Худі на блискавці, з капюшоном на шнурку та кишенями, сідає вільно, з опущеним плечем. Штани широкі й прямі, з резинкою та шнурком на поясі. Турецький двосторонній фліс теплий і приємний до тіла. Фурнітура якісна, блискавка йде легко.
+
+Розміри: 42-44, 46-48.
+
+Тканина: двосторонній фліс, Туреччина.</description_ua>
+<description_ru>Костюм в стиле оверсайз, где главная деталь — светлая вышивка-эмблема на груди кофты и на штанине.
+
+Худи на молнии, с капюшоном на шнурке и карманами, садится свободно, со спущенным плечом. Брюки широкие и прямые, с резинкой и шнурком на поясе. Турецкий двусторонний флис теплый и приятный к телу. Фурнитура качественная, молния идет легко.
+
+Размеры: 42-44, 46-48.
+
+Ткань: двусторонний флис, Турция.</description_ru>
+<param name="Колір">Шоколадний</param>
+<param name="Розмір">42-44</param>
+<param name="Склад">двосторонній фліс</param>
+<param name="Тканина">Фліс</param>
+<param name="Країна виробництва тканини">Туреччина</param>
+<param name="Комплектація">Худі, штани</param>
+<param name="Застібка">Блискавка</param>
+<param name="Капюшон">Є</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">1.0</param>
+<param name="Габарити в упаковці, см">35х30х10</param>
+</offer>
+<offer id="VS111CHO4648" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>5</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1740</price>
+<old_price>2240</old_price>
+<price_promo>1640</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/111_chocolate_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/111_chocolate_2.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>111</article>
+<name_ua>Флісовий спортивний костюм з вишивкою: худі на блискавці та широкі штани</name_ua>
+<name_ru>Флисовый спортивный костюм с вышивкой: худи на молнии и широкие брюки</name_ru>
+<description_ua>Костюм у стилі оверсайз, де головна деталь — світла вишивка-емблема на грудях кофти і на штанині.
+
+Худі на блискавці, з капюшоном на шнурку та кишенями, сідає вільно, з опущеним плечем. Штани широкі й прямі, з резинкою та шнурком на поясі. Турецький двосторонній фліс теплий і приємний до тіла. Фурнітура якісна, блискавка йде легко.
+
+Розміри: 42-44, 46-48.
+
+Тканина: двосторонній фліс, Туреччина.</description_ua>
+<description_ru>Костюм в стиле оверсайз, где главная деталь — светлая вышивка-эмблема на груди кофты и на штанине.
+
+Худи на молнии, с капюшоном на шнурке и карманами, садится свободно, со спущенным плечом. Брюки широкие и прямые, с резинкой и шнурком на поясе. Турецкий двусторонний флис теплый и приятный к телу. Фурнитура качественная, молния идет легко.
+
+Размеры: 42-44, 46-48.
+
+Ткань: двусторонний флис, Турция.</description_ru>
+<param name="Колір">Шоколадний</param>
+<param name="Розмір">46-48</param>
+<param name="Склад">двосторонній фліс</param>
+<param name="Тканина">Фліс</param>
+<param name="Країна виробництва тканини">Туреччина</param>
+<param name="Комплектація">Худі, штани</param>
+<param name="Застібка">Блискавка</param>
+<param name="Капюшон">Є</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">1.0</param>
+<param name="Габарити в упаковці, см">35х30х10</param>
 </offer>
 </offers>
 </shop>
