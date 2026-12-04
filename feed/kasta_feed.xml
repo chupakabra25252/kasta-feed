@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-04 15:55">
+<yml_catalog date="2026-12-04 15:58">
 <shop>
 <currencies>
 <currency id="UAH" rate="1"/>
@@ -39863,6 +39863,88 @@
 <param name="Країна виробництва">Україна</param>
 <param name="Вага в упаковці, кг">0.7</param>
 <param name="Габарити в упаковці, см">35х30х8</param>
+</offer>
+<offer id="VS118GRY4244" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>42</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1350</price>
+<old_price>1850</old_price>
+<price_promo>1250</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/118_grey_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/118_grey_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/118_grey_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/118_grey_4.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/118_grey_5.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/118_grey_6.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>118</article>
+<name_ua>Велюровий домашній комплект трійка: кофта на ґудзиках, топ і широкі штани</name_ua>
+<name_ru>Велюровый домашний комплект тройка: кофта на пуговицах, топ и широкие брюки</name_ru>
+<description_ua>Три речі, які можна поєднувати як завгодно: носити разом, накинути кофту на топ або вдягнути штани з улюбленою футболкою.
+
+Кофта вкорочена, з довгим рукавом, застібається на ґудзики. Топ короткий, на широких бретелях. Штани вільні, прямого широкого крою, з резинкою на поясі. Турецький велюр м'який і приємний до тіла, тож у комплекті затишно вдома і не соромно вийти до кур'єра. Гарна ідея для подарунка.
+
+Розміри: 42-44, 46-48.
+
+Тканина: велюр, Туреччина.</description_ua>
+<description_ru>Три вещи, которые можно сочетать как угодно: носить вместе, накинуть кофту на топ или надеть брюки с любимой футболкой.
+
+Кофта укороченная, с длинным рукавом, застегивается на пуговицы. Топ короткий, на широких бретелях. Брюки свободные, прямого широкого кроя, с резинкой на поясе. Турецкий велюр мягкий и приятный к телу, поэтому в комплекте уютно дома и не стыдно выйти к курьеру. Хорошая идея для подарка.
+
+Размеры: 42-44, 46-48.
+
+Ткань: велюр, Турция.</description_ru>
+<param name="Колір">Сірий меланж</param>
+<param name="Розмір">42-44</param>
+<param name="Склад">велюр</param>
+<param name="Тканина">Велюр</param>
+<param name="Країна виробництва тканини">Туреччина</param>
+<param name="Комплектація">Кофта, топ, штани</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.8</param>
+<param name="Габарити в упаковці, см">35х30х10</param>
+</offer>
+<offer id="VS118GRY4648" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>42</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1350</price>
+<old_price>1850</old_price>
+<price_promo>1250</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/118_grey_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/118_grey_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/118_grey_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/118_grey_4.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/118_grey_5.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/118_grey_6.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>118</article>
+<name_ua>Велюровий домашній комплект трійка: кофта на ґудзиках, топ і широкі штани</name_ua>
+<name_ru>Велюровый домашний комплект тройка: кофта на пуговицах, топ и широкие брюки</name_ru>
+<description_ua>Три речі, які можна поєднувати як завгодно: носити разом, накинути кофту на топ або вдягнути штани з улюбленою футболкою.
+
+Кофта вкорочена, з довгим рукавом, застібається на ґудзики. Топ короткий, на широких бретелях. Штани вільні, прямого широкого крою, з резинкою на поясі. Турецький велюр м'який і приємний до тіла, тож у комплекті затишно вдома і не соромно вийти до кур'єра. Гарна ідея для подарунка.
+
+Розміри: 42-44, 46-48.
+
+Тканина: велюр, Туреччина.</description_ua>
+<description_ru>Три вещи, которые можно сочетать как угодно: носить вместе, накинуть кофту на топ или надеть брюки с любимой футболкой.
+
+Кофта укороченная, с длинным рукавом, застегивается на пуговицы. Топ короткий, на широких бретелях. Брюки свободные, прямого широкого кроя, с резинкой на поясе. Турецкий велюр мягкий и приятный к телу, поэтому в комплекте уютно дома и не стыдно выйти к курьеру. Хорошая идея для подарка.
+
+Размеры: 42-44, 46-48.
+
+Ткань: велюр, Турция.</description_ru>
+<param name="Колір">Сірий меланж</param>
+<param name="Розмір">46-48</param>
+<param name="Склад">велюр</param>
+<param name="Тканина">Велюр</param>
+<param name="Країна виробництва тканини">Туреччина</param>
+<param name="Комплектація">Кофта, топ, штани</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.8</param>
+<param name="Габарити в упаковці, см">35х30х10</param>
 </offer>
 </offers>
 </shop>
