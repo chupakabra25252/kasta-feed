@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-04 16:27">
+<yml_catalog date="2026-12-04 16:33">
 <shop>
 <currencies>
 <currency id="UAH" rate="1"/>
@@ -40519,6 +40519,270 @@
 <param name="Країна виробництва">Україна</param>
 <param name="Вага в упаковці, кг">0.7</param>
 <param name="Габарити в упаковці, см">35х30х8</param>
+</offer>
+<offer id="VS767b773BLK4244" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>5</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1930</price>
+<old_price>2430</old_price>
+<price_promo>1830</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/767b773_black_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/767b773_black_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/767b773_black_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/767b773_black_4.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/767b773_black_5.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/767b773_black_6.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>767b773</article>
+<name_ua>Теплий флісовий костюм: приталена кофта на блискавці з подвійним капюшоном і широкі штани</name_ua>
+<name_ru>Теплый флисовый костюм: приталенная кофта на молнии с двойным капюшоном и широкие брюки</name_ru>
+<description_ua>Базовий костюм, у якому можна і по місту пройтися, і посидіти в кав'ярні, і поїхати в дорогу.
+
+Кофта по фігурі, застібається на блискавку, капюшон подвійний, тому добре тримає форму й не падає на обличчя. Рельєфні шви спереду візуально стрункішають силует. Штани широкі, прямі, довгі, з високою посадкою. Турецький двосторонній фліс щільний і теплий, не скочується, не линяє й не розтягується після прання.
+
+Розміри: 42-44, 46-48.
+
+Тканина: двосторонній фліс, Туреччина.</description_ua>
+<description_ru>Базовый костюм, в котором можно и по городу пройтись, и посидеть в кофейне, и поехать в дорогу.
+
+Кофта по фигуре, застегивается на молнию, капюшон двойной, поэтому хорошо держит форму и не падает на лицо. Рельефные швы спереди визуально стройнят силуэт. Брюки широкие, прямые, длинные, с высокой посадкой. Турецкий двусторонний флис плотный и теплый, не скатывается, не линяет и не растягивается после стирки.
+
+Размеры: 42-44, 46-48.
+
+Ткань: двусторонний флис, Турция.</description_ru>
+<param name="Колір">Чорний</param>
+<param name="Розмір">42-44</param>
+<param name="Склад">двосторонній фліс</param>
+<param name="Тканина">Фліс</param>
+<param name="Країна виробництва тканини">Туреччина</param>
+<param name="Комплектація">Кофта, штани</param>
+<param name="Застібка">Блискавка</param>
+<param name="Капюшон">Є</param>
+<param name="Посадка">Висока</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">1.0</param>
+<param name="Габарити в упаковці, см">40х30х10</param>
+</offer>
+<offer id="VS767b773BLK4648" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>5</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1930</price>
+<old_price>2430</old_price>
+<price_promo>1830</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/767b773_black_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/767b773_black_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/767b773_black_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/767b773_black_4.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/767b773_black_5.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/767b773_black_6.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>767b773</article>
+<name_ua>Теплий флісовий костюм: приталена кофта на блискавці з подвійним капюшоном і широкі штани</name_ua>
+<name_ru>Теплый флисовый костюм: приталенная кофта на молнии с двойным капюшоном и широкие брюки</name_ru>
+<description_ua>Базовий костюм, у якому можна і по місту пройтися, і посидіти в кав'ярні, і поїхати в дорогу.
+
+Кофта по фігурі, застібається на блискавку, капюшон подвійний, тому добре тримає форму й не падає на обличчя. Рельєфні шви спереду візуально стрункішають силует. Штани широкі, прямі, довгі, з високою посадкою. Турецький двосторонній фліс щільний і теплий, не скочується, не линяє й не розтягується після прання.
+
+Розміри: 42-44, 46-48.
+
+Тканина: двосторонній фліс, Туреччина.</description_ua>
+<description_ru>Базовый костюм, в котором можно и по городу пройтись, и посидеть в кофейне, и поехать в дорогу.
+
+Кофта по фигуре, застегивается на молнию, капюшон двойной, поэтому хорошо держит форму и не падает на лицо. Рельефные швы спереди визуально стройнят силуэт. Брюки широкие, прямые, длинные, с высокой посадкой. Турецкий двусторонний флис плотный и теплый, не скатывается, не линяет и не растягивается после стирки.
+
+Размеры: 42-44, 46-48.
+
+Ткань: двусторонний флис, Турция.</description_ru>
+<param name="Колір">Чорний</param>
+<param name="Розмір">46-48</param>
+<param name="Склад">двосторонній фліс</param>
+<param name="Тканина">Фліс</param>
+<param name="Країна виробництва тканини">Туреччина</param>
+<param name="Комплектація">Кофта, штани</param>
+<param name="Застібка">Блискавка</param>
+<param name="Капюшон">Є</param>
+<param name="Посадка">Висока</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">1.0</param>
+<param name="Габарити в упаковці, см">40х30х10</param>
+</offer>
+<offer id="VS767b773MLK4244" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>5</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1930</price>
+<old_price>2430</old_price>
+<price_promo>1830</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/767b773_milk_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/767b773_milk_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/767b773_milk_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/767b773_milk_4.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/767b773_milk_5.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/767b773_milk_6.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>767b773</article>
+<name_ua>Теплий флісовий костюм: приталена кофта на блискавці з подвійним капюшоном і широкі штани</name_ua>
+<name_ru>Теплый флисовый костюм: приталенная кофта на молнии с двойным капюшоном и широкие брюки</name_ru>
+<description_ua>Базовий костюм, у якому можна і по місту пройтися, і посидіти в кав'ярні, і поїхати в дорогу.
+
+Кофта по фігурі, застібається на блискавку, капюшон подвійний, тому добре тримає форму й не падає на обличчя. Рельєфні шви спереду візуально стрункішають силует. Штани широкі, прямі, довгі, з високою посадкою. Турецький двосторонній фліс щільний і теплий, не скочується, не линяє й не розтягується після прання.
+
+Розміри: 42-44, 46-48.
+
+Тканина: двосторонній фліс, Туреччина.</description_ua>
+<description_ru>Базовый костюм, в котором можно и по городу пройтись, и посидеть в кофейне, и поехать в дорогу.
+
+Кофта по фигуре, застегивается на молнию, капюшон двойной, поэтому хорошо держит форму и не падает на лицо. Рельефные швы спереди визуально стройнят силуэт. Брюки широкие, прямые, длинные, с высокой посадкой. Турецкий двусторонний флис плотный и теплый, не скатывается, не линяет и не растягивается после стирки.
+
+Размеры: 42-44, 46-48.
+
+Ткань: двусторонний флис, Турция.</description_ru>
+<param name="Колір">Молочний</param>
+<param name="Розмір">42-44</param>
+<param name="Склад">двосторонній фліс</param>
+<param name="Тканина">Фліс</param>
+<param name="Країна виробництва тканини">Туреччина</param>
+<param name="Комплектація">Кофта, штани</param>
+<param name="Застібка">Блискавка</param>
+<param name="Капюшон">Є</param>
+<param name="Посадка">Висока</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">1.0</param>
+<param name="Габарити в упаковці, см">40х30х10</param>
+</offer>
+<offer id="VS767b773MLK4648" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>5</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1930</price>
+<old_price>2430</old_price>
+<price_promo>1830</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/767b773_milk_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/767b773_milk_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/767b773_milk_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/767b773_milk_4.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/767b773_milk_5.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/767b773_milk_6.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>767b773</article>
+<name_ua>Теплий флісовий костюм: приталена кофта на блискавці з подвійним капюшоном і широкі штани</name_ua>
+<name_ru>Теплый флисовый костюм: приталенная кофта на молнии с двойным капюшоном и широкие брюки</name_ru>
+<description_ua>Базовий костюм, у якому можна і по місту пройтися, і посидіти в кав'ярні, і поїхати в дорогу.
+
+Кофта по фігурі, застібається на блискавку, капюшон подвійний, тому добре тримає форму й не падає на обличчя. Рельєфні шви спереду візуально стрункішають силует. Штани широкі, прямі, довгі, з високою посадкою. Турецький двосторонній фліс щільний і теплий, не скочується, не линяє й не розтягується після прання.
+
+Розміри: 42-44, 46-48.
+
+Тканина: двосторонній фліс, Туреччина.</description_ua>
+<description_ru>Базовый костюм, в котором можно и по городу пройтись, и посидеть в кофейне, и поехать в дорогу.
+
+Кофта по фигуре, застегивается на молнию, капюшон двойной, поэтому хорошо держит форму и не падает на лицо. Рельефные швы спереди визуально стройнят силуэт. Брюки широкие, прямые, длинные, с высокой посадкой. Турецкий двусторонний флис плотный и теплый, не скатывается, не линяет и не растягивается после стирки.
+
+Размеры: 42-44, 46-48.
+
+Ткань: двусторонний флис, Турция.</description_ru>
+<param name="Колір">Молочний</param>
+<param name="Розмір">46-48</param>
+<param name="Склад">двосторонній фліс</param>
+<param name="Тканина">Фліс</param>
+<param name="Країна виробництва тканини">Туреччина</param>
+<param name="Комплектація">Кофта, штани</param>
+<param name="Застібка">Блискавка</param>
+<param name="Капюшон">Є</param>
+<param name="Посадка">Висока</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">1.0</param>
+<param name="Габарити в упаковці, см">40х30х10</param>
+</offer>
+<offer id="VS767b773NVY4244" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>5</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1930</price>
+<old_price>2430</old_price>
+<price_promo>1830</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/767b773_navy_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/767b773_navy_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/767b773_navy_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/767b773_navy_4.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/767b773_navy_5.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/767b773_navy_6.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>767b773</article>
+<name_ua>Теплий флісовий костюм: приталена кофта на блискавці з подвійним капюшоном і широкі штани</name_ua>
+<name_ru>Теплый флисовый костюм: приталенная кофта на молнии с двойным капюшоном и широкие брюки</name_ru>
+<description_ua>Базовий костюм, у якому можна і по місту пройтися, і посидіти в кав'ярні, і поїхати в дорогу.
+
+Кофта по фігурі, застібається на блискавку, капюшон подвійний, тому добре тримає форму й не падає на обличчя. Рельєфні шви спереду візуально стрункішають силует. Штани широкі, прямі, довгі, з високою посадкою. Турецький двосторонній фліс щільний і теплий, не скочується, не линяє й не розтягується після прання.
+
+Розміри: 42-44, 46-48.
+
+Тканина: двосторонній фліс, Туреччина.</description_ua>
+<description_ru>Базовый костюм, в котором можно и по городу пройтись, и посидеть в кофейне, и поехать в дорогу.
+
+Кофта по фигуре, застегивается на молнию, капюшон двойной, поэтому хорошо держит форму и не падает на лицо. Рельефные швы спереди визуально стройнят силуэт. Брюки широкие, прямые, длинные, с высокой посадкой. Турецкий двусторонний флис плотный и теплый, не скатывается, не линяет и не растягивается после стирки.
+
+Размеры: 42-44, 46-48.
+
+Ткань: двусторонний флис, Турция.</description_ru>
+<param name="Колір">Темно-синій</param>
+<param name="Розмір">42-44</param>
+<param name="Склад">двосторонній фліс</param>
+<param name="Тканина">Фліс</param>
+<param name="Країна виробництва тканини">Туреччина</param>
+<param name="Комплектація">Кофта, штани</param>
+<param name="Застібка">Блискавка</param>
+<param name="Капюшон">Є</param>
+<param name="Посадка">Висока</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">1.0</param>
+<param name="Габарити в упаковці, см">40х30х10</param>
+</offer>
+<offer id="VS767b773NVY4648" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>5</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1930</price>
+<old_price>2430</old_price>
+<price_promo>1830</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/767b773_navy_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/767b773_navy_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/767b773_navy_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/767b773_navy_4.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/767b773_navy_5.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/767b773_navy_6.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>767b773</article>
+<name_ua>Теплий флісовий костюм: приталена кофта на блискавці з подвійним капюшоном і широкі штани</name_ua>
+<name_ru>Теплый флисовый костюм: приталенная кофта на молнии с двойным капюшоном и широкие брюки</name_ru>
+<description_ua>Базовий костюм, у якому можна і по місту пройтися, і посидіти в кав'ярні, і поїхати в дорогу.
+
+Кофта по фігурі, застібається на блискавку, капюшон подвійний, тому добре тримає форму й не падає на обличчя. Рельєфні шви спереду візуально стрункішають силует. Штани широкі, прямі, довгі, з високою посадкою. Турецький двосторонній фліс щільний і теплий, не скочується, не линяє й не розтягується після прання.
+
+Розміри: 42-44, 46-48.
+
+Тканина: двосторонній фліс, Туреччина.</description_ua>
+<description_ru>Базовый костюм, в котором можно и по городу пройтись, и посидеть в кофейне, и поехать в дорогу.
+
+Кофта по фигуре, застегивается на молнию, капюшон двойной, поэтому хорошо держит форму и не падает на лицо. Рельефные швы спереди визуально стройнят силуэт. Брюки широкие, прямые, длинные, с высокой посадкой. Турецкий двусторонний флис плотный и теплый, не скатывается, не линяет и не растягивается после стирки.
+
+Размеры: 42-44, 46-48.
+
+Ткань: двусторонний флис, Турция.</description_ru>
+<param name="Колір">Темно-синій</param>
+<param name="Розмір">46-48</param>
+<param name="Склад">двосторонній фліс</param>
+<param name="Тканина">Фліс</param>
+<param name="Країна виробництва тканини">Туреччина</param>
+<param name="Комплектація">Кофта, штани</param>
+<param name="Застібка">Блискавка</param>
+<param name="Капюшон">Є</param>
+<param name="Посадка">Висока</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">1.0</param>
+<param name="Габарити в упаковці, см">40х30х10</param>
 </offer>
 </offers>
 </shop>
