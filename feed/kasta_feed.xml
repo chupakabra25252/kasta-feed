@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-04 16:16">
+<yml_catalog date="2026-12-04 16:27">
 <shop>
 <currencies>
 <currency id="UAH" rate="1"/>
@@ -40435,6 +40435,90 @@
 <param name="Країна виробництва">Україна</param>
 <param name="Вага в упаковці, кг">1.0</param>
 <param name="Габарити в упаковці, см">35х30х10</param>
+</offer>
+<offer id="VS390MKBSM" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>30</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1740</price>
+<old_price>2240</old_price>
+<price_promo>1640</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/390_milkblack_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/390_milkblack_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/390_milkblack_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/390_milkblack_4.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/390_milkblack_5.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/390_milkblack_6.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>390</article>
+<name_ua>Твідовий костюм: вкорочений жакет з контрастним коміром і спідниця міні</name_ua>
+<name_ru>Твидовый костюм: укороченный жакет с контрастным воротником и юбка мини</name_ru>
+<description_ua>Контраст молочного й чорного робить цю двійку помітною без зайвих прикрас.
+
+Жакет вкорочений, з об'ємом на плечах, застібається на великі чорні ґудзики. Відкладний комір і манжети чорні, у тон спідниці. Спідниця міні з чорного фактурного твіду, злегка розширена донизу, з високою посадкою. Турецький твід щільний і тримає форму. Комплект підходить для офісу, свят і зустрічей з друзями, а речі легко поєднувати й окремо.
+
+Розміри: S/M, M/L.
+
+Тканина: твід, Туреччина.</description_ua>
+<description_ru>Контраст молочного и черного делает эту двойку заметной без лишних украшений.
+
+Жакет укороченный, с объемом на плечах, застегивается на крупные черные пуговицы. Отложной воротник и манжеты черные, в тон юбке. Юбка мини из черного фактурного твида, слегка расширенная книзу, с высокой посадкой. Турецкий твид плотный и держит форму. Комплект подходит для офиса, праздников и встреч с друзьями, а вещи легко сочетать и по отдельности.
+
+Размеры: S/M, M/L.
+
+Ткань: твид, Турция.</description_ru>
+<param name="Колір">Молочний з чорним</param>
+<param name="Розмір">S/M</param>
+<param name="Склад">твід</param>
+<param name="Тканина">Твід</param>
+<param name="Країна виробництва тканини">Туреччина</param>
+<param name="Комплектація">Жакет, спідниця</param>
+<param name="Застібка">Ґудзики</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.7</param>
+<param name="Габарити в упаковці, см">35х30х8</param>
+</offer>
+<offer id="VS390MKBML" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>30</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1740</price>
+<old_price>2240</old_price>
+<price_promo>1640</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/390_milkblack_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/390_milkblack_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/390_milkblack_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/390_milkblack_4.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/390_milkblack_5.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/390_milkblack_6.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>390</article>
+<name_ua>Твідовий костюм: вкорочений жакет з контрастним коміром і спідниця міні</name_ua>
+<name_ru>Твидовый костюм: укороченный жакет с контрастным воротником и юбка мини</name_ru>
+<description_ua>Контраст молочного й чорного робить цю двійку помітною без зайвих прикрас.
+
+Жакет вкорочений, з об'ємом на плечах, застібається на великі чорні ґудзики. Відкладний комір і манжети чорні, у тон спідниці. Спідниця міні з чорного фактурного твіду, злегка розширена донизу, з високою посадкою. Турецький твід щільний і тримає форму. Комплект підходить для офісу, свят і зустрічей з друзями, а речі легко поєднувати й окремо.
+
+Розміри: S/M, M/L.
+
+Тканина: твід, Туреччина.</description_ua>
+<description_ru>Контраст молочного и черного делает эту двойку заметной без лишних украшений.
+
+Жакет укороченный, с объемом на плечах, застегивается на крупные черные пуговицы. Отложной воротник и манжеты черные, в тон юбке. Юбка мини из черного фактурного твида, слегка расширенная книзу, с высокой посадкой. Турецкий твид плотный и держит форму. Комплект подходит для офиса, праздников и встреч с друзьями, а вещи легко сочетать и по отдельности.
+
+Размеры: S/M, M/L.
+
+Ткань: твид, Турция.</description_ru>
+<param name="Колір">Молочний з чорним</param>
+<param name="Розмір">M/L</param>
+<param name="Склад">твід</param>
+<param name="Тканина">Твід</param>
+<param name="Країна виробництва тканини">Туреччина</param>
+<param name="Комплектація">Жакет, спідниця</param>
+<param name="Застібка">Ґудзики</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.7</param>
+<param name="Габарити в упаковці, см">35х30х8</param>
 </offer>
 </offers>
 </shop>
