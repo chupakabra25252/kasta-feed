@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-11 11:01">
+<yml_catalog date="2026-12-11 11:05">
 <shop>
 <currencies>
 <currency id="UAH" rate="1"/>
@@ -42186,6 +42186,375 @@
 <param name="Країна виробництва">Україна</param>
 <param name="Вага в упаковці, кг">0.3</param>
 <param name="Габарити в упаковці, см">30х25х4</param>
+</offer>
+<offer id="VS0608BLK4648" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>58</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1470</price>
+<old_price>1970</old_price>
+<price_promo>1370</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0608_black_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0608_black_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0608_black_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0608_black_4.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0608_black_5.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>0608</article>
+<name_ua>Чоловічий теплий костюм з полар флісу з білим кантом: худі з капюшоном і штани на манжетах</name_ua>
+<name_ru>Мужской теплый костюм из полар флиса с белым кантом: худи с капюшоном и брюки на манжетах</name_ru>
+<description_ua>Помітна деталь цього костюма — тонкий білий кант: він іде по рукавах, обрамлює кишеню худі та спускається вздовж штанин, і через нього простий фліс виглядає по-спортивному.
+
+Худі вільне, з капюшоном на шнурку і великою кишенею-кенгуру. Штани на резинці зі шнурком, з кишенями і манжетами внизу. Полар фліс щільний, м'який і дуже теплий, не скочується.
+
+Заміри (обхват грудей / довжина по спині / рукав від шиї / довжина штанів): 46-48 — 116 / 68 / 79 / 108 см; 50-52 — 124 / 70 / 81 / 110 см; 54-56 — 132 / 72 / 83 / 112 см.
+
+Тканина: полар фліс.</description_ua>
+<description_ru>Заметная деталь этого костюма — тонкий белый кант: он идет по рукавам, обрамляет карман худи и спускается вдоль штанин, и благодаря ему простой флис выглядит по-спортивному.
+
+Худи свободное, с капюшоном на шнурке и большим карманом-кенгуру. Брюки на резинке со шнурком, с карманами и манжетами внизу. Полар флис плотный, мягкий и очень теплый, не скатывается.
+
+Замеры (обхват груди / длина по спине / рукав от шеи / длина брюк): 46-48 — 116 / 68 / 79 / 108 см; 50-52 — 124 / 70 / 81 / 110 см; 54-56 — 132 / 72 / 83 / 112 см.
+
+Ткань: полар флис.</description_ru>
+<param name="Колір">Чорний</param>
+<param name="Розмір">46-48</param>
+<param name="Склад">полар фліс</param>
+<param name="Тканина">Полар фліс</param>
+<param name="Комплектація">Худі, штани</param>
+<param name="Капюшон">Є</param>
+<param name="Кишені">Є</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">1.1</param>
+<param name="Габарити в упаковці, см">40х30х10</param>
+</offer>
+<offer id="VS0608BLK5052" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>58</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1470</price>
+<old_price>1970</old_price>
+<price_promo>1370</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0608_black_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0608_black_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0608_black_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0608_black_4.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0608_black_5.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>0608</article>
+<name_ua>Чоловічий теплий костюм з полар флісу з білим кантом: худі з капюшоном і штани на манжетах</name_ua>
+<name_ru>Мужской теплый костюм из полар флиса с белым кантом: худи с капюшоном и брюки на манжетах</name_ru>
+<description_ua>Помітна деталь цього костюма — тонкий білий кант: він іде по рукавах, обрамлює кишеню худі та спускається вздовж штанин, і через нього простий фліс виглядає по-спортивному.
+
+Худі вільне, з капюшоном на шнурку і великою кишенею-кенгуру. Штани на резинці зі шнурком, з кишенями і манжетами внизу. Полар фліс щільний, м'який і дуже теплий, не скочується.
+
+Заміри (обхват грудей / довжина по спині / рукав від шиї / довжина штанів): 46-48 — 116 / 68 / 79 / 108 см; 50-52 — 124 / 70 / 81 / 110 см; 54-56 — 132 / 72 / 83 / 112 см.
+
+Тканина: полар фліс.</description_ua>
+<description_ru>Заметная деталь этого костюма — тонкий белый кант: он идет по рукавам, обрамляет карман худи и спускается вдоль штанин, и благодаря ему простой флис выглядит по-спортивному.
+
+Худи свободное, с капюшоном на шнурке и большим карманом-кенгуру. Брюки на резинке со шнурком, с карманами и манжетами внизу. Полар флис плотный, мягкий и очень теплый, не скатывается.
+
+Замеры (обхват груди / длина по спине / рукав от шеи / длина брюк): 46-48 — 116 / 68 / 79 / 108 см; 50-52 — 124 / 70 / 81 / 110 см; 54-56 — 132 / 72 / 83 / 112 см.
+
+Ткань: полар флис.</description_ru>
+<param name="Колір">Чорний</param>
+<param name="Розмір">50-52</param>
+<param name="Склад">полар фліс</param>
+<param name="Тканина">Полар фліс</param>
+<param name="Комплектація">Худі, штани</param>
+<param name="Капюшон">Є</param>
+<param name="Кишені">Є</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">1.1</param>
+<param name="Габарити в упаковці, см">40х30х10</param>
+</offer>
+<offer id="VS0608BLK5456" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>58</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1470</price>
+<old_price>1970</old_price>
+<price_promo>1370</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0608_black_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0608_black_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0608_black_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0608_black_4.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0608_black_5.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>0608</article>
+<name_ua>Чоловічий теплий костюм з полар флісу з білим кантом: худі з капюшоном і штани на манжетах</name_ua>
+<name_ru>Мужской теплый костюм из полар флиса с белым кантом: худи с капюшоном и брюки на манжетах</name_ru>
+<description_ua>Помітна деталь цього костюма — тонкий білий кант: він іде по рукавах, обрамлює кишеню худі та спускається вздовж штанин, і через нього простий фліс виглядає по-спортивному.
+
+Худі вільне, з капюшоном на шнурку і великою кишенею-кенгуру. Штани на резинці зі шнурком, з кишенями і манжетами внизу. Полар фліс щільний, м'який і дуже теплий, не скочується.
+
+Заміри (обхват грудей / довжина по спині / рукав від шиї / довжина штанів): 46-48 — 116 / 68 / 79 / 108 см; 50-52 — 124 / 70 / 81 / 110 см; 54-56 — 132 / 72 / 83 / 112 см.
+
+Тканина: полар фліс.</description_ua>
+<description_ru>Заметная деталь этого костюма — тонкий белый кант: он идет по рукавам, обрамляет карман худи и спускается вдоль штанин, и благодаря ему простой флис выглядит по-спортивному.
+
+Худи свободное, с капюшоном на шнурке и большим карманом-кенгуру. Брюки на резинке со шнурком, с карманами и манжетами внизу. Полар флис плотный, мягкий и очень теплый, не скатывается.
+
+Замеры (обхват груди / длина по спине / рукав от шеи / длина брюк): 46-48 — 116 / 68 / 79 / 108 см; 50-52 — 124 / 70 / 81 / 110 см; 54-56 — 132 / 72 / 83 / 112 см.
+
+Ткань: полар флис.</description_ru>
+<param name="Колір">Чорний</param>
+<param name="Розмір">54-56</param>
+<param name="Склад">полар фліс</param>
+<param name="Тканина">Полар фліс</param>
+<param name="Комплектація">Худі, штани</param>
+<param name="Капюшон">Є</param>
+<param name="Кишені">Є</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">1.1</param>
+<param name="Габарити в упаковці, см">40х30х10</param>
+</offer>
+<offer id="VS0608GRF4648" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>58</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1470</price>
+<old_price>1970</old_price>
+<price_promo>1370</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0608_graphite_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0608_graphite_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0608_graphite_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0608_graphite_4.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0608_graphite_5.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>0608</article>
+<name_ua>Чоловічий теплий костюм з полар флісу з білим кантом: худі з капюшоном і штани на манжетах</name_ua>
+<name_ru>Мужской теплый костюм из полар флиса с белым кантом: худи с капюшоном и брюки на манжетах</name_ru>
+<description_ua>Помітна деталь цього костюма — тонкий білий кант: він іде по рукавах, обрамлює кишеню худі та спускається вздовж штанин, і через нього простий фліс виглядає по-спортивному.
+
+Худі вільне, з капюшоном на шнурку і великою кишенею-кенгуру. Штани на резинці зі шнурком, з кишенями і манжетами внизу. Полар фліс щільний, м'який і дуже теплий, не скочується.
+
+Заміри (обхват грудей / довжина по спині / рукав від шиї / довжина штанів): 46-48 — 116 / 68 / 79 / 108 см; 50-52 — 124 / 70 / 81 / 110 см; 54-56 — 132 / 72 / 83 / 112 см.
+
+Тканина: полар фліс.</description_ua>
+<description_ru>Заметная деталь этого костюма — тонкий белый кант: он идет по рукавам, обрамляет карман худи и спускается вдоль штанин, и благодаря ему простой флис выглядит по-спортивному.
+
+Худи свободное, с капюшоном на шнурке и большим карманом-кенгуру. Брюки на резинке со шнурком, с карманами и манжетами внизу. Полар флис плотный, мягкий и очень теплый, не скатывается.
+
+Замеры (обхват груди / длина по спине / рукав от шеи / длина брюк): 46-48 — 116 / 68 / 79 / 108 см; 50-52 — 124 / 70 / 81 / 110 см; 54-56 — 132 / 72 / 83 / 112 см.
+
+Ткань: полар флис.</description_ru>
+<param name="Колір">Графітовий</param>
+<param name="Розмір">46-48</param>
+<param name="Склад">полар фліс</param>
+<param name="Тканина">Полар фліс</param>
+<param name="Комплектація">Худі, штани</param>
+<param name="Капюшон">Є</param>
+<param name="Кишені">Є</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">1.1</param>
+<param name="Габарити в упаковці, см">40х30х10</param>
+</offer>
+<offer id="VS0608GRF5052" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>58</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1470</price>
+<old_price>1970</old_price>
+<price_promo>1370</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0608_graphite_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0608_graphite_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0608_graphite_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0608_graphite_4.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0608_graphite_5.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>0608</article>
+<name_ua>Чоловічий теплий костюм з полар флісу з білим кантом: худі з капюшоном і штани на манжетах</name_ua>
+<name_ru>Мужской теплый костюм из полар флиса с белым кантом: худи с капюшоном и брюки на манжетах</name_ru>
+<description_ua>Помітна деталь цього костюма — тонкий білий кант: він іде по рукавах, обрамлює кишеню худі та спускається вздовж штанин, і через нього простий фліс виглядає по-спортивному.
+
+Худі вільне, з капюшоном на шнурку і великою кишенею-кенгуру. Штани на резинці зі шнурком, з кишенями і манжетами внизу. Полар фліс щільний, м'який і дуже теплий, не скочується.
+
+Заміри (обхват грудей / довжина по спині / рукав від шиї / довжина штанів): 46-48 — 116 / 68 / 79 / 108 см; 50-52 — 124 / 70 / 81 / 110 см; 54-56 — 132 / 72 / 83 / 112 см.
+
+Тканина: полар фліс.</description_ua>
+<description_ru>Заметная деталь этого костюма — тонкий белый кант: он идет по рукавам, обрамляет карман худи и спускается вдоль штанин, и благодаря ему простой флис выглядит по-спортивному.
+
+Худи свободное, с капюшоном на шнурке и большим карманом-кенгуру. Брюки на резинке со шнурком, с карманами и манжетами внизу. Полар флис плотный, мягкий и очень теплый, не скатывается.
+
+Замеры (обхват груди / длина по спине / рукав от шеи / длина брюк): 46-48 — 116 / 68 / 79 / 108 см; 50-52 — 124 / 70 / 81 / 110 см; 54-56 — 132 / 72 / 83 / 112 см.
+
+Ткань: полар флис.</description_ru>
+<param name="Колір">Графітовий</param>
+<param name="Розмір">50-52</param>
+<param name="Склад">полар фліс</param>
+<param name="Тканина">Полар фліс</param>
+<param name="Комплектація">Худі, штани</param>
+<param name="Капюшон">Є</param>
+<param name="Кишені">Є</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">1.1</param>
+<param name="Габарити в упаковці, см">40х30х10</param>
+</offer>
+<offer id="VS0608GRF5456" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>58</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1470</price>
+<old_price>1970</old_price>
+<price_promo>1370</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0608_graphite_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0608_graphite_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0608_graphite_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0608_graphite_4.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0608_graphite_5.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>0608</article>
+<name_ua>Чоловічий теплий костюм з полар флісу з білим кантом: худі з капюшоном і штани на манжетах</name_ua>
+<name_ru>Мужской теплый костюм из полар флиса с белым кантом: худи с капюшоном и брюки на манжетах</name_ru>
+<description_ua>Помітна деталь цього костюма — тонкий білий кант: він іде по рукавах, обрамлює кишеню худі та спускається вздовж штанин, і через нього простий фліс виглядає по-спортивному.
+
+Худі вільне, з капюшоном на шнурку і великою кишенею-кенгуру. Штани на резинці зі шнурком, з кишенями і манжетами внизу. Полар фліс щільний, м'який і дуже теплий, не скочується.
+
+Заміри (обхват грудей / довжина по спині / рукав від шиї / довжина штанів): 46-48 — 116 / 68 / 79 / 108 см; 50-52 — 124 / 70 / 81 / 110 см; 54-56 — 132 / 72 / 83 / 112 см.
+
+Тканина: полар фліс.</description_ua>
+<description_ru>Заметная деталь этого костюма — тонкий белый кант: он идет по рукавам, обрамляет карман худи и спускается вдоль штанин, и благодаря ему простой флис выглядит по-спортивному.
+
+Худи свободное, с капюшоном на шнурке и большим карманом-кенгуру. Брюки на резинке со шнурком, с карманами и манжетами внизу. Полар флис плотный, мягкий и очень теплый, не скатывается.
+
+Замеры (обхват груди / длина по спине / рукав от шеи / длина брюк): 46-48 — 116 / 68 / 79 / 108 см; 50-52 — 124 / 70 / 81 / 110 см; 54-56 — 132 / 72 / 83 / 112 см.
+
+Ткань: полар флис.</description_ru>
+<param name="Колір">Графітовий</param>
+<param name="Розмір">54-56</param>
+<param name="Склад">полар фліс</param>
+<param name="Тканина">Полар фліс</param>
+<param name="Комплектація">Худі, штани</param>
+<param name="Капюшон">Є</param>
+<param name="Кишені">Є</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">1.1</param>
+<param name="Габарити в упаковці, см">40х30х10</param>
+</offer>
+<offer id="VS0608CHO4648" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>58</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1470</price>
+<old_price>1970</old_price>
+<price_promo>1370</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0608_chocolate_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0608_chocolate_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0608_chocolate_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0608_chocolate_4.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0608_chocolate_5.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>0608</article>
+<name_ua>Чоловічий теплий костюм з полар флісу з білим кантом: худі з капюшоном і штани на манжетах</name_ua>
+<name_ru>Мужской теплый костюм из полар флиса с белым кантом: худи с капюшоном и брюки на манжетах</name_ru>
+<description_ua>Помітна деталь цього костюма — тонкий білий кант: він іде по рукавах, обрамлює кишеню худі та спускається вздовж штанин, і через нього простий фліс виглядає по-спортивному.
+
+Худі вільне, з капюшоном на шнурку і великою кишенею-кенгуру. Штани на резинці зі шнурком, з кишенями і манжетами внизу. Полар фліс щільний, м'який і дуже теплий, не скочується.
+
+Заміри (обхват грудей / довжина по спині / рукав від шиї / довжина штанів): 46-48 — 116 / 68 / 79 / 108 см; 50-52 — 124 / 70 / 81 / 110 см; 54-56 — 132 / 72 / 83 / 112 см.
+
+Тканина: полар фліс.</description_ua>
+<description_ru>Заметная деталь этого костюма — тонкий белый кант: он идет по рукавам, обрамляет карман худи и спускается вдоль штанин, и благодаря ему простой флис выглядит по-спортивному.
+
+Худи свободное, с капюшоном на шнурке и большим карманом-кенгуру. Брюки на резинке со шнурком, с карманами и манжетами внизу. Полар флис плотный, мягкий и очень теплый, не скатывается.
+
+Замеры (обхват груди / длина по спине / рукав от шеи / длина брюк): 46-48 — 116 / 68 / 79 / 108 см; 50-52 — 124 / 70 / 81 / 110 см; 54-56 — 132 / 72 / 83 / 112 см.
+
+Ткань: полар флис.</description_ru>
+<param name="Колір">Шоколадний</param>
+<param name="Розмір">46-48</param>
+<param name="Склад">полар фліс</param>
+<param name="Тканина">Полар фліс</param>
+<param name="Комплектація">Худі, штани</param>
+<param name="Капюшон">Є</param>
+<param name="Кишені">Є</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">1.1</param>
+<param name="Габарити в упаковці, см">40х30х10</param>
+</offer>
+<offer id="VS0608CHO5052" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>58</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1470</price>
+<old_price>1970</old_price>
+<price_promo>1370</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0608_chocolate_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0608_chocolate_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0608_chocolate_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0608_chocolate_4.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0608_chocolate_5.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>0608</article>
+<name_ua>Чоловічий теплий костюм з полар флісу з білим кантом: худі з капюшоном і штани на манжетах</name_ua>
+<name_ru>Мужской теплый костюм из полар флиса с белым кантом: худи с капюшоном и брюки на манжетах</name_ru>
+<description_ua>Помітна деталь цього костюма — тонкий білий кант: він іде по рукавах, обрамлює кишеню худі та спускається вздовж штанин, і через нього простий фліс виглядає по-спортивному.
+
+Худі вільне, з капюшоном на шнурку і великою кишенею-кенгуру. Штани на резинці зі шнурком, з кишенями і манжетами внизу. Полар фліс щільний, м'який і дуже теплий, не скочується.
+
+Заміри (обхват грудей / довжина по спині / рукав від шиї / довжина штанів): 46-48 — 116 / 68 / 79 / 108 см; 50-52 — 124 / 70 / 81 / 110 см; 54-56 — 132 / 72 / 83 / 112 см.
+
+Тканина: полар фліс.</description_ua>
+<description_ru>Заметная деталь этого костюма — тонкий белый кант: он идет по рукавам, обрамляет карман худи и спускается вдоль штанин, и благодаря ему простой флис выглядит по-спортивному.
+
+Худи свободное, с капюшоном на шнурке и большим карманом-кенгуру. Брюки на резинке со шнурком, с карманами и манжетами внизу. Полар флис плотный, мягкий и очень теплый, не скатывается.
+
+Замеры (обхват груди / длина по спине / рукав от шеи / длина брюк): 46-48 — 116 / 68 / 79 / 108 см; 50-52 — 124 / 70 / 81 / 110 см; 54-56 — 132 / 72 / 83 / 112 см.
+
+Ткань: полар флис.</description_ru>
+<param name="Колір">Шоколадний</param>
+<param name="Розмір">50-52</param>
+<param name="Склад">полар фліс</param>
+<param name="Тканина">Полар фліс</param>
+<param name="Комплектація">Худі, штани</param>
+<param name="Капюшон">Є</param>
+<param name="Кишені">Є</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">1.1</param>
+<param name="Габарити в упаковці, см">40х30х10</param>
+</offer>
+<offer id="VS0608CHO5456" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>58</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1470</price>
+<old_price>1970</old_price>
+<price_promo>1370</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0608_chocolate_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0608_chocolate_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0608_chocolate_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0608_chocolate_4.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0608_chocolate_5.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>0608</article>
+<name_ua>Чоловічий теплий костюм з полар флісу з білим кантом: худі з капюшоном і штани на манжетах</name_ua>
+<name_ru>Мужской теплый костюм из полар флиса с белым кантом: худи с капюшоном и брюки на манжетах</name_ru>
+<description_ua>Помітна деталь цього костюма — тонкий білий кант: він іде по рукавах, обрамлює кишеню худі та спускається вздовж штанин, і через нього простий фліс виглядає по-спортивному.
+
+Худі вільне, з капюшоном на шнурку і великою кишенею-кенгуру. Штани на резинці зі шнурком, з кишенями і манжетами внизу. Полар фліс щільний, м'який і дуже теплий, не скочується.
+
+Заміри (обхват грудей / довжина по спині / рукав від шиї / довжина штанів): 46-48 — 116 / 68 / 79 / 108 см; 50-52 — 124 / 70 / 81 / 110 см; 54-56 — 132 / 72 / 83 / 112 см.
+
+Тканина: полар фліс.</description_ua>
+<description_ru>Заметная деталь этого костюма — тонкий белый кант: он идет по рукавам, обрамляет карман худи и спускается вдоль штанин, и благодаря ему простой флис выглядит по-спортивному.
+
+Худи свободное, с капюшоном на шнурке и большим карманом-кенгуру. Брюки на резинке со шнурком, с карманами и манжетами внизу. Полар флис плотный, мягкий и очень теплый, не скатывается.
+
+Замеры (обхват груди / длина по спине / рукав от шеи / длина брюк): 46-48 — 116 / 68 / 79 / 108 см; 50-52 — 124 / 70 / 81 / 110 см; 54-56 — 132 / 72 / 83 / 112 см.
+
+Ткань: полар флис.</description_ru>
+<param name="Колір">Шоколадний</param>
+<param name="Розмір">54-56</param>
+<param name="Склад">полар фліс</param>
+<param name="Тканина">Полар фліс</param>
+<param name="Комплектація">Худі, штани</param>
+<param name="Капюшон">Є</param>
+<param name="Кишені">Є</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">1.1</param>
+<param name="Габарити в упаковці, см">40х30х10</param>
 </offer>
 </offers>
 </shop>
