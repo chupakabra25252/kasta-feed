@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-11 10:49">
+<yml_catalog date="2026-12-11 10:54">
 <shop>
 <currencies>
 <currency id="UAH" rate="1"/>
@@ -41785,6 +41785,166 @@
 <param name="Рукав">Довгий</param>
 <param name="Силует">Облягаючий</param>
 <param name="Особливості">Вставки з сітки з паєтками</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.4</param>
+<param name="Габарити в упаковці, см">30х25х5</param>
+</offer>
+<offer id="VS1370CHO4244" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>2</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1090</price>
+<old_price>1590</old_price>
+<price_promo>990</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/1370_chocolate_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/1370_chocolate_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/1370_chocolate_3.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>1370</article>
+<name_ua>Оксамитова сукня міді по фігурі з перехресним коміром-халтер і відкритими плечима</name_ua>
+<name_ru>Бархатное платье миди по фигуре с перекрестным воротом-халтер и открытыми плечами</name_ru>
+<description_ua>Лаконічна вечірня сукня без жодного декору: усю роботу тут робить оксамит, що м'яко відбиває світло, і чіткий силует.
+
+Верх перехрещується на грудях і тримається на шиї, тому плечі та руки залишаються відкритими. Нижче сукня щільно облягає фігуру й звужується донизу, довжина міді.
+
+Розміри: 42-44, 44-46.
+
+Тканина: оксамит.</description_ua>
+<description_ru>Лаконичное вечернее платье без какого-либо декора: всю работу здесь делает бархат, мягко отражающий свет, и четкий силуэт.
+
+Верх перекрещивается на груди и держится на шее, поэтому плечи и руки остаются открытыми. Ниже платье плотно облегает фигуру и сужается книзу, длина миди.
+
+Размеры: 42-44, 44-46.
+
+Ткань: бархат.</description_ru>
+<param name="Колір">Шоколадний</param>
+<param name="Розмір">42-44</param>
+<param name="Склад">оксамит</param>
+<param name="Тканина">Оксамит</param>
+<param name="Довжина">Міді</param>
+<param name="Рукав">Без рукавів</param>
+<param name="Силует">Облягаючий</param>
+<param name="Виріз">Халтер</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.4</param>
+<param name="Габарити в упаковці, см">30х25х5</param>
+</offer>
+<offer id="VS1370CHO4446" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>2</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1090</price>
+<old_price>1590</old_price>
+<price_promo>990</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/1370_chocolate_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/1370_chocolate_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/1370_chocolate_3.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>1370</article>
+<name_ua>Оксамитова сукня міді по фігурі з перехресним коміром-халтер і відкритими плечима</name_ua>
+<name_ru>Бархатное платье миди по фигуре с перекрестным воротом-халтер и открытыми плечами</name_ru>
+<description_ua>Лаконічна вечірня сукня без жодного декору: усю роботу тут робить оксамит, що м'яко відбиває світло, і чіткий силует.
+
+Верх перехрещується на грудях і тримається на шиї, тому плечі та руки залишаються відкритими. Нижче сукня щільно облягає фігуру й звужується донизу, довжина міді.
+
+Розміри: 42-44, 44-46.
+
+Тканина: оксамит.</description_ua>
+<description_ru>Лаконичное вечернее платье без какого-либо декора: всю работу здесь делает бархат, мягко отражающий свет, и четкий силуэт.
+
+Верх перекрещивается на груди и держится на шее, поэтому плечи и руки остаются открытыми. Ниже платье плотно облегает фигуру и сужается книзу, длина миди.
+
+Размеры: 42-44, 44-46.
+
+Ткань: бархат.</description_ru>
+<param name="Колір">Шоколадний</param>
+<param name="Розмір">44-46</param>
+<param name="Склад">оксамит</param>
+<param name="Тканина">Оксамит</param>
+<param name="Довжина">Міді</param>
+<param name="Рукав">Без рукавів</param>
+<param name="Силует">Облягаючий</param>
+<param name="Виріз">Халтер</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.4</param>
+<param name="Габарити в упаковці, см">30х25х5</param>
+</offer>
+<offer id="VS1370BLK4244" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>2</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1090</price>
+<old_price>1590</old_price>
+<price_promo>990</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/1370_black_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/1370_black_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/1370_black_3.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>1370</article>
+<name_ua>Оксамитова сукня міді по фігурі з перехресним коміром-халтер і відкритими плечима</name_ua>
+<name_ru>Бархатное платье миди по фигуре с перекрестным воротом-халтер и открытыми плечами</name_ru>
+<description_ua>Лаконічна вечірня сукня без жодного декору: усю роботу тут робить оксамит, що м'яко відбиває світло, і чіткий силует.
+
+Верх перехрещується на грудях і тримається на шиї, тому плечі та руки залишаються відкритими. Нижче сукня щільно облягає фігуру й звужується донизу, довжина міді.
+
+Розміри: 42-44, 44-46.
+
+Тканина: оксамит.</description_ua>
+<description_ru>Лаконичное вечернее платье без какого-либо декора: всю работу здесь делает бархат, мягко отражающий свет, и четкий силуэт.
+
+Верх перекрещивается на груди и держится на шее, поэтому плечи и руки остаются открытыми. Ниже платье плотно облегает фигуру и сужается книзу, длина миди.
+
+Размеры: 42-44, 44-46.
+
+Ткань: бархат.</description_ru>
+<param name="Колір">Чорний</param>
+<param name="Розмір">42-44</param>
+<param name="Склад">оксамит</param>
+<param name="Тканина">Оксамит</param>
+<param name="Довжина">Міді</param>
+<param name="Рукав">Без рукавів</param>
+<param name="Силует">Облягаючий</param>
+<param name="Виріз">Халтер</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.4</param>
+<param name="Габарити в упаковці, см">30х25х5</param>
+</offer>
+<offer id="VS1370BLK4446" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>2</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1090</price>
+<old_price>1590</old_price>
+<price_promo>990</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/1370_black_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/1370_black_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/1370_black_3.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>1370</article>
+<name_ua>Оксамитова сукня міді по фігурі з перехресним коміром-халтер і відкритими плечима</name_ua>
+<name_ru>Бархатное платье миди по фигуре с перекрестным воротом-халтер и открытыми плечами</name_ru>
+<description_ua>Лаконічна вечірня сукня без жодного декору: усю роботу тут робить оксамит, що м'яко відбиває світло, і чіткий силует.
+
+Верх перехрещується на грудях і тримається на шиї, тому плечі та руки залишаються відкритими. Нижче сукня щільно облягає фігуру й звужується донизу, довжина міді.
+
+Розміри: 42-44, 44-46.
+
+Тканина: оксамит.</description_ua>
+<description_ru>Лаконичное вечернее платье без какого-либо декора: всю работу здесь делает бархат, мягко отражающий свет, и четкий силуэт.
+
+Верх перекрещивается на груди и держится на шее, поэтому плечи и руки остаются открытыми. Ниже платье плотно облегает фигуру и сужается книзу, длина миди.
+
+Размеры: 42-44, 44-46.
+
+Ткань: бархат.</description_ru>
+<param name="Колір">Чорний</param>
+<param name="Розмір">44-46</param>
+<param name="Склад">оксамит</param>
+<param name="Тканина">Оксамит</param>
+<param name="Довжина">Міді</param>
+<param name="Рукав">Без рукавів</param>
+<param name="Силует">Облягаючий</param>
+<param name="Виріз">Халтер</param>
 <param name="Країна виробництва">Україна</param>
 <param name="Вага в упаковці, кг">0.4</param>
 <param name="Габарити в упаковці, см">30х25х5</param>
