@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-11 10:32">
+<yml_catalog date="2026-12-11 10:49">
 <shop>
 <currencies>
 <currency id="UAH" rate="1"/>
@@ -41603,6 +41603,188 @@
 <param name="Силует">Облягаючий</param>
 <param name="Особливості">Розріз, підплечники, пояс-стрічка з камінням</param>
 <param name="Довжина виробу, см">96</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.4</param>
+<param name="Габарити в упаковці, см">30х25х5</param>
+</offer>
+<offer id="VS1369MRS4244" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>2</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1220</price>
+<old_price>1720</old_price>
+<price_promo>1120</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/1369_marsala_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/1369_marsala_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/1369_marsala_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/1369_marsala_4.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>1369</article>
+<name_ua>Оксамитова сукня міні по фігурі з V-подібною вставкою з сітки з паєтками</name_ua>
+<name_ru>Бархатное платье мини по фигуре с V-образной вставкой из сетки с пайетками</name_ru>
+<description_ua>Коротка оксамитова сукня, у якій головну роль грають напівпрозорі вставки. Глибокий V-подібний клин від горловини до талії і асиметрична вставка збоку на стегні зроблені з сітки з мереживним візерунком і дрібними паєтками, які мерехтять при кожному русі.
+
+Силует приталений, сукня щільно облягає фігуру. Горловина кругла, рукави довгі, плечі чітко окреслені.
+
+Підійде для новорічної ночі, корпоративу чи вечері в ресторані.
+
+Розміри: 42-44, 44-46.
+
+Тканина: оксамит, сітка з паєтками.</description_ua>
+<description_ru>Короткое бархатное платье, в котором главную роль играют полупрозрачные вставки. Глубокий V-образный клин от горловины до талии и асимметричная вставка сбоку на бедре сделаны из сетки с кружевным узором и мелкими пайетками, которые мерцают при каждом движении.
+
+Силуэт приталенный, платье плотно облегает фигуру. Горловина круглая, рукава длинные, плечи четко очерчены.
+
+Подойдет для новогодней ночи, корпоратива или ужина в ресторане.
+
+Размеры: 42-44, 44-46.
+
+Ткань: бархат, сетка с пайетками.</description_ru>
+<param name="Колір">Марсала</param>
+<param name="Розмір">42-44</param>
+<param name="Склад">оксамит, сітка з паєтками</param>
+<param name="Тканина">Оксамит</param>
+<param name="Довжина">Міні</param>
+<param name="Рукав">Довгий</param>
+<param name="Силует">Облягаючий</param>
+<param name="Особливості">Вставки з сітки з паєтками</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.4</param>
+<param name="Габарити в упаковці, см">30х25х5</param>
+</offer>
+<offer id="VS1369MRS4446" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>2</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1220</price>
+<old_price>1720</old_price>
+<price_promo>1120</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/1369_marsala_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/1369_marsala_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/1369_marsala_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/1369_marsala_4.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>1369</article>
+<name_ua>Оксамитова сукня міні по фігурі з V-подібною вставкою з сітки з паєтками</name_ua>
+<name_ru>Бархатное платье мини по фигуре с V-образной вставкой из сетки с пайетками</name_ru>
+<description_ua>Коротка оксамитова сукня, у якій головну роль грають напівпрозорі вставки. Глибокий V-подібний клин від горловини до талії і асиметрична вставка збоку на стегні зроблені з сітки з мереживним візерунком і дрібними паєтками, які мерехтять при кожному русі.
+
+Силует приталений, сукня щільно облягає фігуру. Горловина кругла, рукави довгі, плечі чітко окреслені.
+
+Підійде для новорічної ночі, корпоративу чи вечері в ресторані.
+
+Розміри: 42-44, 44-46.
+
+Тканина: оксамит, сітка з паєтками.</description_ua>
+<description_ru>Короткое бархатное платье, в котором главную роль играют полупрозрачные вставки. Глубокий V-образный клин от горловины до талии и асимметричная вставка сбоку на бедре сделаны из сетки с кружевным узором и мелкими пайетками, которые мерцают при каждом движении.
+
+Силуэт приталенный, платье плотно облегает фигуру. Горловина круглая, рукава длинные, плечи четко очерчены.
+
+Подойдет для новогодней ночи, корпоратива или ужина в ресторане.
+
+Размеры: 42-44, 44-46.
+
+Ткань: бархат, сетка с пайетками.</description_ru>
+<param name="Колір">Марсала</param>
+<param name="Розмір">44-46</param>
+<param name="Склад">оксамит, сітка з паєтками</param>
+<param name="Тканина">Оксамит</param>
+<param name="Довжина">Міні</param>
+<param name="Рукав">Довгий</param>
+<param name="Силует">Облягаючий</param>
+<param name="Особливості">Вставки з сітки з паєтками</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.4</param>
+<param name="Габарити в упаковці, см">30х25х5</param>
+</offer>
+<offer id="VS1369BLK4244" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>2</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1220</price>
+<old_price>1720</old_price>
+<price_promo>1120</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/1369_black_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/1369_black_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/1369_black_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/1369_black_4.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/1369_black_5.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>1369</article>
+<name_ua>Оксамитова сукня міні по фігурі з V-подібною вставкою з сітки з паєтками</name_ua>
+<name_ru>Бархатное платье мини по фигуре с V-образной вставкой из сетки с пайетками</name_ru>
+<description_ua>Коротка оксамитова сукня, у якій головну роль грають напівпрозорі вставки. Глибокий V-подібний клин від горловини до талії і асиметрична вставка збоку на стегні зроблені з сітки з мереживним візерунком і дрібними паєтками, які мерехтять при кожному русі.
+
+Силует приталений, сукня щільно облягає фігуру. Горловина кругла, рукави довгі, плечі чітко окреслені.
+
+Підійде для новорічної ночі, корпоративу чи вечері в ресторані.
+
+Розміри: 42-44, 44-46.
+
+Тканина: оксамит, сітка з паєтками.</description_ua>
+<description_ru>Короткое бархатное платье, в котором главную роль играют полупрозрачные вставки. Глубокий V-образный клин от горловины до талии и асимметричная вставка сбоку на бедре сделаны из сетки с кружевным узором и мелкими пайетками, которые мерцают при каждом движении.
+
+Силуэт приталенный, платье плотно облегает фигуру. Горловина круглая, рукава длинные, плечи четко очерчены.
+
+Подойдет для новогодней ночи, корпоратива или ужина в ресторане.
+
+Размеры: 42-44, 44-46.
+
+Ткань: бархат, сетка с пайетками.</description_ru>
+<param name="Колір">Чорний</param>
+<param name="Розмір">42-44</param>
+<param name="Склад">оксамит, сітка з паєтками</param>
+<param name="Тканина">Оксамит</param>
+<param name="Довжина">Міні</param>
+<param name="Рукав">Довгий</param>
+<param name="Силует">Облягаючий</param>
+<param name="Особливості">Вставки з сітки з паєтками</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.4</param>
+<param name="Габарити в упаковці, см">30х25х5</param>
+</offer>
+<offer id="VS1369BLK4446" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>2</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1220</price>
+<old_price>1720</old_price>
+<price_promo>1120</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/1369_black_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/1369_black_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/1369_black_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/1369_black_4.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/1369_black_5.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>1369</article>
+<name_ua>Оксамитова сукня міні по фігурі з V-подібною вставкою з сітки з паєтками</name_ua>
+<name_ru>Бархатное платье мини по фигуре с V-образной вставкой из сетки с пайетками</name_ru>
+<description_ua>Коротка оксамитова сукня, у якій головну роль грають напівпрозорі вставки. Глибокий V-подібний клин від горловини до талії і асиметрична вставка збоку на стегні зроблені з сітки з мереживним візерунком і дрібними паєтками, які мерехтять при кожному русі.
+
+Силует приталений, сукня щільно облягає фігуру. Горловина кругла, рукави довгі, плечі чітко окреслені.
+
+Підійде для новорічної ночі, корпоративу чи вечері в ресторані.
+
+Розміри: 42-44, 44-46.
+
+Тканина: оксамит, сітка з паєтками.</description_ua>
+<description_ru>Короткое бархатное платье, в котором главную роль играют полупрозрачные вставки. Глубокий V-образный клин от горловины до талии и асимметричная вставка сбоку на бедре сделаны из сетки с кружевным узором и мелкими пайетками, которые мерцают при каждом движении.
+
+Силуэт приталенный, платье плотно облегает фигуру. Горловина круглая, рукава длинные, плечи четко очерчены.
+
+Подойдет для новогодней ночи, корпоратива или ужина в ресторане.
+
+Размеры: 42-44, 44-46.
+
+Ткань: бархат, сетка с пайетками.</description_ru>
+<param name="Колір">Чорний</param>
+<param name="Розмір">44-46</param>
+<param name="Склад">оксамит, сітка з паєтками</param>
+<param name="Тканина">Оксамит</param>
+<param name="Довжина">Міні</param>
+<param name="Рукав">Довгий</param>
+<param name="Силует">Облягаючий</param>
+<param name="Особливості">Вставки з сітки з паєтками</param>
 <param name="Країна виробництва">Україна</param>
 <param name="Вага в упаковці, кг">0.4</param>
 <param name="Габарити в упаковці, см">30х25х5</param>
