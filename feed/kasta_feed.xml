@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-04 16:48">
+<yml_catalog date="2026-12-11 09:49">
 <shop>
 <currencies>
 <currency id="UAH" rate="1"/>
@@ -41125,6 +41125,88 @@
 <param name="Країна виробництва">Україна</param>
 <param name="Вага в упаковці, кг">0.4</param>
 <param name="Габарити в упаковці, см">30х25х5</param>
+</offer>
+<offer id="VS1762MLK4248" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>6</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1160</price>
+<old_price>1660</old_price>
+<price_promo>1060</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/1762_milk_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/1762_milk_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/1762_milk_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/1762_milk_4.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/1762_milk_5.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>1762</article>
+<name_ua>Світшот оверсайз з тринитки петлі з червоним написом на спині та необробленими краями</name_ua>
+<name_ru>Свитшот оверсайз из трехнитки петли с красной надписью на спине и необработанными краями</name_ru>
+<description_ua>Подовжений світшот вільного крою, який можна носити і як міні-сукню з чоботами. Головна деталь — великий напис червоними літерами на спині, спереди світшот лаконічний.
+
+Краї горловини, рукавів і низу залишені необробленими, це задумана деталь. Тринитка петля м'яка, дихає і добре тримає форму, напис нанесено якісним накатом.
+
+Розмір 42-48 (оверсайз). Заміри: обхват грудей 120 см, довжина 75 см, рукав від горловини 75 см.
+
+Тканина: тринитка петля.</description_ua>
+<description_ru>Удлиненный свитшот свободного кроя, который можно носить и как мини-платье с сапогами. Главная деталь — крупная надпись красными буквами на спине, спереди свитшот лаконичный.
+
+Края горловины, рукавов и низа оставлены необработанными, это задуманная деталь. Трехнитка петля мягкая, дышит и хорошо держит форму, надпись нанесена качественным накатом.
+
+Размер 42-48 (оверсайз). Замеры: обхват груди 120 см, длина 75 см, рукав от горловины 75 см.
+
+Ткань: трехнитка петля.</description_ru>
+<param name="Колір">Молочний</param>
+<param name="Розмір">42-48</param>
+<param name="Склад">тринитка петля</param>
+<param name="Тканина">Тринитка петля</param>
+<param name="Рукав">Довгий</param>
+<param name="Декор">Напис</param>
+<param name="Напівобхват грудей, см">60</param>
+<param name="Довжина виробу, см">75</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.5</param>
+<param name="Габарити в упаковці, см">35х30х6</param>
+</offer>
+<offer id="VS1762BLK4248" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>6</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1160</price>
+<old_price>1660</old_price>
+<price_promo>1060</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/1762_black_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/1762_black_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/1762_black_3.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>1762</article>
+<name_ua>Світшот оверсайз з тринитки петлі з червоним написом на спині та необробленими краями</name_ua>
+<name_ru>Свитшот оверсайз из трехнитки петли с красной надписью на спине и необработанными краями</name_ru>
+<description_ua>Подовжений світшот вільного крою, який можна носити і як міні-сукню з чоботами. Головна деталь — великий напис червоними літерами на спині, спереди світшот лаконічний.
+
+Краї горловини, рукавів і низу залишені необробленими, це задумана деталь. Тринитка петля м'яка, дихає і добре тримає форму, напис нанесено якісним накатом.
+
+Розмір 42-48 (оверсайз). Заміри: обхват грудей 120 см, довжина 75 см, рукав від горловини 75 см.
+
+Тканина: тринитка петля.</description_ua>
+<description_ru>Удлиненный свитшот свободного кроя, который можно носить и как мини-платье с сапогами. Главная деталь — крупная надпись красными буквами на спине, спереди свитшот лаконичный.
+
+Края горловины, рукавов и низа оставлены необработанными, это задуманная деталь. Трехнитка петля мягкая, дышит и хорошо держит форму, надпись нанесена качественным накатом.
+
+Размер 42-48 (оверсайз). Замеры: обхват груди 120 см, длина 75 см, рукав от горловины 75 см.
+
+Ткань: трехнитка петля.</description_ru>
+<param name="Колір">Чорний</param>
+<param name="Розмір">42-48</param>
+<param name="Склад">тринитка петля</param>
+<param name="Тканина">Тринитка петля</param>
+<param name="Рукав">Довгий</param>
+<param name="Декор">Напис</param>
+<param name="Напівобхват грудей, см">60</param>
+<param name="Довжина виробу, см">75</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.5</param>
+<param name="Габарити в упаковці, см">35х30х6</param>
 </offer>
 </offers>
 </shop>
