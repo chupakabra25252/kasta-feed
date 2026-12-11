@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-11 11:10">
+<yml_catalog date="2026-12-11 11:31">
 <shop>
 <currencies>
 <currency id="UAH" rate="1"/>
@@ -42827,6 +42827,580 @@
 <param name="Країна виробництва">Україна</param>
 <param name="Вага в упаковці, кг">1.0</param>
 <param name="Габарити в упаковці, см">40х30х10</param>
+</offer>
+<offer id="VS4033BLK4246" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>7</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1490</price>
+<old_price>1990</old_price>
+<price_promo>1390</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/4033_black_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/4033_black_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/4033_black_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/4033_black_4.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/4033_black_5.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/4033_black_6.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>4033</article>
+<name_ua>Тепла махрова піжама Тедді з об'ємним візерунком коси: світшот і штани на манжетах</name_ua>
+<name_ru>Теплая махровая пижама Тедди с объемным узором косы: свитшот и брюки на манжетах</name_ru>
+<description_ua>Пухнаста махра Тедді з рельєфними косами виглядає як в'язаний светр, але на дотик значно м'якша і не колеться. У такій піжамі тепло навіть у прохолодній квартирі.
+
+Кофта вільна, з круглою горловиною і довгими рукавами на манжетах. Штани на резинці, теж вільні, зібрані манжетами внизу, тому не задираються і не збираються на щиколотках.
+
+Заміри по виробу (обхват грудей / обхват талії / обхват стегон / довжина кофти / рукав / довжина штанів): 42-46 — 106 / 60-70 / 102 / 60 / 62 / 103 см; 48-52 — 114 / 78-88 / 110 / 62 / 62 / 103 см.
+
+Тканина: махра Тедді.</description_ua>
+<description_ru>Пушистая махра Тедди с рельефными косами выглядит как вязаный свитер, но на ощупь гораздо мягче и не колется. В такой пижаме тепло даже в прохладной квартире.
+
+Кофта свободная, с круглой горловиной и длинными рукавами на манжетах. Брюки на резинке, тоже свободные, собраны манжетами внизу, поэтому не задираются и не собираются на щиколотках.
+
+Замеры по изделию (обхват груди / обхват талии / обхват бедер / длина кофты / рукав / длина брюк): 42-46 — 106 / 60-70 / 102 / 60 / 62 / 103 см; 48-52 — 114 / 78-88 / 110 / 62 / 62 / 103 см.
+
+Ткань: махра Тедди.</description_ru>
+<param name="Колір">Чорний</param>
+<param name="Розмір">42-46</param>
+<param name="Склад">махра тедді</param>
+<param name="Тканина">Махра Тедді</param>
+<param name="Комплектація">Кофта, штани</param>
+<param name="Рукав">Довгий</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.8</param>
+<param name="Габарити в упаковці, см">35х30х8</param>
+</offer>
+<offer id="VS4033BLK4852" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>7</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1490</price>
+<old_price>1990</old_price>
+<price_promo>1390</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/4033_black_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/4033_black_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/4033_black_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/4033_black_4.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/4033_black_5.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/4033_black_6.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>4033</article>
+<name_ua>Тепла махрова піжама Тедді з об'ємним візерунком коси: світшот і штани на манжетах</name_ua>
+<name_ru>Теплая махровая пижама Тедди с объемным узором косы: свитшот и брюки на манжетах</name_ru>
+<description_ua>Пухнаста махра Тедді з рельєфними косами виглядає як в'язаний светр, але на дотик значно м'якша і не колеться. У такій піжамі тепло навіть у прохолодній квартирі.
+
+Кофта вільна, з круглою горловиною і довгими рукавами на манжетах. Штани на резинці, теж вільні, зібрані манжетами внизу, тому не задираються і не збираються на щиколотках.
+
+Заміри по виробу (обхват грудей / обхват талії / обхват стегон / довжина кофти / рукав / довжина штанів): 42-46 — 106 / 60-70 / 102 / 60 / 62 / 103 см; 48-52 — 114 / 78-88 / 110 / 62 / 62 / 103 см.
+
+Тканина: махра Тедді.</description_ua>
+<description_ru>Пушистая махра Тедди с рельефными косами выглядит как вязаный свитер, но на ощупь гораздо мягче и не колется. В такой пижаме тепло даже в прохладной квартире.
+
+Кофта свободная, с круглой горловиной и длинными рукавами на манжетах. Брюки на резинке, тоже свободные, собраны манжетами внизу, поэтому не задираются и не собираются на щиколотках.
+
+Замеры по изделию (обхват груди / обхват талии / обхват бедер / длина кофты / рукав / длина брюк): 42-46 — 106 / 60-70 / 102 / 60 / 62 / 103 см; 48-52 — 114 / 78-88 / 110 / 62 / 62 / 103 см.
+
+Ткань: махра Тедди.</description_ru>
+<param name="Колір">Чорний</param>
+<param name="Розмір">48-52</param>
+<param name="Склад">махра тедді</param>
+<param name="Тканина">Махра Тедді</param>
+<param name="Комплектація">Кофта, штани</param>
+<param name="Рукав">Довгий</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.8</param>
+<param name="Габарити в упаковці, см">35х30х8</param>
+</offer>
+<offer id="VS4033CHO4246" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>7</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1490</price>
+<old_price>1990</old_price>
+<price_promo>1390</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/4033_chocolate_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/4033_chocolate_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/4033_chocolate_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/4033_chocolate_4.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/4033_chocolate_5.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/4033_chocolate_6.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>4033</article>
+<name_ua>Тепла махрова піжама Тедді з об'ємним візерунком коси: світшот і штани на манжетах</name_ua>
+<name_ru>Теплая махровая пижама Тедди с объемным узором косы: свитшот и брюки на манжетах</name_ru>
+<description_ua>Пухнаста махра Тедді з рельєфними косами виглядає як в'язаний светр, але на дотик значно м'якша і не колеться. У такій піжамі тепло навіть у прохолодній квартирі.
+
+Кофта вільна, з круглою горловиною і довгими рукавами на манжетах. Штани на резинці, теж вільні, зібрані манжетами внизу, тому не задираються і не збираються на щиколотках.
+
+Заміри по виробу (обхват грудей / обхват талії / обхват стегон / довжина кофти / рукав / довжина штанів): 42-46 — 106 / 60-70 / 102 / 60 / 62 / 103 см; 48-52 — 114 / 78-88 / 110 / 62 / 62 / 103 см.
+
+Тканина: махра Тедді.</description_ua>
+<description_ru>Пушистая махра Тедди с рельефными косами выглядит как вязаный свитер, но на ощупь гораздо мягче и не колется. В такой пижаме тепло даже в прохладной квартире.
+
+Кофта свободная, с круглой горловиной и длинными рукавами на манжетах. Брюки на резинке, тоже свободные, собраны манжетами внизу, поэтому не задираются и не собираются на щиколотках.
+
+Замеры по изделию (обхват груди / обхват талии / обхват бедер / длина кофты / рукав / длина брюк): 42-46 — 106 / 60-70 / 102 / 60 / 62 / 103 см; 48-52 — 114 / 78-88 / 110 / 62 / 62 / 103 см.
+
+Ткань: махра Тедди.</description_ru>
+<param name="Колір">Шоколадний</param>
+<param name="Розмір">42-46</param>
+<param name="Склад">махра тедді</param>
+<param name="Тканина">Махра Тедді</param>
+<param name="Комплектація">Кофта, штани</param>
+<param name="Рукав">Довгий</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.8</param>
+<param name="Габарити в упаковці, см">35х30х8</param>
+</offer>
+<offer id="VS4033CHO4852" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>7</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1490</price>
+<old_price>1990</old_price>
+<price_promo>1390</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/4033_chocolate_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/4033_chocolate_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/4033_chocolate_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/4033_chocolate_4.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/4033_chocolate_5.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/4033_chocolate_6.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>4033</article>
+<name_ua>Тепла махрова піжама Тедді з об'ємним візерунком коси: світшот і штани на манжетах</name_ua>
+<name_ru>Теплая махровая пижама Тедди с объемным узором косы: свитшот и брюки на манжетах</name_ru>
+<description_ua>Пухнаста махра Тедді з рельєфними косами виглядає як в'язаний светр, але на дотик значно м'якша і не колеться. У такій піжамі тепло навіть у прохолодній квартирі.
+
+Кофта вільна, з круглою горловиною і довгими рукавами на манжетах. Штани на резинці, теж вільні, зібрані манжетами внизу, тому не задираються і не збираються на щиколотках.
+
+Заміри по виробу (обхват грудей / обхват талії / обхват стегон / довжина кофти / рукав / довжина штанів): 42-46 — 106 / 60-70 / 102 / 60 / 62 / 103 см; 48-52 — 114 / 78-88 / 110 / 62 / 62 / 103 см.
+
+Тканина: махра Тедді.</description_ua>
+<description_ru>Пушистая махра Тедди с рельефными косами выглядит как вязаный свитер, но на ощупь гораздо мягче и не колется. В такой пижаме тепло даже в прохладной квартире.
+
+Кофта свободная, с круглой горловиной и длинными рукавами на манжетах. Брюки на резинке, тоже свободные, собраны манжетами внизу, поэтому не задираются и не собираются на щиколотках.
+
+Замеры по изделию (обхват груди / обхват талии / обхват бедер / длина кофты / рукав / длина брюк): 42-46 — 106 / 60-70 / 102 / 60 / 62 / 103 см; 48-52 — 114 / 78-88 / 110 / 62 / 62 / 103 см.
+
+Ткань: махра Тедди.</description_ru>
+<param name="Колір">Шоколадний</param>
+<param name="Розмір">48-52</param>
+<param name="Склад">махра тедді</param>
+<param name="Тканина">Махра Тедді</param>
+<param name="Комплектація">Кофта, штани</param>
+<param name="Рукав">Довгий</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.8</param>
+<param name="Габарити в упаковці, см">35х30х8</param>
+</offer>
+<offer id="VS4033GRF4246" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>7</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1490</price>
+<old_price>1990</old_price>
+<price_promo>1390</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/4033_graphite_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/4033_graphite_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/4033_graphite_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/4033_graphite_4.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/4033_graphite_5.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/4033_graphite_6.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>4033</article>
+<name_ua>Тепла махрова піжама Тедді з об'ємним візерунком коси: світшот і штани на манжетах</name_ua>
+<name_ru>Теплая махровая пижама Тедди с объемным узором косы: свитшот и брюки на манжетах</name_ru>
+<description_ua>Пухнаста махра Тедді з рельєфними косами виглядає як в'язаний светр, але на дотик значно м'якша і не колеться. У такій піжамі тепло навіть у прохолодній квартирі.
+
+Кофта вільна, з круглою горловиною і довгими рукавами на манжетах. Штани на резинці, теж вільні, зібрані манжетами внизу, тому не задираються і не збираються на щиколотках.
+
+Заміри по виробу (обхват грудей / обхват талії / обхват стегон / довжина кофти / рукав / довжина штанів): 42-46 — 106 / 60-70 / 102 / 60 / 62 / 103 см; 48-52 — 114 / 78-88 / 110 / 62 / 62 / 103 см.
+
+Тканина: махра Тедді.</description_ua>
+<description_ru>Пушистая махра Тедди с рельефными косами выглядит как вязаный свитер, но на ощупь гораздо мягче и не колется. В такой пижаме тепло даже в прохладной квартире.
+
+Кофта свободная, с круглой горловиной и длинными рукавами на манжетах. Брюки на резинке, тоже свободные, собраны манжетами внизу, поэтому не задираются и не собираются на щиколотках.
+
+Замеры по изделию (обхват груди / обхват талии / обхват бедер / длина кофты / рукав / длина брюк): 42-46 — 106 / 60-70 / 102 / 60 / 62 / 103 см; 48-52 — 114 / 78-88 / 110 / 62 / 62 / 103 см.
+
+Ткань: махра Тедди.</description_ru>
+<param name="Колір">Графітовий</param>
+<param name="Розмір">42-46</param>
+<param name="Склад">махра тедді</param>
+<param name="Тканина">Махра Тедді</param>
+<param name="Комплектація">Кофта, штани</param>
+<param name="Рукав">Довгий</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.8</param>
+<param name="Габарити в упаковці, см">35х30х8</param>
+</offer>
+<offer id="VS4033GRF4852" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>7</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1490</price>
+<old_price>1990</old_price>
+<price_promo>1390</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/4033_graphite_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/4033_graphite_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/4033_graphite_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/4033_graphite_4.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/4033_graphite_5.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/4033_graphite_6.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>4033</article>
+<name_ua>Тепла махрова піжама Тедді з об'ємним візерунком коси: світшот і штани на манжетах</name_ua>
+<name_ru>Теплая махровая пижама Тедди с объемным узором косы: свитшот и брюки на манжетах</name_ru>
+<description_ua>Пухнаста махра Тедді з рельєфними косами виглядає як в'язаний светр, але на дотик значно м'якша і не колеться. У такій піжамі тепло навіть у прохолодній квартирі.
+
+Кофта вільна, з круглою горловиною і довгими рукавами на манжетах. Штани на резинці, теж вільні, зібрані манжетами внизу, тому не задираються і не збираються на щиколотках.
+
+Заміри по виробу (обхват грудей / обхват талії / обхват стегон / довжина кофти / рукав / довжина штанів): 42-46 — 106 / 60-70 / 102 / 60 / 62 / 103 см; 48-52 — 114 / 78-88 / 110 / 62 / 62 / 103 см.
+
+Тканина: махра Тедді.</description_ua>
+<description_ru>Пушистая махра Тедди с рельефными косами выглядит как вязаный свитер, но на ощупь гораздо мягче и не колется. В такой пижаме тепло даже в прохладной квартире.
+
+Кофта свободная, с круглой горловиной и длинными рукавами на манжетах. Брюки на резинке, тоже свободные, собраны манжетами внизу, поэтому не задираются и не собираются на щиколотках.
+
+Замеры по изделию (обхват груди / обхват талии / обхват бедер / длина кофты / рукав / длина брюк): 42-46 — 106 / 60-70 / 102 / 60 / 62 / 103 см; 48-52 — 114 / 78-88 / 110 / 62 / 62 / 103 см.
+
+Ткань: махра Тедди.</description_ru>
+<param name="Колір">Графітовий</param>
+<param name="Розмір">48-52</param>
+<param name="Склад">махра тедді</param>
+<param name="Тканина">Махра Тедді</param>
+<param name="Комплектація">Кофта, штани</param>
+<param name="Рукав">Довгий</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.8</param>
+<param name="Габарити в упаковці, см">35х30х8</param>
+</offer>
+<offer id="VS4033PNK4246" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>7</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1490</price>
+<old_price>1990</old_price>
+<price_promo>1390</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/4033_pink_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/4033_pink_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/4033_pink_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/4033_pink_4.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/4033_pink_5.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/4033_pink_6.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>4033</article>
+<name_ua>Тепла махрова піжама Тедді з об'ємним візерунком коси: світшот і штани на манжетах</name_ua>
+<name_ru>Теплая махровая пижама Тедди с объемным узором косы: свитшот и брюки на манжетах</name_ru>
+<description_ua>Пухнаста махра Тедді з рельєфними косами виглядає як в'язаний светр, але на дотик значно м'якша і не колеться. У такій піжамі тепло навіть у прохолодній квартирі.
+
+Кофта вільна, з круглою горловиною і довгими рукавами на манжетах. Штани на резинці, теж вільні, зібрані манжетами внизу, тому не задираються і не збираються на щиколотках.
+
+Заміри по виробу (обхват грудей / обхват талії / обхват стегон / довжина кофти / рукав / довжина штанів): 42-46 — 106 / 60-70 / 102 / 60 / 62 / 103 см; 48-52 — 114 / 78-88 / 110 / 62 / 62 / 103 см.
+
+Тканина: махра Тедді.</description_ua>
+<description_ru>Пушистая махра Тедди с рельефными косами выглядит как вязаный свитер, но на ощупь гораздо мягче и не колется. В такой пижаме тепло даже в прохладной квартире.
+
+Кофта свободная, с круглой горловиной и длинными рукавами на манжетах. Брюки на резинке, тоже свободные, собраны манжетами внизу, поэтому не задираются и не собираются на щиколотках.
+
+Замеры по изделию (обхват груди / обхват талии / обхват бедер / длина кофты / рукав / длина брюк): 42-46 — 106 / 60-70 / 102 / 60 / 62 / 103 см; 48-52 — 114 / 78-88 / 110 / 62 / 62 / 103 см.
+
+Ткань: махра Тедди.</description_ru>
+<param name="Колір">Рожевий</param>
+<param name="Розмір">42-46</param>
+<param name="Склад">махра тедді</param>
+<param name="Тканина">Махра Тедді</param>
+<param name="Комплектація">Кофта, штани</param>
+<param name="Рукав">Довгий</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.8</param>
+<param name="Габарити в упаковці, см">35х30х8</param>
+</offer>
+<offer id="VS4033PNK4852" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>7</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1490</price>
+<old_price>1990</old_price>
+<price_promo>1390</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/4033_pink_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/4033_pink_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/4033_pink_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/4033_pink_4.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/4033_pink_5.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/4033_pink_6.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>4033</article>
+<name_ua>Тепла махрова піжама Тедді з об'ємним візерунком коси: світшот і штани на манжетах</name_ua>
+<name_ru>Теплая махровая пижама Тедди с объемным узором косы: свитшот и брюки на манжетах</name_ru>
+<description_ua>Пухнаста махра Тедді з рельєфними косами виглядає як в'язаний светр, але на дотик значно м'якша і не колеться. У такій піжамі тепло навіть у прохолодній квартирі.
+
+Кофта вільна, з круглою горловиною і довгими рукавами на манжетах. Штани на резинці, теж вільні, зібрані манжетами внизу, тому не задираються і не збираються на щиколотках.
+
+Заміри по виробу (обхват грудей / обхват талії / обхват стегон / довжина кофти / рукав / довжина штанів): 42-46 — 106 / 60-70 / 102 / 60 / 62 / 103 см; 48-52 — 114 / 78-88 / 110 / 62 / 62 / 103 см.
+
+Тканина: махра Тедді.</description_ua>
+<description_ru>Пушистая махра Тедди с рельефными косами выглядит как вязаный свитер, но на ощупь гораздо мягче и не колется. В такой пижаме тепло даже в прохладной квартире.
+
+Кофта свободная, с круглой горловиной и длинными рукавами на манжетах. Брюки на резинке, тоже свободные, собраны манжетами внизу, поэтому не задираются и не собираются на щиколотках.
+
+Замеры по изделию (обхват груди / обхват талии / обхват бедер / длина кофты / рукав / длина брюк): 42-46 — 106 / 60-70 / 102 / 60 / 62 / 103 см; 48-52 — 114 / 78-88 / 110 / 62 / 62 / 103 см.
+
+Ткань: махра Тедди.</description_ru>
+<param name="Колір">Рожевий</param>
+<param name="Розмір">48-52</param>
+<param name="Склад">махра тедді</param>
+<param name="Тканина">Махра Тедді</param>
+<param name="Комплектація">Кофта, штани</param>
+<param name="Рукав">Довгий</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.8</param>
+<param name="Габарити в упаковці, см">35х30х8</param>
+</offer>
+<offer id="VS4033BLU4246" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>7</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1490</price>
+<old_price>1990</old_price>
+<price_promo>1390</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/4033_blue_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/4033_blue_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/4033_blue_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/4033_blue_4.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/4033_blue_5.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/4033_blue_6.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>4033</article>
+<name_ua>Тепла махрова піжама Тедді з об'ємним візерунком коси: світшот і штани на манжетах</name_ua>
+<name_ru>Теплая махровая пижама Тедди с объемным узором косы: свитшот и брюки на манжетах</name_ru>
+<description_ua>Пухнаста махра Тедді з рельєфними косами виглядає як в'язаний светр, але на дотик значно м'якша і не колеться. У такій піжамі тепло навіть у прохолодній квартирі.
+
+Кофта вільна, з круглою горловиною і довгими рукавами на манжетах. Штани на резинці, теж вільні, зібрані манжетами внизу, тому не задираються і не збираються на щиколотках.
+
+Заміри по виробу (обхват грудей / обхват талії / обхват стегон / довжина кофти / рукав / довжина штанів): 42-46 — 106 / 60-70 / 102 / 60 / 62 / 103 см; 48-52 — 114 / 78-88 / 110 / 62 / 62 / 103 см.
+
+Тканина: махра Тедді.</description_ua>
+<description_ru>Пушистая махра Тедди с рельефными косами выглядит как вязаный свитер, но на ощупь гораздо мягче и не колется. В такой пижаме тепло даже в прохладной квартире.
+
+Кофта свободная, с круглой горловиной и длинными рукавами на манжетах. Брюки на резинке, тоже свободные, собраны манжетами внизу, поэтому не задираются и не собираются на щиколотках.
+
+Замеры по изделию (обхват груди / обхват талии / обхват бедер / длина кофты / рукав / длина брюк): 42-46 — 106 / 60-70 / 102 / 60 / 62 / 103 см; 48-52 — 114 / 78-88 / 110 / 62 / 62 / 103 см.
+
+Ткань: махра Тедди.</description_ru>
+<param name="Колір">Блакитний</param>
+<param name="Розмір">42-46</param>
+<param name="Склад">махра тедді</param>
+<param name="Тканина">Махра Тедді</param>
+<param name="Комплектація">Кофта, штани</param>
+<param name="Рукав">Довгий</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.8</param>
+<param name="Габарити в упаковці, см">35х30х8</param>
+</offer>
+<offer id="VS4033BLU4852" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>7</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1490</price>
+<old_price>1990</old_price>
+<price_promo>1390</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/4033_blue_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/4033_blue_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/4033_blue_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/4033_blue_4.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/4033_blue_5.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/4033_blue_6.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>4033</article>
+<name_ua>Тепла махрова піжама Тедді з об'ємним візерунком коси: світшот і штани на манжетах</name_ua>
+<name_ru>Теплая махровая пижама Тедди с объемным узором косы: свитшот и брюки на манжетах</name_ru>
+<description_ua>Пухнаста махра Тедді з рельєфними косами виглядає як в'язаний светр, але на дотик значно м'якша і не колеться. У такій піжамі тепло навіть у прохолодній квартирі.
+
+Кофта вільна, з круглою горловиною і довгими рукавами на манжетах. Штани на резинці, теж вільні, зібрані манжетами внизу, тому не задираються і не збираються на щиколотках.
+
+Заміри по виробу (обхват грудей / обхват талії / обхват стегон / довжина кофти / рукав / довжина штанів): 42-46 — 106 / 60-70 / 102 / 60 / 62 / 103 см; 48-52 — 114 / 78-88 / 110 / 62 / 62 / 103 см.
+
+Тканина: махра Тедді.</description_ua>
+<description_ru>Пушистая махра Тедди с рельефными косами выглядит как вязаный свитер, но на ощупь гораздо мягче и не колется. В такой пижаме тепло даже в прохладной квартире.
+
+Кофта свободная, с круглой горловиной и длинными рукавами на манжетах. Брюки на резинке, тоже свободные, собраны манжетами внизу, поэтому не задираются и не собираются на щиколотках.
+
+Замеры по изделию (обхват груди / обхват талии / обхват бедер / длина кофты / рукав / длина брюк): 42-46 — 106 / 60-70 / 102 / 60 / 62 / 103 см; 48-52 — 114 / 78-88 / 110 / 62 / 62 / 103 см.
+
+Ткань: махра Тедди.</description_ru>
+<param name="Колір">Блакитний</param>
+<param name="Розмір">48-52</param>
+<param name="Склад">махра тедді</param>
+<param name="Тканина">Махра Тедді</param>
+<param name="Комплектація">Кофта, штани</param>
+<param name="Рукав">Довгий</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.8</param>
+<param name="Габарити в упаковці, см">35х30х8</param>
+</offer>
+<offer id="VS4033MLK4246" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>7</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1490</price>
+<old_price>1990</old_price>
+<price_promo>1390</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/4033_milk_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/4033_milk_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/4033_milk_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/4033_milk_4.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/4033_milk_5.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/4033_milk_6.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>4033</article>
+<name_ua>Тепла махрова піжама Тедді з об'ємним візерунком коси: світшот і штани на манжетах</name_ua>
+<name_ru>Теплая махровая пижама Тедди с объемным узором косы: свитшот и брюки на манжетах</name_ru>
+<description_ua>Пухнаста махра Тедді з рельєфними косами виглядає як в'язаний светр, але на дотик значно м'якша і не колеться. У такій піжамі тепло навіть у прохолодній квартирі.
+
+Кофта вільна, з круглою горловиною і довгими рукавами на манжетах. Штани на резинці, теж вільні, зібрані манжетами внизу, тому не задираються і не збираються на щиколотках.
+
+Заміри по виробу (обхват грудей / обхват талії / обхват стегон / довжина кофти / рукав / довжина штанів): 42-46 — 106 / 60-70 / 102 / 60 / 62 / 103 см; 48-52 — 114 / 78-88 / 110 / 62 / 62 / 103 см.
+
+Тканина: махра Тедді.</description_ua>
+<description_ru>Пушистая махра Тедди с рельефными косами выглядит как вязаный свитер, но на ощупь гораздо мягче и не колется. В такой пижаме тепло даже в прохладной квартире.
+
+Кофта свободная, с круглой горловиной и длинными рукавами на манжетах. Брюки на резинке, тоже свободные, собраны манжетами внизу, поэтому не задираются и не собираются на щиколотках.
+
+Замеры по изделию (обхват груди / обхват талии / обхват бедер / длина кофты / рукав / длина брюк): 42-46 — 106 / 60-70 / 102 / 60 / 62 / 103 см; 48-52 — 114 / 78-88 / 110 / 62 / 62 / 103 см.
+
+Ткань: махра Тедди.</description_ru>
+<param name="Колір">Молочний</param>
+<param name="Розмір">42-46</param>
+<param name="Склад">махра тедді</param>
+<param name="Тканина">Махра Тедді</param>
+<param name="Комплектація">Кофта, штани</param>
+<param name="Рукав">Довгий</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.8</param>
+<param name="Габарити в упаковці, см">35х30х8</param>
+</offer>
+<offer id="VS4033MLK4852" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>7</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1490</price>
+<old_price>1990</old_price>
+<price_promo>1390</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/4033_milk_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/4033_milk_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/4033_milk_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/4033_milk_4.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/4033_milk_5.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/4033_milk_6.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>4033</article>
+<name_ua>Тепла махрова піжама Тедді з об'ємним візерунком коси: світшот і штани на манжетах</name_ua>
+<name_ru>Теплая махровая пижама Тедди с объемным узором косы: свитшот и брюки на манжетах</name_ru>
+<description_ua>Пухнаста махра Тедді з рельєфними косами виглядає як в'язаний светр, але на дотик значно м'якша і не колеться. У такій піжамі тепло навіть у прохолодній квартирі.
+
+Кофта вільна, з круглою горловиною і довгими рукавами на манжетах. Штани на резинці, теж вільні, зібрані манжетами внизу, тому не задираються і не збираються на щиколотках.
+
+Заміри по виробу (обхват грудей / обхват талії / обхват стегон / довжина кофти / рукав / довжина штанів): 42-46 — 106 / 60-70 / 102 / 60 / 62 / 103 см; 48-52 — 114 / 78-88 / 110 / 62 / 62 / 103 см.
+
+Тканина: махра Тедді.</description_ua>
+<description_ru>Пушистая махра Тедди с рельефными косами выглядит как вязаный свитер, но на ощупь гораздо мягче и не колется. В такой пижаме тепло даже в прохладной квартире.
+
+Кофта свободная, с круглой горловиной и длинными рукавами на манжетах. Брюки на резинке, тоже свободные, собраны манжетами внизу, поэтому не задираются и не собираются на щиколотках.
+
+Замеры по изделию (обхват груди / обхват талии / обхват бедер / длина кофты / рукав / длина брюк): 42-46 — 106 / 60-70 / 102 / 60 / 62 / 103 см; 48-52 — 114 / 78-88 / 110 / 62 / 62 / 103 см.
+
+Ткань: махра Тедди.</description_ru>
+<param name="Колір">Молочний</param>
+<param name="Розмір">48-52</param>
+<param name="Склад">махра тедді</param>
+<param name="Тканина">Махра Тедді</param>
+<param name="Комплектація">Кофта, штани</param>
+<param name="Рукав">Довгий</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.8</param>
+<param name="Габарити в упаковці, см">35х30х8</param>
+</offer>
+<offer id="VS4033BEG4246" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>7</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1490</price>
+<old_price>1990</old_price>
+<price_promo>1390</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/4033_beige_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/4033_beige_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/4033_beige_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/4033_beige_4.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/4033_beige_5.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/4033_beige_6.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>4033</article>
+<name_ua>Тепла махрова піжама Тедді з об'ємним візерунком коси: світшот і штани на манжетах</name_ua>
+<name_ru>Теплая махровая пижама Тедди с объемным узором косы: свитшот и брюки на манжетах</name_ru>
+<description_ua>Пухнаста махра Тедді з рельєфними косами виглядає як в'язаний светр, але на дотик значно м'якша і не колеться. У такій піжамі тепло навіть у прохолодній квартирі.
+
+Кофта вільна, з круглою горловиною і довгими рукавами на манжетах. Штани на резинці, теж вільні, зібрані манжетами внизу, тому не задираються і не збираються на щиколотках.
+
+Заміри по виробу (обхват грудей / обхват талії / обхват стегон / довжина кофти / рукав / довжина штанів): 42-46 — 106 / 60-70 / 102 / 60 / 62 / 103 см; 48-52 — 114 / 78-88 / 110 / 62 / 62 / 103 см.
+
+Тканина: махра Тедді.</description_ua>
+<description_ru>Пушистая махра Тедди с рельефными косами выглядит как вязаный свитер, но на ощупь гораздо мягче и не колется. В такой пижаме тепло даже в прохладной квартире.
+
+Кофта свободная, с круглой горловиной и длинными рукавами на манжетах. Брюки на резинке, тоже свободные, собраны манжетами внизу, поэтому не задираются и не собираются на щиколотках.
+
+Замеры по изделию (обхват груди / обхват талии / обхват бедер / длина кофты / рукав / длина брюк): 42-46 — 106 / 60-70 / 102 / 60 / 62 / 103 см; 48-52 — 114 / 78-88 / 110 / 62 / 62 / 103 см.
+
+Ткань: махра Тедди.</description_ru>
+<param name="Колір">Бежевий</param>
+<param name="Розмір">42-46</param>
+<param name="Склад">махра тедді</param>
+<param name="Тканина">Махра Тедді</param>
+<param name="Комплектація">Кофта, штани</param>
+<param name="Рукав">Довгий</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.8</param>
+<param name="Габарити в упаковці, см">35х30х8</param>
+</offer>
+<offer id="VS4033BEG4852" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>7</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1490</price>
+<old_price>1990</old_price>
+<price_promo>1390</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/4033_beige_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/4033_beige_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/4033_beige_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/4033_beige_4.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/4033_beige_5.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/4033_beige_6.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>4033</article>
+<name_ua>Тепла махрова піжама Тедді з об'ємним візерунком коси: світшот і штани на манжетах</name_ua>
+<name_ru>Теплая махровая пижама Тедди с объемным узором косы: свитшот и брюки на манжетах</name_ru>
+<description_ua>Пухнаста махра Тедді з рельєфними косами виглядає як в'язаний светр, але на дотик значно м'якша і не колеться. У такій піжамі тепло навіть у прохолодній квартирі.
+
+Кофта вільна, з круглою горловиною і довгими рукавами на манжетах. Штани на резинці, теж вільні, зібрані манжетами внизу, тому не задираються і не збираються на щиколотках.
+
+Заміри по виробу (обхват грудей / обхват талії / обхват стегон / довжина кофти / рукав / довжина штанів): 42-46 — 106 / 60-70 / 102 / 60 / 62 / 103 см; 48-52 — 114 / 78-88 / 110 / 62 / 62 / 103 см.
+
+Тканина: махра Тедді.</description_ua>
+<description_ru>Пушистая махра Тедди с рельефными косами выглядит как вязаный свитер, но на ощупь гораздо мягче и не колется. В такой пижаме тепло даже в прохладной квартире.
+
+Кофта свободная, с круглой горловиной и длинными рукавами на манжетах. Брюки на резинке, тоже свободные, собраны манжетами внизу, поэтому не задираются и не собираются на щиколотках.
+
+Замеры по изделию (обхват груди / обхват талии / обхват бедер / длина кофты / рукав / длина брюк): 42-46 — 106 / 60-70 / 102 / 60 / 62 / 103 см; 48-52 — 114 / 78-88 / 110 / 62 / 62 / 103 см.
+
+Ткань: махра Тедди.</description_ru>
+<param name="Колір">Бежевий</param>
+<param name="Розмір">48-52</param>
+<param name="Склад">махра тедді</param>
+<param name="Тканина">Махра Тедді</param>
+<param name="Комплектація">Кофта, штани</param>
+<param name="Рукав">Довгий</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.8</param>
+<param name="Габарити в упаковці, см">35х30х8</param>
 </offer>
 </offers>
 </shop>
