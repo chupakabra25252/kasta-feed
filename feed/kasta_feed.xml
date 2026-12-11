@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-11 11:31">
+<yml_catalog date="2026-12-11 11:53">
 <shop>
 <currencies>
 <currency id="UAH" rate="1"/>
@@ -68,6 +68,7 @@
 <category id="61">Піжами для дівчаток</category>
 <category id="62">Жіночі термоколготки</category>
 <category id="63">Дитячі спортивні костюми</category>
+<category id="64">Чоловічі худі</category>
 </categories>
 <offers>
 <offer id="VS781BLK4244" available="true">
@@ -43400,6 +43401,375 @@
 <param name="Рукав">Довгий</param>
 <param name="Країна виробництва">Україна</param>
 <param name="Вага в упаковці, кг">0.8</param>
+<param name="Габарити в упаковці, см">35х30х8</param>
+</offer>
+<offer id="VS0610BLK4648" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>64</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1210</price>
+<old_price>1710</old_price>
+<price_promo>1110</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0610_black_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0610_black_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0610_black_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0610_black_4.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>0610</article>
+<name_ua>Чоловіча флісова кофта на блискавці з подвійним капюшоном і рукавами реглан</name_ua>
+<name_ru>Мужская флисовая кофта на молнии с двойным капюшоном и рукавами реглан</name_ru>
+<description_ua>Тепла кофта на кожен день, яку можна носити замість легкої куртки в прохолодну погоду або під куртку взимку.
+
+Застібається на блискавку на всю довжину, капюшон подвійний і добре тримає форму. Рукави реглан не обмежують рухів, по низу і на манжетах щільні резинки. Дві бокові кишені закриваються на блискавки. Двосторонній фліс щільний і дуже теплий, не кошлатиться.
+
+Заміри (обхват грудей / довжина по спині / довжина рукава): 46-48 — 104 / 68 / 74 см; 50-52 — 116 / 74 / 76 см; 54-56 — 124 / 80 / 78 см.
+
+Тканина: двосторонній фліс.</description_ua>
+<description_ru>Теплая кофта на каждый день, которую можно носить вместо легкой куртки в прохладную погоду или под куртку зимой.
+
+Застегивается на молнию на всю длину, капюшон двойной и хорошо держит форму. Рукава реглан не сковывают движений, по низу и на манжетах плотные резинки. Два боковых кармана закрываются на молнии. Двусторонний флис плотный и очень теплый, не скатывается.
+
+Замеры (обхват груди / длина по спине / длина рукава): 46-48 — 104 / 68 / 74 см; 50-52 — 116 / 74 / 76 см; 54-56 — 124 / 80 / 78 см.
+
+Ткань: двусторонний флис.</description_ru>
+<param name="Колір">Чорний</param>
+<param name="Розмір">46-48</param>
+<param name="Склад">фліс</param>
+<param name="Тканина">Фліс</param>
+<param name="Застібка">Блискавка</param>
+<param name="Капюшон">Є</param>
+<param name="Кишені">Є</param>
+<param name="Рукав">Довгий</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.6</param>
+<param name="Габарити в упаковці, см">35х30х8</param>
+</offer>
+<offer id="VS0610BLK5052" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>64</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1210</price>
+<old_price>1710</old_price>
+<price_promo>1110</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0610_black_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0610_black_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0610_black_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0610_black_4.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>0610</article>
+<name_ua>Чоловіча флісова кофта на блискавці з подвійним капюшоном і рукавами реглан</name_ua>
+<name_ru>Мужская флисовая кофта на молнии с двойным капюшоном и рукавами реглан</name_ru>
+<description_ua>Тепла кофта на кожен день, яку можна носити замість легкої куртки в прохолодну погоду або під куртку взимку.
+
+Застібається на блискавку на всю довжину, капюшон подвійний і добре тримає форму. Рукави реглан не обмежують рухів, по низу і на манжетах щільні резинки. Дві бокові кишені закриваються на блискавки. Двосторонній фліс щільний і дуже теплий, не кошлатиться.
+
+Заміри (обхват грудей / довжина по спині / довжина рукава): 46-48 — 104 / 68 / 74 см; 50-52 — 116 / 74 / 76 см; 54-56 — 124 / 80 / 78 см.
+
+Тканина: двосторонній фліс.</description_ua>
+<description_ru>Теплая кофта на каждый день, которую можно носить вместо легкой куртки в прохладную погоду или под куртку зимой.
+
+Застегивается на молнию на всю длину, капюшон двойной и хорошо держит форму. Рукава реглан не сковывают движений, по низу и на манжетах плотные резинки. Два боковых кармана закрываются на молнии. Двусторонний флис плотный и очень теплый, не скатывается.
+
+Замеры (обхват груди / длина по спине / длина рукава): 46-48 — 104 / 68 / 74 см; 50-52 — 116 / 74 / 76 см; 54-56 — 124 / 80 / 78 см.
+
+Ткань: двусторонний флис.</description_ru>
+<param name="Колір">Чорний</param>
+<param name="Розмір">50-52</param>
+<param name="Склад">фліс</param>
+<param name="Тканина">Фліс</param>
+<param name="Застібка">Блискавка</param>
+<param name="Капюшон">Є</param>
+<param name="Кишені">Є</param>
+<param name="Рукав">Довгий</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.6</param>
+<param name="Габарити в упаковці, см">35х30х8</param>
+</offer>
+<offer id="VS0610BLK5456" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>64</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1210</price>
+<old_price>1710</old_price>
+<price_promo>1110</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0610_black_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0610_black_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0610_black_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0610_black_4.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>0610</article>
+<name_ua>Чоловіча флісова кофта на блискавці з подвійним капюшоном і рукавами реглан</name_ua>
+<name_ru>Мужская флисовая кофта на молнии с двойным капюшоном и рукавами реглан</name_ru>
+<description_ua>Тепла кофта на кожен день, яку можна носити замість легкої куртки в прохолодну погоду або під куртку взимку.
+
+Застібається на блискавку на всю довжину, капюшон подвійний і добре тримає форму. Рукави реглан не обмежують рухів, по низу і на манжетах щільні резинки. Дві бокові кишені закриваються на блискавки. Двосторонній фліс щільний і дуже теплий, не кошлатиться.
+
+Заміри (обхват грудей / довжина по спині / довжина рукава): 46-48 — 104 / 68 / 74 см; 50-52 — 116 / 74 / 76 см; 54-56 — 124 / 80 / 78 см.
+
+Тканина: двосторонній фліс.</description_ua>
+<description_ru>Теплая кофта на каждый день, которую можно носить вместо легкой куртки в прохладную погоду или под куртку зимой.
+
+Застегивается на молнию на всю длину, капюшон двойной и хорошо держит форму. Рукава реглан не сковывают движений, по низу и на манжетах плотные резинки. Два боковых кармана закрываются на молнии. Двусторонний флис плотный и очень теплый, не скатывается.
+
+Замеры (обхват груди / длина по спине / длина рукава): 46-48 — 104 / 68 / 74 см; 50-52 — 116 / 74 / 76 см; 54-56 — 124 / 80 / 78 см.
+
+Ткань: двусторонний флис.</description_ru>
+<param name="Колір">Чорний</param>
+<param name="Розмір">54-56</param>
+<param name="Склад">фліс</param>
+<param name="Тканина">Фліс</param>
+<param name="Застібка">Блискавка</param>
+<param name="Капюшон">Є</param>
+<param name="Кишені">Є</param>
+<param name="Рукав">Довгий</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.6</param>
+<param name="Габарити в упаковці, см">35х30х8</param>
+</offer>
+<offer id="VS0610GRF4648" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>64</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1210</price>
+<old_price>1710</old_price>
+<price_promo>1110</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0610_graphite_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0610_graphite_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0610_graphite_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0610_graphite_4.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>0610</article>
+<name_ua>Чоловіча флісова кофта на блискавці з подвійним капюшоном і рукавами реглан</name_ua>
+<name_ru>Мужская флисовая кофта на молнии с двойным капюшоном и рукавами реглан</name_ru>
+<description_ua>Тепла кофта на кожен день, яку можна носити замість легкої куртки в прохолодну погоду або під куртку взимку.
+
+Застібається на блискавку на всю довжину, капюшон подвійний і добре тримає форму. Рукави реглан не обмежують рухів, по низу і на манжетах щільні резинки. Дві бокові кишені закриваються на блискавки. Двосторонній фліс щільний і дуже теплий, не кошлатиться.
+
+Заміри (обхват грудей / довжина по спині / довжина рукава): 46-48 — 104 / 68 / 74 см; 50-52 — 116 / 74 / 76 см; 54-56 — 124 / 80 / 78 см.
+
+Тканина: двосторонній фліс.</description_ua>
+<description_ru>Теплая кофта на каждый день, которую можно носить вместо легкой куртки в прохладную погоду или под куртку зимой.
+
+Застегивается на молнию на всю длину, капюшон двойной и хорошо держит форму. Рукава реглан не сковывают движений, по низу и на манжетах плотные резинки. Два боковых кармана закрываются на молнии. Двусторонний флис плотный и очень теплый, не скатывается.
+
+Замеры (обхват груди / длина по спине / длина рукава): 46-48 — 104 / 68 / 74 см; 50-52 — 116 / 74 / 76 см; 54-56 — 124 / 80 / 78 см.
+
+Ткань: двусторонний флис.</description_ru>
+<param name="Колір">Графітовий</param>
+<param name="Розмір">46-48</param>
+<param name="Склад">фліс</param>
+<param name="Тканина">Фліс</param>
+<param name="Застібка">Блискавка</param>
+<param name="Капюшон">Є</param>
+<param name="Кишені">Є</param>
+<param name="Рукав">Довгий</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.6</param>
+<param name="Габарити в упаковці, см">35х30х8</param>
+</offer>
+<offer id="VS0610GRF5052" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>64</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1210</price>
+<old_price>1710</old_price>
+<price_promo>1110</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0610_graphite_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0610_graphite_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0610_graphite_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0610_graphite_4.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>0610</article>
+<name_ua>Чоловіча флісова кофта на блискавці з подвійним капюшоном і рукавами реглан</name_ua>
+<name_ru>Мужская флисовая кофта на молнии с двойным капюшоном и рукавами реглан</name_ru>
+<description_ua>Тепла кофта на кожен день, яку можна носити замість легкої куртки в прохолодну погоду або під куртку взимку.
+
+Застібається на блискавку на всю довжину, капюшон подвійний і добре тримає форму. Рукави реглан не обмежують рухів, по низу і на манжетах щільні резинки. Дві бокові кишені закриваються на блискавки. Двосторонній фліс щільний і дуже теплий, не кошлатиться.
+
+Заміри (обхват грудей / довжина по спині / довжина рукава): 46-48 — 104 / 68 / 74 см; 50-52 — 116 / 74 / 76 см; 54-56 — 124 / 80 / 78 см.
+
+Тканина: двосторонній фліс.</description_ua>
+<description_ru>Теплая кофта на каждый день, которую можно носить вместо легкой куртки в прохладную погоду или под куртку зимой.
+
+Застегивается на молнию на всю длину, капюшон двойной и хорошо держит форму. Рукава реглан не сковывают движений, по низу и на манжетах плотные резинки. Два боковых кармана закрываются на молнии. Двусторонний флис плотный и очень теплый, не скатывается.
+
+Замеры (обхват груди / длина по спине / длина рукава): 46-48 — 104 / 68 / 74 см; 50-52 — 116 / 74 / 76 см; 54-56 — 124 / 80 / 78 см.
+
+Ткань: двусторонний флис.</description_ru>
+<param name="Колір">Графітовий</param>
+<param name="Розмір">50-52</param>
+<param name="Склад">фліс</param>
+<param name="Тканина">Фліс</param>
+<param name="Застібка">Блискавка</param>
+<param name="Капюшон">Є</param>
+<param name="Кишені">Є</param>
+<param name="Рукав">Довгий</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.6</param>
+<param name="Габарити в упаковці, см">35х30х8</param>
+</offer>
+<offer id="VS0610GRF5456" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>64</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1210</price>
+<old_price>1710</old_price>
+<price_promo>1110</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0610_graphite_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0610_graphite_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0610_graphite_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0610_graphite_4.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>0610</article>
+<name_ua>Чоловіча флісова кофта на блискавці з подвійним капюшоном і рукавами реглан</name_ua>
+<name_ru>Мужская флисовая кофта на молнии с двойным капюшоном и рукавами реглан</name_ru>
+<description_ua>Тепла кофта на кожен день, яку можна носити замість легкої куртки в прохолодну погоду або під куртку взимку.
+
+Застібається на блискавку на всю довжину, капюшон подвійний і добре тримає форму. Рукави реглан не обмежують рухів, по низу і на манжетах щільні резинки. Дві бокові кишені закриваються на блискавки. Двосторонній фліс щільний і дуже теплий, не кошлатиться.
+
+Заміри (обхват грудей / довжина по спині / довжина рукава): 46-48 — 104 / 68 / 74 см; 50-52 — 116 / 74 / 76 см; 54-56 — 124 / 80 / 78 см.
+
+Тканина: двосторонній фліс.</description_ua>
+<description_ru>Теплая кофта на каждый день, которую можно носить вместо легкой куртки в прохладную погоду или под куртку зимой.
+
+Застегивается на молнию на всю длину, капюшон двойной и хорошо держит форму. Рукава реглан не сковывают движений, по низу и на манжетах плотные резинки. Два боковых кармана закрываются на молнии. Двусторонний флис плотный и очень теплый, не скатывается.
+
+Замеры (обхват груди / длина по спине / длина рукава): 46-48 — 104 / 68 / 74 см; 50-52 — 116 / 74 / 76 см; 54-56 — 124 / 80 / 78 см.
+
+Ткань: двусторонний флис.</description_ru>
+<param name="Колір">Графітовий</param>
+<param name="Розмір">54-56</param>
+<param name="Склад">фліс</param>
+<param name="Тканина">Фліс</param>
+<param name="Застібка">Блискавка</param>
+<param name="Капюшон">Є</param>
+<param name="Кишені">Є</param>
+<param name="Рукав">Довгий</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.6</param>
+<param name="Габарити в упаковці, см">35х30х8</param>
+</offer>
+<offer id="VS0610TPE4648" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>64</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1210</price>
+<old_price>1710</old_price>
+<price_promo>1110</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0610_taupe_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0610_taupe_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0610_taupe_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0610_taupe_4.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>0610</article>
+<name_ua>Чоловіча флісова кофта на блискавці з подвійним капюшоном і рукавами реглан</name_ua>
+<name_ru>Мужская флисовая кофта на молнии с двойным капюшоном и рукавами реглан</name_ru>
+<description_ua>Тепла кофта на кожен день, яку можна носити замість легкої куртки в прохолодну погоду або під куртку взимку.
+
+Застібається на блискавку на всю довжину, капюшон подвійний і добре тримає форму. Рукави реглан не обмежують рухів, по низу і на манжетах щільні резинки. Дві бокові кишені закриваються на блискавки. Двосторонній фліс щільний і дуже теплий, не кошлатиться.
+
+Заміри (обхват грудей / довжина по спині / довжина рукава): 46-48 — 104 / 68 / 74 см; 50-52 — 116 / 74 / 76 см; 54-56 — 124 / 80 / 78 см.
+
+Тканина: двосторонній фліс.</description_ua>
+<description_ru>Теплая кофта на каждый день, которую можно носить вместо легкой куртки в прохладную погоду или под куртку зимой.
+
+Застегивается на молнию на всю длину, капюшон двойной и хорошо держит форму. Рукава реглан не сковывают движений, по низу и на манжетах плотные резинки. Два боковых кармана закрываются на молнии. Двусторонний флис плотный и очень теплый, не скатывается.
+
+Замеры (обхват груди / длина по спине / длина рукава): 46-48 — 104 / 68 / 74 см; 50-52 — 116 / 74 / 76 см; 54-56 — 124 / 80 / 78 см.
+
+Ткань: двусторонний флис.</description_ru>
+<param name="Колір">Тауп</param>
+<param name="Розмір">46-48</param>
+<param name="Склад">фліс</param>
+<param name="Тканина">Фліс</param>
+<param name="Застібка">Блискавка</param>
+<param name="Капюшон">Є</param>
+<param name="Кишені">Є</param>
+<param name="Рукав">Довгий</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.6</param>
+<param name="Габарити в упаковці, см">35х30х8</param>
+</offer>
+<offer id="VS0610TPE5052" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>64</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1210</price>
+<old_price>1710</old_price>
+<price_promo>1110</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0610_taupe_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0610_taupe_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0610_taupe_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0610_taupe_4.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>0610</article>
+<name_ua>Чоловіча флісова кофта на блискавці з подвійним капюшоном і рукавами реглан</name_ua>
+<name_ru>Мужская флисовая кофта на молнии с двойным капюшоном и рукавами реглан</name_ru>
+<description_ua>Тепла кофта на кожен день, яку можна носити замість легкої куртки в прохолодну погоду або під куртку взимку.
+
+Застібається на блискавку на всю довжину, капюшон подвійний і добре тримає форму. Рукави реглан не обмежують рухів, по низу і на манжетах щільні резинки. Дві бокові кишені закриваються на блискавки. Двосторонній фліс щільний і дуже теплий, не кошлатиться.
+
+Заміри (обхват грудей / довжина по спині / довжина рукава): 46-48 — 104 / 68 / 74 см; 50-52 — 116 / 74 / 76 см; 54-56 — 124 / 80 / 78 см.
+
+Тканина: двосторонній фліс.</description_ua>
+<description_ru>Теплая кофта на каждый день, которую можно носить вместо легкой куртки в прохладную погоду или под куртку зимой.
+
+Застегивается на молнию на всю длину, капюшон двойной и хорошо держит форму. Рукава реглан не сковывают движений, по низу и на манжетах плотные резинки. Два боковых кармана закрываются на молнии. Двусторонний флис плотный и очень теплый, не скатывается.
+
+Замеры (обхват груди / длина по спине / длина рукава): 46-48 — 104 / 68 / 74 см; 50-52 — 116 / 74 / 76 см; 54-56 — 124 / 80 / 78 см.
+
+Ткань: двусторонний флис.</description_ru>
+<param name="Колір">Тауп</param>
+<param name="Розмір">50-52</param>
+<param name="Склад">фліс</param>
+<param name="Тканина">Фліс</param>
+<param name="Застібка">Блискавка</param>
+<param name="Капюшон">Є</param>
+<param name="Кишені">Є</param>
+<param name="Рукав">Довгий</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.6</param>
+<param name="Габарити в упаковці, см">35х30х8</param>
+</offer>
+<offer id="VS0610TPE5456" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>64</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1210</price>
+<old_price>1710</old_price>
+<price_promo>1110</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0610_taupe_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0610_taupe_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0610_taupe_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0610_taupe_4.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>0610</article>
+<name_ua>Чоловіча флісова кофта на блискавці з подвійним капюшоном і рукавами реглан</name_ua>
+<name_ru>Мужская флисовая кофта на молнии с двойным капюшоном и рукавами реглан</name_ru>
+<description_ua>Тепла кофта на кожен день, яку можна носити замість легкої куртки в прохолодну погоду або під куртку взимку.
+
+Застібається на блискавку на всю довжину, капюшон подвійний і добре тримає форму. Рукави реглан не обмежують рухів, по низу і на манжетах щільні резинки. Дві бокові кишені закриваються на блискавки. Двосторонній фліс щільний і дуже теплий, не кошлатиться.
+
+Заміри (обхват грудей / довжина по спині / довжина рукава): 46-48 — 104 / 68 / 74 см; 50-52 — 116 / 74 / 76 см; 54-56 — 124 / 80 / 78 см.
+
+Тканина: двосторонній фліс.</description_ua>
+<description_ru>Теплая кофта на каждый день, которую можно носить вместо легкой куртки в прохладную погоду или под куртку зимой.
+
+Застегивается на молнию на всю длину, капюшон двойной и хорошо держит форму. Рукава реглан не сковывают движений, по низу и на манжетах плотные резинки. Два боковых кармана закрываются на молнии. Двусторонний флис плотный и очень теплый, не скатывается.
+
+Замеры (обхват груди / длина по спине / длина рукава): 46-48 — 104 / 68 / 74 см; 50-52 — 116 / 74 / 76 см; 54-56 — 124 / 80 / 78 см.
+
+Ткань: двусторонний флис.</description_ru>
+<param name="Колір">Тауп</param>
+<param name="Розмір">54-56</param>
+<param name="Склад">фліс</param>
+<param name="Тканина">Фліс</param>
+<param name="Застібка">Блискавка</param>
+<param name="Капюшон">Є</param>
+<param name="Кишені">Є</param>
+<param name="Рукав">Довгий</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.6</param>
 <param name="Габарити в упаковці, см">35х30х8</param>
 </offer>
 </offers>
