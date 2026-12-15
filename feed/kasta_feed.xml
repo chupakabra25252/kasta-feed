@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-15 19:08">
+<yml_catalog date="2026-12-15 19:11">
 <shop>
 <currencies>
 <currency id="UAH" rate="1"/>
@@ -46391,6 +46391,82 @@
 <param name="Комплектація">Кофта, шорти</param>
 <param name="Країна виробництва">Україна</param>
 <param name="Вага в упаковці, кг">0.4</param>
+<param name="Габарити в упаковці, см">30х25х5</param>
+</offer>
+<offer id="VS404MLK4244" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>3</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1420</price>
+<old_price>1920</old_price>
+<price_promo>1320</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/404_milk_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/404_milk_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/404_milk_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/404_milk_4.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/404_milk_5.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/404_milk_6.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>404</article>
+<name_ua>Новорічний комбінезон-шорти в рубчик з довгим рукавом і застібкою на ґудзики</name_ua>
+<name_ru>Новогодний комбинезон-шорты в рубчик с длинным рукавом и застёжкой на пуговицы</name_ru>
+<description_ua>Затишний святковий комбінезон для новорічних вихідних удома, ранкової кави та фото під ялинкою. Також гарна ідея для подарунка подрузі.
+
+Крій облягаючий: довгі рукави, V-подібний виріз із планкою на ґудзиках, короткі шорти з хвилястим краєм. Світлий фон прикрашений червоно-рожевим новорічним візерунком.
+
+Тканина: рубчик.
+Розміри: 42-44, 46-48.</description_ua>
+<description_ru>Уютный праздничный комбинезон для новогодних выходных дома, утреннего кофе и фото под ёлкой. Также хорошая идея для подарка подруге.
+
+Крой облегающий: длинные рукава, V-образный вырез с планкой на пуговицах, короткие шорты с волнистым краем. Светлый фон украшен красно-розовым новогодним узором.
+
+Ткань: рубчик.
+Размеры: 42-44, 46-48.</description_ru>
+<param name="Колір">Молочний</param>
+<param name="Розмір">42-44</param>
+<param name="Склад">трикотаж рубчик</param>
+<param name="Тканина">Рубчик</param>
+<param name="Рукав">Довгий</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.3</param>
+<param name="Габарити в упаковці, см">30х25х5</param>
+</offer>
+<offer id="VS404MLK4648" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>3</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1420</price>
+<old_price>1920</old_price>
+<price_promo>1320</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/404_milk_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/404_milk_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/404_milk_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/404_milk_4.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/404_milk_5.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/404_milk_6.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>404</article>
+<name_ua>Новорічний комбінезон-шорти в рубчик з довгим рукавом і застібкою на ґудзики</name_ua>
+<name_ru>Новогодний комбинезон-шорты в рубчик с длинным рукавом и застёжкой на пуговицы</name_ru>
+<description_ua>Затишний святковий комбінезон для новорічних вихідних удома, ранкової кави та фото під ялинкою. Також гарна ідея для подарунка подрузі.
+
+Крій облягаючий: довгі рукави, V-подібний виріз із планкою на ґудзиках, короткі шорти з хвилястим краєм. Світлий фон прикрашений червоно-рожевим новорічним візерунком.
+
+Тканина: рубчик.
+Розміри: 42-44, 46-48.</description_ua>
+<description_ru>Уютный праздничный комбинезон для новогодних выходных дома, утреннего кофе и фото под ёлкой. Также хорошая идея для подарка подруге.
+
+Крой облегающий: длинные рукава, V-образный вырез с планкой на пуговицах, короткие шорты с волнистым краем. Светлый фон украшен красно-розовым новогодним узором.
+
+Ткань: рубчик.
+Размеры: 42-44, 46-48.</description_ru>
+<param name="Колір">Молочний</param>
+<param name="Розмір">46-48</param>
+<param name="Склад">трикотаж рубчик</param>
+<param name="Тканина">Рубчик</param>
+<param name="Рукав">Довгий</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.3</param>
 <param name="Габарити в упаковці, см">30х25х5</param>
 </offer>
 </offers>
