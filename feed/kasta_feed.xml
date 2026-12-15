@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-15 17:56">
+<yml_catalog date="2026-12-15 18:15">
 <shop>
 <currencies>
 <currency id="UAH" rate="1"/>
@@ -45598,6 +45598,294 @@
 <param name="Тканина">Фліс</param>
 <param name="Країна виробництва тканини">Туреччина</param>
 <param name="Застібка">Блискавка</param>
+<param name="Комплектація">Кофта, штани</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.9</param>
+<param name="Габарити в упаковці, см">40х30х10</param>
+</offer>
+<offer id="VS108MLK4244" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>5</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1480</price>
+<old_price>1980</old_price>
+<price_promo>1380</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/108_milk_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/108_milk_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/108_milk_3.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>108</article>
+<name_ua>Флісовий костюм оверсайз: кофта з коміром-стійкою на блискавці і широкі штани</name_ua>
+<name_ru>Флисовый костюм оверсайз: кофта с воротником-стойкой на молнии и широкие брюки</name_ru>
+<description_ua>Костюм для тих, хто взимку не хоче вибирати між теплом і гарним виглядом. Двосторонній фліс м'який з обох боків, тому кофту можна носити просто на футболку.
+
+Кофта вільного крою з високим коміром-стійкою, коротка блискавка до грудей, рукави об'ємні, на манжетах. Штани широкі й прямі, на резинці зі шнурком.
+
+Тканина: двосторонній фліс, Туреччина.
+Розміри: 42-44, 46-48.</description_ua>
+<description_ru>Костюм для тех, кто зимой не хочет выбирать между теплом и хорошим видом. Двусторонний флис мягкий с обеих сторон, поэтому кофту можно носить прямо на футболку.
+
+Кофта свободного кроя с высоким воротником-стойкой, короткая молния до груди, рукава объёмные, на манжетах. Брюки широкие и прямые, на резинке со шнурком.
+
+Ткань: двусторонний флис, Турция.
+Размеры: 42-44, 46-48.</description_ru>
+<param name="Колір">Молочний</param>
+<param name="Розмір">42-44</param>
+<param name="Склад">фліс</param>
+<param name="Тканина">Фліс</param>
+<param name="Країна виробництва тканини">Туреччина</param>
+<param name="Комплектація">Кофта, штани</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.9</param>
+<param name="Габарити в упаковці, см">40х30х10</param>
+</offer>
+<offer id="VS108MLK4648" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>5</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1480</price>
+<old_price>1980</old_price>
+<price_promo>1380</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/108_milk_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/108_milk_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/108_milk_3.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>108</article>
+<name_ua>Флісовий костюм оверсайз: кофта з коміром-стійкою на блискавці і широкі штани</name_ua>
+<name_ru>Флисовый костюм оверсайз: кофта с воротником-стойкой на молнии и широкие брюки</name_ru>
+<description_ua>Костюм для тих, хто взимку не хоче вибирати між теплом і гарним виглядом. Двосторонній фліс м'який з обох боків, тому кофту можна носити просто на футболку.
+
+Кофта вільного крою з високим коміром-стійкою, коротка блискавка до грудей, рукави об'ємні, на манжетах. Штани широкі й прямі, на резинці зі шнурком.
+
+Тканина: двосторонній фліс, Туреччина.
+Розміри: 42-44, 46-48.</description_ua>
+<description_ru>Костюм для тех, кто зимой не хочет выбирать между теплом и хорошим видом. Двусторонний флис мягкий с обеих сторон, поэтому кофту можно носить прямо на футболку.
+
+Кофта свободного кроя с высоким воротником-стойкой, короткая молния до груди, рукава объёмные, на манжетах. Брюки широкие и прямые, на резинке со шнурком.
+
+Ткань: двусторонний флис, Турция.
+Размеры: 42-44, 46-48.</description_ru>
+<param name="Колір">Молочний</param>
+<param name="Розмір">46-48</param>
+<param name="Склад">фліс</param>
+<param name="Тканина">Фліс</param>
+<param name="Країна виробництва тканини">Туреччина</param>
+<param name="Комплектація">Кофта, штани</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.9</param>
+<param name="Габарити в упаковці, см">40х30х10</param>
+</offer>
+<offer id="VS108GRF4244" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>5</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1480</price>
+<old_price>1980</old_price>
+<price_promo>1380</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/108_graphite_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/108_graphite_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/108_graphite_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/108_graphite_4.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>108</article>
+<name_ua>Флісовий костюм оверсайз: кофта з коміром-стійкою на блискавці і широкі штани</name_ua>
+<name_ru>Флисовый костюм оверсайз: кофта с воротником-стойкой на молнии и широкие брюки</name_ru>
+<description_ua>Костюм для тих, хто взимку не хоче вибирати між теплом і гарним виглядом. Двосторонній фліс м'який з обох боків, тому кофту можна носити просто на футболку.
+
+Кофта вільного крою з високим коміром-стійкою, коротка блискавка до грудей, рукави об'ємні, на манжетах. Штани широкі й прямі, на резинці зі шнурком.
+
+Тканина: двосторонній фліс, Туреччина.
+Розміри: 42-44, 46-48.</description_ua>
+<description_ru>Костюм для тех, кто зимой не хочет выбирать между теплом и хорошим видом. Двусторонний флис мягкий с обеих сторон, поэтому кофту можно носить прямо на футболку.
+
+Кофта свободного кроя с высоким воротником-стойкой, короткая молния до груди, рукава объёмные, на манжетах. Брюки широкие и прямые, на резинке со шнурком.
+
+Ткань: двусторонний флис, Турция.
+Размеры: 42-44, 46-48.</description_ru>
+<param name="Колір">Графітовий</param>
+<param name="Розмір">42-44</param>
+<param name="Склад">фліс</param>
+<param name="Тканина">Фліс</param>
+<param name="Країна виробництва тканини">Туреччина</param>
+<param name="Комплектація">Кофта, штани</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.9</param>
+<param name="Габарити в упаковці, см">40х30х10</param>
+</offer>
+<offer id="VS108GRF4648" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>5</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1480</price>
+<old_price>1980</old_price>
+<price_promo>1380</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/108_graphite_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/108_graphite_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/108_graphite_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/108_graphite_4.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>108</article>
+<name_ua>Флісовий костюм оверсайз: кофта з коміром-стійкою на блискавці і широкі штани</name_ua>
+<name_ru>Флисовый костюм оверсайз: кофта с воротником-стойкой на молнии и широкие брюки</name_ru>
+<description_ua>Костюм для тих, хто взимку не хоче вибирати між теплом і гарним виглядом. Двосторонній фліс м'який з обох боків, тому кофту можна носити просто на футболку.
+
+Кофта вільного крою з високим коміром-стійкою, коротка блискавка до грудей, рукави об'ємні, на манжетах. Штани широкі й прямі, на резинці зі шнурком.
+
+Тканина: двосторонній фліс, Туреччина.
+Розміри: 42-44, 46-48.</description_ua>
+<description_ru>Костюм для тех, кто зимой не хочет выбирать между теплом и хорошим видом. Двусторонний флис мягкий с обеих сторон, поэтому кофту можно носить прямо на футболку.
+
+Кофта свободного кроя с высоким воротником-стойкой, короткая молния до груди, рукава объёмные, на манжетах. Брюки широкие и прямые, на резинке со шнурком.
+
+Ткань: двусторонний флис, Турция.
+Размеры: 42-44, 46-48.</description_ru>
+<param name="Колір">Графітовий</param>
+<param name="Розмір">46-48</param>
+<param name="Склад">фліс</param>
+<param name="Тканина">Фліс</param>
+<param name="Країна виробництва тканини">Туреччина</param>
+<param name="Комплектація">Кофта, штани</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.9</param>
+<param name="Габарити в упаковці, см">40х30х10</param>
+</offer>
+<offer id="VS108CHO4244" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>5</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1480</price>
+<old_price>1980</old_price>
+<price_promo>1380</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/108_chocolate_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/108_chocolate_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/108_chocolate_3.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>108</article>
+<name_ua>Флісовий костюм оверсайз: кофта з коміром-стійкою на блискавці і широкі штани</name_ua>
+<name_ru>Флисовый костюм оверсайз: кофта с воротником-стойкой на молнии и широкие брюки</name_ru>
+<description_ua>Костюм для тих, хто взимку не хоче вибирати між теплом і гарним виглядом. Двосторонній фліс м'який з обох боків, тому кофту можна носити просто на футболку.
+
+Кофта вільного крою з високим коміром-стійкою, коротка блискавка до грудей, рукави об'ємні, на манжетах. Штани широкі й прямі, на резинці зі шнурком.
+
+Тканина: двосторонній фліс, Туреччина.
+Розміри: 42-44, 46-48.</description_ua>
+<description_ru>Костюм для тех, кто зимой не хочет выбирать между теплом и хорошим видом. Двусторонний флис мягкий с обеих сторон, поэтому кофту можно носить прямо на футболку.
+
+Кофта свободного кроя с высоким воротником-стойкой, короткая молния до груди, рукава объёмные, на манжетах. Брюки широкие и прямые, на резинке со шнурком.
+
+Ткань: двусторонний флис, Турция.
+Размеры: 42-44, 46-48.</description_ru>
+<param name="Колір">Шоколадний</param>
+<param name="Розмір">42-44</param>
+<param name="Склад">фліс</param>
+<param name="Тканина">Фліс</param>
+<param name="Країна виробництва тканини">Туреччина</param>
+<param name="Комплектація">Кофта, штани</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.9</param>
+<param name="Габарити в упаковці, см">40х30х10</param>
+</offer>
+<offer id="VS108CHO4648" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>5</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1480</price>
+<old_price>1980</old_price>
+<price_promo>1380</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/108_chocolate_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/108_chocolate_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/108_chocolate_3.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>108</article>
+<name_ua>Флісовий костюм оверсайз: кофта з коміром-стійкою на блискавці і широкі штани</name_ua>
+<name_ru>Флисовый костюм оверсайз: кофта с воротником-стойкой на молнии и широкие брюки</name_ru>
+<description_ua>Костюм для тих, хто взимку не хоче вибирати між теплом і гарним виглядом. Двосторонній фліс м'який з обох боків, тому кофту можна носити просто на футболку.
+
+Кофта вільного крою з високим коміром-стійкою, коротка блискавка до грудей, рукави об'ємні, на манжетах. Штани широкі й прямі, на резинці зі шнурком.
+
+Тканина: двосторонній фліс, Туреччина.
+Розміри: 42-44, 46-48.</description_ua>
+<description_ru>Костюм для тех, кто зимой не хочет выбирать между теплом и хорошим видом. Двусторонний флис мягкий с обеих сторон, поэтому кофту можно носить прямо на футболку.
+
+Кофта свободного кроя с высоким воротником-стойкой, короткая молния до груди, рукава объёмные, на манжетах. Брюки широкие и прямые, на резинке со шнурком.
+
+Ткань: двусторонний флис, Турция.
+Размеры: 42-44, 46-48.</description_ru>
+<param name="Колір">Шоколадний</param>
+<param name="Розмір">46-48</param>
+<param name="Склад">фліс</param>
+<param name="Тканина">Фліс</param>
+<param name="Країна виробництва тканини">Туреччина</param>
+<param name="Комплектація">Кофта, штани</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.9</param>
+<param name="Габарити в упаковці, см">40х30х10</param>
+</offer>
+<offer id="VS108NVY4244" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>5</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1480</price>
+<old_price>1980</old_price>
+<price_promo>1380</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/108_navy_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/108_navy_2.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>108</article>
+<name_ua>Флісовий костюм оверсайз: кофта з коміром-стійкою на блискавці і широкі штани</name_ua>
+<name_ru>Флисовый костюм оверсайз: кофта с воротником-стойкой на молнии и широкие брюки</name_ru>
+<description_ua>Костюм для тих, хто взимку не хоче вибирати між теплом і гарним виглядом. Двосторонній фліс м'який з обох боків, тому кофту можна носити просто на футболку.
+
+Кофта вільного крою з високим коміром-стійкою, коротка блискавка до грудей, рукави об'ємні, на манжетах. Штани широкі й прямі, на резинці зі шнурком.
+
+Тканина: двосторонній фліс, Туреччина.
+Розміри: 42-44, 46-48.</description_ua>
+<description_ru>Костюм для тех, кто зимой не хочет выбирать между теплом и хорошим видом. Двусторонний флис мягкий с обеих сторон, поэтому кофту можно носить прямо на футболку.
+
+Кофта свободного кроя с высоким воротником-стойкой, короткая молния до груди, рукава объёмные, на манжетах. Брюки широкие и прямые, на резинке со шнурком.
+
+Ткань: двусторонний флис, Турция.
+Размеры: 42-44, 46-48.</description_ru>
+<param name="Колір">Темно-синій</param>
+<param name="Розмір">42-44</param>
+<param name="Склад">фліс</param>
+<param name="Тканина">Фліс</param>
+<param name="Країна виробництва тканини">Туреччина</param>
+<param name="Комплектація">Кофта, штани</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.9</param>
+<param name="Габарити в упаковці, см">40х30х10</param>
+</offer>
+<offer id="VS108NVY4648" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>5</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1480</price>
+<old_price>1980</old_price>
+<price_promo>1380</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/108_navy_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/108_navy_2.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>108</article>
+<name_ua>Флісовий костюм оверсайз: кофта з коміром-стійкою на блискавці і широкі штани</name_ua>
+<name_ru>Флисовый костюм оверсайз: кофта с воротником-стойкой на молнии и широкие брюки</name_ru>
+<description_ua>Костюм для тих, хто взимку не хоче вибирати між теплом і гарним виглядом. Двосторонній фліс м'який з обох боків, тому кофту можна носити просто на футболку.
+
+Кофта вільного крою з високим коміром-стійкою, коротка блискавка до грудей, рукави об'ємні, на манжетах. Штани широкі й прямі, на резинці зі шнурком.
+
+Тканина: двосторонній фліс, Туреччина.
+Розміри: 42-44, 46-48.</description_ua>
+<description_ru>Костюм для тех, кто зимой не хочет выбирать между теплом и хорошим видом. Двусторонний флис мягкий с обеих сторон, поэтому кофту можно носить прямо на футболку.
+
+Кофта свободного кроя с высоким воротником-стойкой, короткая молния до груди, рукава объёмные, на манжетах. Брюки широкие и прямые, на резинке со шнурком.
+
+Ткань: двусторонний флис, Турция.
+Размеры: 42-44, 46-48.</description_ru>
+<param name="Колір">Темно-синій</param>
+<param name="Розмір">46-48</param>
+<param name="Склад">фліс</param>
+<param name="Тканина">Фліс</param>
+<param name="Країна виробництва тканини">Туреччина</param>
 <param name="Комплектація">Кофта, штани</param>
 <param name="Країна виробництва">Україна</param>
 <param name="Вага в упаковці, кг">0.9</param>
