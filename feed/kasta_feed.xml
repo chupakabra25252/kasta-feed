@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-15 18:15">
+<yml_catalog date="2026-12-15 18:47">
 <shop>
 <currencies>
 <currency id="UAH" rate="1"/>
@@ -45886,6 +45886,152 @@
 <param name="Склад">фліс</param>
 <param name="Тканина">Фліс</param>
 <param name="Країна виробництва тканини">Туреччина</param>
+<param name="Комплектація">Кофта, штани</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.9</param>
+<param name="Габарити в упаковці, см">40х30х10</param>
+</offer>
+<offer id="VS109CHO4244" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>5</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1480</price>
+<old_price>1980</old_price>
+<price_promo>1380</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/109_chocolate_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/109_chocolate_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/109_chocolate_3.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>109</article>
+<name_ua>Флісовий костюм з кофтою на блискавці та штанами, що носяться прямими або як джогери</name_ua>
+<name_ru>Флисовый костюм с кофтой на молнии и брюками, которые носятся прямыми или как джоггеры</name_ru>
+<description_ua>Штани з цього костюма мають два варіанти посадки: їх можна носити прямими або зібрати внизу, як джогери. Так один комплект підходить і для дому, і для прогулянки, і для поїздки.
+
+Кофта вільна, на блискавці, з коміром-стійкою; шви підкреслені контрастною окантовкою. Штани на резинці зі шнурком.
+
+Тканина: двосторонній фліс, Туреччина. Сезон: осінь, зима.
+Розміри: 42-44, 46-48.</description_ua>
+<description_ru>Брюки из этого костюма имеют два варианта посадки: их можно носить прямыми или собрать внизу, как джоггеры. Так один комплект подходит и для дома, и для прогулки, и для поездки.
+
+Кофта свободная, на молнии, с воротником-стойкой; швы подчёркнуты контрастной окантовкой. Брюки на резинке со шнурком.
+
+Ткань: двусторонний флис, Турция. Сезон: осень, зима.
+Размеры: 42-44, 46-48.</description_ru>
+<param name="Колір">Шоколадний</param>
+<param name="Розмір">42-44</param>
+<param name="Склад">фліс</param>
+<param name="Тканина">Фліс</param>
+<param name="Країна виробництва тканини">Туреччина</param>
+<param name="Застібка">Блискавка</param>
+<param name="Комплектація">Кофта, штани</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.9</param>
+<param name="Габарити в упаковці, см">40х30х10</param>
+</offer>
+<offer id="VS109CHO4648" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>5</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1480</price>
+<old_price>1980</old_price>
+<price_promo>1380</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/109_chocolate_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/109_chocolate_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/109_chocolate_3.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>109</article>
+<name_ua>Флісовий костюм з кофтою на блискавці та штанами, що носяться прямими або як джогери</name_ua>
+<name_ru>Флисовый костюм с кофтой на молнии и брюками, которые носятся прямыми или как джоггеры</name_ru>
+<description_ua>Штани з цього костюма мають два варіанти посадки: їх можна носити прямими або зібрати внизу, як джогери. Так один комплект підходить і для дому, і для прогулянки, і для поїздки.
+
+Кофта вільна, на блискавці, з коміром-стійкою; шви підкреслені контрастною окантовкою. Штани на резинці зі шнурком.
+
+Тканина: двосторонній фліс, Туреччина. Сезон: осінь, зима.
+Розміри: 42-44, 46-48.</description_ua>
+<description_ru>Брюки из этого костюма имеют два варианта посадки: их можно носить прямыми или собрать внизу, как джоггеры. Так один комплект подходит и для дома, и для прогулки, и для поездки.
+
+Кофта свободная, на молнии, с воротником-стойкой; швы подчёркнуты контрастной окантовкой. Брюки на резинке со шнурком.
+
+Ткань: двусторонний флис, Турция. Сезон: осень, зима.
+Размеры: 42-44, 46-48.</description_ru>
+<param name="Колір">Шоколадний</param>
+<param name="Розмір">46-48</param>
+<param name="Склад">фліс</param>
+<param name="Тканина">Фліс</param>
+<param name="Країна виробництва тканини">Туреччина</param>
+<param name="Застібка">Блискавка</param>
+<param name="Комплектація">Кофта, штани</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.9</param>
+<param name="Габарити в упаковці, см">40х30х10</param>
+</offer>
+<offer id="VS109GRY4244" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>5</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1480</price>
+<old_price>1980</old_price>
+<price_promo>1380</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/109_grey_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/109_grey_2.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>109</article>
+<name_ua>Флісовий костюм з кофтою на блискавці та штанами, що носяться прямими або як джогери</name_ua>
+<name_ru>Флисовый костюм с кофтой на молнии и брюками, которые носятся прямыми или как джоггеры</name_ru>
+<description_ua>Штани з цього костюма мають два варіанти посадки: їх можна носити прямими або зібрати внизу, як джогери. Так один комплект підходить і для дому, і для прогулянки, і для поїздки.
+
+Кофта вільна, на блискавці, з коміром-стійкою; шви підкреслені контрастною окантовкою. Штани на резинці зі шнурком.
+
+Тканина: двосторонній фліс, Туреччина. Сезон: осінь, зима.
+Розміри: 42-44, 46-48.</description_ua>
+<description_ru>Брюки из этого костюма имеют два варианта посадки: их можно носить прямыми или собрать внизу, как джоггеры. Так один комплект подходит и для дома, и для прогулки, и для поездки.
+
+Кофта свободная, на молнии, с воротником-стойкой; швы подчёркнуты контрастной окантовкой. Брюки на резинке со шнурком.
+
+Ткань: двусторонний флис, Турция. Сезон: осень, зима.
+Размеры: 42-44, 46-48.</description_ru>
+<param name="Колір">Сірий</param>
+<param name="Розмір">42-44</param>
+<param name="Склад">фліс</param>
+<param name="Тканина">Фліс</param>
+<param name="Країна виробництва тканини">Туреччина</param>
+<param name="Застібка">Блискавка</param>
+<param name="Комплектація">Кофта, штани</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.9</param>
+<param name="Габарити в упаковці, см">40х30х10</param>
+</offer>
+<offer id="VS109GRY4648" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>5</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1480</price>
+<old_price>1980</old_price>
+<price_promo>1380</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/109_grey_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/109_grey_2.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>109</article>
+<name_ua>Флісовий костюм з кофтою на блискавці та штанами, що носяться прямими або як джогери</name_ua>
+<name_ru>Флисовый костюм с кофтой на молнии и брюками, которые носятся прямыми или как джоггеры</name_ru>
+<description_ua>Штани з цього костюма мають два варіанти посадки: їх можна носити прямими або зібрати внизу, як джогери. Так один комплект підходить і для дому, і для прогулянки, і для поїздки.
+
+Кофта вільна, на блискавці, з коміром-стійкою; шви підкреслені контрастною окантовкою. Штани на резинці зі шнурком.
+
+Тканина: двосторонній фліс, Туреччина. Сезон: осінь, зима.
+Розміри: 42-44, 46-48.</description_ua>
+<description_ru>Брюки из этого костюма имеют два варианта посадки: их можно носить прямыми или собрать внизу, как джоггеры. Так один комплект подходит и для дома, и для прогулки, и для поездки.
+
+Кофта свободная, на молнии, с воротником-стойкой; швы подчёркнуты контрастной окантовкой. Брюки на резинке со шнурком.
+
+Ткань: двусторонний флис, Турция. Сезон: осень, зима.
+Размеры: 42-44, 46-48.</description_ru>
+<param name="Колір">Сірий</param>
+<param name="Розмір">46-48</param>
+<param name="Склад">фліс</param>
+<param name="Тканина">Фліс</param>
+<param name="Країна виробництва тканини">Туреччина</param>
+<param name="Застібка">Блискавка</param>
 <param name="Комплектація">Кофта, штани</param>
 <param name="Країна виробництва">Україна</param>
 <param name="Вага в упаковці, кг">0.9</param>
