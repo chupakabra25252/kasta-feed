@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-15 18:47">
+<yml_catalog date="2026-12-15 18:56">
 <shop>
 <currencies>
 <currency id="UAH" rate="1"/>
@@ -46032,6 +46032,214 @@
 <param name="Тканина">Фліс</param>
 <param name="Країна виробництва тканини">Туреччина</param>
 <param name="Застібка">Блискавка</param>
+<param name="Комплектація">Кофта, штани</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.9</param>
+<param name="Габарити в упаковці, см">40х30х10</param>
+</offer>
+<offer id="VS055CHO4244" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>5</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1420</price>
+<old_price>1920</old_price>
+<price_promo>1320</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/055_chocolate_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/055_chocolate_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/055_chocolate_3.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>055</article>
+<name_ua>Спортивний костюм з тринитки на флісі: кофта з коміром на блискавці з принтом і джогери</name_ua>
+<name_ru>Спортивный костюм из трёхнитки на флисе: кофта с воротником на молнии с принтом и джоггеры</name_ru>
+<description_ua>Теплий костюм на холодні дні: тринитка з флісовим начосом всередині добре тримає тепло.
+
+Кофта вільного крою з високим коміром на короткій блискавці, на грудях великий принт-накат з написом. Штани-джогери на резинці зі шнурком, внизу зібрані на манжети.
+
+Тканина: тринитка на флісі.
+Розміри: 42-44, 46-48.</description_ua>
+<description_ru>Тёплый костюм на холодные дни: трёхнитка с флисовым начёсом внутри хорошо держит тепло.
+
+Кофта свободного кроя с высоким воротником на короткой молнии, на груди крупный принт-накат с надписью. Брюки-джоггеры на резинке со шнурком, внизу собраны на манжеты.
+
+Ткань: трёхнитка на флисе.
+Размеры: 42-44, 46-48.</description_ru>
+<param name="Колір">Шоколадний</param>
+<param name="Розмір">42-44</param>
+<param name="Склад">тринитка на флісі</param>
+<param name="Тканина">Тринитка</param>
+<param name="Комплектація">Кофта, штани</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.9</param>
+<param name="Габарити в упаковці, см">40х30х10</param>
+</offer>
+<offer id="VS055CHO4648" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>5</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1420</price>
+<old_price>1920</old_price>
+<price_promo>1320</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/055_chocolate_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/055_chocolate_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/055_chocolate_3.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>055</article>
+<name_ua>Спортивний костюм з тринитки на флісі: кофта з коміром на блискавці з принтом і джогери</name_ua>
+<name_ru>Спортивный костюм из трёхнитки на флисе: кофта с воротником на молнии с принтом и джоггеры</name_ru>
+<description_ua>Теплий костюм на холодні дні: тринитка з флісовим начосом всередині добре тримає тепло.
+
+Кофта вільного крою з високим коміром на короткій блискавці, на грудях великий принт-накат з написом. Штани-джогери на резинці зі шнурком, внизу зібрані на манжети.
+
+Тканина: тринитка на флісі.
+Розміри: 42-44, 46-48.</description_ua>
+<description_ru>Тёплый костюм на холодные дни: трёхнитка с флисовым начёсом внутри хорошо держит тепло.
+
+Кофта свободного кроя с высоким воротником на короткой молнии, на груди крупный принт-накат с надписью. Брюки-джоггеры на резинке со шнурком, внизу собраны на манжеты.
+
+Ткань: трёхнитка на флисе.
+Размеры: 42-44, 46-48.</description_ru>
+<param name="Колір">Шоколадний</param>
+<param name="Розмір">46-48</param>
+<param name="Склад">тринитка на флісі</param>
+<param name="Тканина">Тринитка</param>
+<param name="Комплектація">Кофта, штани</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.9</param>
+<param name="Габарити в упаковці, см">40х30х10</param>
+</offer>
+<offer id="VS055GRF4244" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>5</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1420</price>
+<old_price>1920</old_price>
+<price_promo>1320</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/055_graphite_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/055_graphite_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/055_graphite_3.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>055</article>
+<name_ua>Спортивний костюм з тринитки на флісі: кофта з коміром на блискавці з принтом і джогери</name_ua>
+<name_ru>Спортивный костюм из трёхнитки на флисе: кофта с воротником на молнии с принтом и джоггеры</name_ru>
+<description_ua>Теплий костюм на холодні дні: тринитка з флісовим начосом всередині добре тримає тепло.
+
+Кофта вільного крою з високим коміром на короткій блискавці, на грудях великий принт-накат з написом. Штани-джогери на резинці зі шнурком, внизу зібрані на манжети.
+
+Тканина: тринитка на флісі.
+Розміри: 42-44, 46-48.</description_ua>
+<description_ru>Тёплый костюм на холодные дни: трёхнитка с флисовым начёсом внутри хорошо держит тепло.
+
+Кофта свободного кроя с высоким воротником на короткой молнии, на груди крупный принт-накат с надписью. Брюки-джоггеры на резинке со шнурком, внизу собраны на манжеты.
+
+Ткань: трёхнитка на флисе.
+Размеры: 42-44, 46-48.</description_ru>
+<param name="Колір">Графітовий</param>
+<param name="Розмір">42-44</param>
+<param name="Склад">тринитка на флісі</param>
+<param name="Тканина">Тринитка</param>
+<param name="Комплектація">Кофта, штани</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.9</param>
+<param name="Габарити в упаковці, см">40х30х10</param>
+</offer>
+<offer id="VS055GRF4648" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>5</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1420</price>
+<old_price>1920</old_price>
+<price_promo>1320</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/055_graphite_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/055_graphite_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/055_graphite_3.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>055</article>
+<name_ua>Спортивний костюм з тринитки на флісі: кофта з коміром на блискавці з принтом і джогери</name_ua>
+<name_ru>Спортивный костюм из трёхнитки на флисе: кофта с воротником на молнии с принтом и джоггеры</name_ru>
+<description_ua>Теплий костюм на холодні дні: тринитка з флісовим начосом всередині добре тримає тепло.
+
+Кофта вільного крою з високим коміром на короткій блискавці, на грудях великий принт-накат з написом. Штани-джогери на резинці зі шнурком, внизу зібрані на манжети.
+
+Тканина: тринитка на флісі.
+Розміри: 42-44, 46-48.</description_ua>
+<description_ru>Тёплый костюм на холодные дни: трёхнитка с флисовым начёсом внутри хорошо держит тепло.
+
+Кофта свободного кроя с высоким воротником на короткой молнии, на груди крупный принт-накат с надписью. Брюки-джоггеры на резинке со шнурком, внизу собраны на манжеты.
+
+Ткань: трёхнитка на флисе.
+Размеры: 42-44, 46-48.</description_ru>
+<param name="Колір">Графітовий</param>
+<param name="Розмір">46-48</param>
+<param name="Склад">тринитка на флісі</param>
+<param name="Тканина">Тринитка</param>
+<param name="Комплектація">Кофта, штани</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.9</param>
+<param name="Габарити в упаковці, см">40х30х10</param>
+</offer>
+<offer id="VS055BLK4244" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>5</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1420</price>
+<old_price>1920</old_price>
+<price_promo>1320</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/055_black_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/055_black_2.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>055</article>
+<name_ua>Спортивний костюм з тринитки на флісі: кофта з коміром на блискавці з принтом і джогери</name_ua>
+<name_ru>Спортивный костюм из трёхнитки на флисе: кофта с воротником на молнии с принтом и джоггеры</name_ru>
+<description_ua>Теплий костюм на холодні дні: тринитка з флісовим начосом всередині добре тримає тепло.
+
+Кофта вільного крою з високим коміром на короткій блискавці, на грудях великий принт-накат з написом. Штани-джогери на резинці зі шнурком, внизу зібрані на манжети.
+
+Тканина: тринитка на флісі.
+Розміри: 42-44, 46-48.</description_ua>
+<description_ru>Тёплый костюм на холодные дни: трёхнитка с флисовым начёсом внутри хорошо держит тепло.
+
+Кофта свободного кроя с высоким воротником на короткой молнии, на груди крупный принт-накат с надписью. Брюки-джоггеры на резинке со шнурком, внизу собраны на манжеты.
+
+Ткань: трёхнитка на флисе.
+Размеры: 42-44, 46-48.</description_ru>
+<param name="Колір">Чорний</param>
+<param name="Розмір">42-44</param>
+<param name="Склад">тринитка на флісі</param>
+<param name="Тканина">Тринитка</param>
+<param name="Комплектація">Кофта, штани</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.9</param>
+<param name="Габарити в упаковці, см">40х30х10</param>
+</offer>
+<offer id="VS055BLK4648" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>5</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1420</price>
+<old_price>1920</old_price>
+<price_promo>1320</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/055_black_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/055_black_2.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>055</article>
+<name_ua>Спортивний костюм з тринитки на флісі: кофта з коміром на блискавці з принтом і джогери</name_ua>
+<name_ru>Спортивный костюм из трёхнитки на флисе: кофта с воротником на молнии с принтом и джоггеры</name_ru>
+<description_ua>Теплий костюм на холодні дні: тринитка з флісовим начосом всередині добре тримає тепло.
+
+Кофта вільного крою з високим коміром на короткій блискавці, на грудях великий принт-накат з написом. Штани-джогери на резинці зі шнурком, внизу зібрані на манжети.
+
+Тканина: тринитка на флісі.
+Розміри: 42-44, 46-48.</description_ua>
+<description_ru>Тёплый костюм на холодные дни: трёхнитка с флисовым начёсом внутри хорошо держит тепло.
+
+Кофта свободного кроя с высоким воротником на короткой молнии, на груди крупный принт-накат с надписью. Брюки-джоггеры на резинке со шнурком, внизу собраны на манжеты.
+
+Ткань: трёхнитка на флисе.
+Размеры: 42-44, 46-48.</description_ru>
+<param name="Колір">Чорний</param>
+<param name="Розмір">46-48</param>
+<param name="Склад">тринитка на флісі</param>
+<param name="Тканина">Тринитка</param>
 <param name="Комплектація">Кофта, штани</param>
 <param name="Країна виробництва">Україна</param>
 <param name="Вага в упаковці, кг">0.9</param>
