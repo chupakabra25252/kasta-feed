@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-20 08:56">
+<yml_catalog date="2026-12-20 09:07">
 <shop>
 <currencies>
 <currency id="UAH" rate="1"/>
@@ -47162,6 +47162,278 @@
 <param name="Країна виробництва">Україна</param>
 <param name="Вага в упаковці, кг">0.25</param>
 <param name="Габарити в упаковці, см">30х25х4</param>
+</offer>
+<offer id="VS454BLK4244" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>2</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1350</price>
+<old_price>1850</old_price>
+<price_promo>1250</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/454_black_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/454_black_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/454_black_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/454_black_4.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/454_black_5.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/454_black_6.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/454_black_7.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>454</article>
+<name_ua>Сукня міді по фігурі з корсетним ліфом на бретелях і шнурівкою на спині</name_ua>
+<name_ru>Платье миди по фигуре с корсетным лифом на бретелях и шнуровкой на спине</name_ru>
+<description_ua>Сукня, у якій можна піти і на свято, і на вечерю в ресторан, і просто красиво вийти в місто.
+
+Ліф із формованими чашками тримає форму, верх чашок оздоблений тонкою чорною рюшею. Широкі бретелі, на спині шнурівка, якою можна підігнати посадку. Спідниця пряма, облягає стегна, довжина міді, ззаду розріз.
+
+Заміри:
+42-44: обхват грудей 80-86 см, талії 60-68 см, стегон 90-96 см; довжина з бретелькою 117 см, від чашки 98 см.
+46-48: обхват грудей 88-96 см, талії 68-74 см, стегон 94-100 см; довжина з бретелькою 118 см, від чашки 98 см.
+
+Тканина: щільна костюмна, добре тримає форму.</description_ua>
+<description_ru>Платье, в котором можно пойти и на праздник, и на ужин в ресторан, и просто красиво выйти в город.
+
+Лиф с формованными чашками держит форму, верх чашек отделан тонкой чёрной рюшей. Широкие бретели, на спине шнуровка, которой можно подогнать посадку. Юбка прямая, облегает бёдра, длина миди, сзади разрез.
+
+Замеры:
+42-44: обхват груди 80-86 см, талии 60-68 см, бёдер 90-96 см; длина с бретелькой 117 см, от чашки 98 см.
+46-48: обхват груди 88-96 см, талии 68-74 см, бёдер 94-100 см; длина с бретелькой 118 см, от чашки 98 см.
+
+Ткань: плотная костюмная, хорошо держит форму.</description_ru>
+<param name="Колір">Чорний</param>
+<param name="Розмір">42-44</param>
+<param name="Склад">костюмна тканина</param>
+<param name="Тканина">Костюмна тканина</param>
+<param name="Довжина">Міді</param>
+<param name="Рукав">Без рукавів</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.4</param>
+<param name="Габарити в упаковці, см">30х25х5</param>
+</offer>
+<offer id="VS454BLK4648" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>2</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1350</price>
+<old_price>1850</old_price>
+<price_promo>1250</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/454_black_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/454_black_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/454_black_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/454_black_4.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/454_black_5.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/454_black_6.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/454_black_7.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>454</article>
+<name_ua>Сукня міді по фігурі з корсетним ліфом на бретелях і шнурівкою на спині</name_ua>
+<name_ru>Платье миди по фигуре с корсетным лифом на бретелях и шнуровкой на спине</name_ru>
+<description_ua>Сукня, у якій можна піти і на свято, і на вечерю в ресторан, і просто красиво вийти в місто.
+
+Ліф із формованими чашками тримає форму, верх чашок оздоблений тонкою чорною рюшею. Широкі бретелі, на спині шнурівка, якою можна підігнати посадку. Спідниця пряма, облягає стегна, довжина міді, ззаду розріз.
+
+Заміри:
+42-44: обхват грудей 80-86 см, талії 60-68 см, стегон 90-96 см; довжина з бретелькою 117 см, від чашки 98 см.
+46-48: обхват грудей 88-96 см, талії 68-74 см, стегон 94-100 см; довжина з бретелькою 118 см, від чашки 98 см.
+
+Тканина: щільна костюмна, добре тримає форму.</description_ua>
+<description_ru>Платье, в котором можно пойти и на праздник, и на ужин в ресторан, и просто красиво выйти в город.
+
+Лиф с формованными чашками держит форму, верх чашек отделан тонкой чёрной рюшей. Широкие бретели, на спине шнуровка, которой можно подогнать посадку. Юбка прямая, облегает бёдра, длина миди, сзади разрез.
+
+Замеры:
+42-44: обхват груди 80-86 см, талии 60-68 см, бёдер 90-96 см; длина с бретелькой 117 см, от чашки 98 см.
+46-48: обхват груди 88-96 см, талии 68-74 см, бёдер 94-100 см; длина с бретелькой 118 см, от чашки 98 см.
+
+Ткань: плотная костюмная, хорошо держит форму.</description_ru>
+<param name="Колір">Чорний</param>
+<param name="Розмір">46-48</param>
+<param name="Склад">костюмна тканина</param>
+<param name="Тканина">Костюмна тканина</param>
+<param name="Довжина">Міді</param>
+<param name="Рукав">Без рукавів</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.4</param>
+<param name="Габарити в упаковці, см">30х25х5</param>
+</offer>
+<offer id="VS454WHT4244" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>2</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1350</price>
+<old_price>1850</old_price>
+<price_promo>1250</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/454_white_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/454_white_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/454_white_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/454_white_4.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/454_white_5.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/454_white_6.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>454</article>
+<name_ua>Сукня міді по фігурі з корсетним ліфом на бретелях і шнурівкою на спині</name_ua>
+<name_ru>Платье миди по фигуре с корсетным лифом на бретелях и шнуровкой на спине</name_ru>
+<description_ua>Сукня, у якій можна піти і на свято, і на вечерю в ресторан, і просто красиво вийти в місто.
+
+Ліф із формованими чашками тримає форму, верх чашок оздоблений тонкою чорною рюшею. Широкі бретелі, на спині шнурівка, якою можна підігнати посадку. Спідниця пряма, облягає стегна, довжина міді, ззаду розріз.
+
+Заміри:
+42-44: обхват грудей 80-86 см, талії 60-68 см, стегон 90-96 см; довжина з бретелькою 117 см, від чашки 98 см.
+46-48: обхват грудей 88-96 см, талії 68-74 см, стегон 94-100 см; довжина з бретелькою 118 см, від чашки 98 см.
+
+Тканина: щільна костюмна, добре тримає форму.</description_ua>
+<description_ru>Платье, в котором можно пойти и на праздник, и на ужин в ресторан, и просто красиво выйти в город.
+
+Лиф с формованными чашками держит форму, верх чашек отделан тонкой чёрной рюшей. Широкие бретели, на спине шнуровка, которой можно подогнать посадку. Юбка прямая, облегает бёдра, длина миди, сзади разрез.
+
+Замеры:
+42-44: обхват груди 80-86 см, талии 60-68 см, бёдер 90-96 см; длина с бретелькой 117 см, от чашки 98 см.
+46-48: обхват груди 88-96 см, талии 68-74 см, бёдер 94-100 см; длина с бретелькой 118 см, от чашки 98 см.
+
+Ткань: плотная костюмная, хорошо держит форму.</description_ru>
+<param name="Колір">Білий</param>
+<param name="Розмір">42-44</param>
+<param name="Склад">костюмна тканина</param>
+<param name="Тканина">Костюмна тканина</param>
+<param name="Довжина">Міді</param>
+<param name="Рукав">Без рукавів</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.4</param>
+<param name="Габарити в упаковці, см">30х25х5</param>
+</offer>
+<offer id="VS454WHT4648" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>2</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1350</price>
+<old_price>1850</old_price>
+<price_promo>1250</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/454_white_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/454_white_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/454_white_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/454_white_4.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/454_white_5.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/454_white_6.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>454</article>
+<name_ua>Сукня міді по фігурі з корсетним ліфом на бретелях і шнурівкою на спині</name_ua>
+<name_ru>Платье миди по фигуре с корсетным лифом на бретелях и шнуровкой на спине</name_ru>
+<description_ua>Сукня, у якій можна піти і на свято, і на вечерю в ресторан, і просто красиво вийти в місто.
+
+Ліф із формованими чашками тримає форму, верх чашок оздоблений тонкою чорною рюшею. Широкі бретелі, на спині шнурівка, якою можна підігнати посадку. Спідниця пряма, облягає стегна, довжина міді, ззаду розріз.
+
+Заміри:
+42-44: обхват грудей 80-86 см, талії 60-68 см, стегон 90-96 см; довжина з бретелькою 117 см, від чашки 98 см.
+46-48: обхват грудей 88-96 см, талії 68-74 см, стегон 94-100 см; довжина з бретелькою 118 см, від чашки 98 см.
+
+Тканина: щільна костюмна, добре тримає форму.</description_ua>
+<description_ru>Платье, в котором можно пойти и на праздник, и на ужин в ресторан, и просто красиво выйти в город.
+
+Лиф с формованными чашками держит форму, верх чашек отделан тонкой чёрной рюшей. Широкие бретели, на спине шнуровка, которой можно подогнать посадку. Юбка прямая, облегает бёдра, длина миди, сзади разрез.
+
+Замеры:
+42-44: обхват груди 80-86 см, талии 60-68 см, бёдер 90-96 см; длина с бретелькой 117 см, от чашки 98 см.
+46-48: обхват груди 88-96 см, талии 68-74 см, бёдер 94-100 см; длина с бретелькой 118 см, от чашки 98 см.
+
+Ткань: плотная костюмная, хорошо держит форму.</description_ru>
+<param name="Колір">Білий</param>
+<param name="Розмір">46-48</param>
+<param name="Склад">костюмна тканина</param>
+<param name="Тканина">Костюмна тканина</param>
+<param name="Довжина">Міді</param>
+<param name="Рукав">Без рукавів</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.4</param>
+<param name="Габарити в упаковці, см">30х25х5</param>
+</offer>
+<offer id="VS454BLU4244" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>2</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1350</price>
+<old_price>1850</old_price>
+<price_promo>1250</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/454_blue_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/454_blue_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/454_blue_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/454_blue_4.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/454_blue_5.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/454_blue_6.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>454</article>
+<name_ua>Сукня міді по фігурі з корсетним ліфом на бретелях і шнурівкою на спині</name_ua>
+<name_ru>Платье миди по фигуре с корсетным лифом на бретелях и шнуровкой на спине</name_ru>
+<description_ua>Сукня, у якій можна піти і на свято, і на вечерю в ресторан, і просто красиво вийти в місто.
+
+Ліф із формованими чашками тримає форму, верх чашок оздоблений тонкою чорною рюшею. Широкі бретелі, на спині шнурівка, якою можна підігнати посадку. Спідниця пряма, облягає стегна, довжина міді, ззаду розріз.
+
+Заміри:
+42-44: обхват грудей 80-86 см, талії 60-68 см, стегон 90-96 см; довжина з бретелькою 117 см, від чашки 98 см.
+46-48: обхват грудей 88-96 см, талії 68-74 см, стегон 94-100 см; довжина з бретелькою 118 см, від чашки 98 см.
+
+Тканина: щільна костюмна, добре тримає форму.</description_ua>
+<description_ru>Платье, в котором можно пойти и на праздник, и на ужин в ресторан, и просто красиво выйти в город.
+
+Лиф с формованными чашками держит форму, верх чашек отделан тонкой чёрной рюшей. Широкие бретели, на спине шнуровка, которой можно подогнать посадку. Юбка прямая, облегает бёдра, длина миди, сзади разрез.
+
+Замеры:
+42-44: обхват груди 80-86 см, талии 60-68 см, бёдер 90-96 см; длина с бретелькой 117 см, от чашки 98 см.
+46-48: обхват груди 88-96 см, талии 68-74 см, бёдер 94-100 см; длина с бретелькой 118 см, от чашки 98 см.
+
+Ткань: плотная костюмная, хорошо держит форму.</description_ru>
+<param name="Колір">Блакитний</param>
+<param name="Розмір">42-44</param>
+<param name="Склад">костюмна тканина</param>
+<param name="Тканина">Костюмна тканина</param>
+<param name="Довжина">Міді</param>
+<param name="Рукав">Без рукавів</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.4</param>
+<param name="Габарити в упаковці, см">30х25х5</param>
+</offer>
+<offer id="VS454BLU4648" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>2</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1350</price>
+<old_price>1850</old_price>
+<price_promo>1250</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/454_blue_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/454_blue_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/454_blue_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/454_blue_4.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/454_blue_5.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/454_blue_6.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>454</article>
+<name_ua>Сукня міді по фігурі з корсетним ліфом на бретелях і шнурівкою на спині</name_ua>
+<name_ru>Платье миди по фигуре с корсетным лифом на бретелях и шнуровкой на спине</name_ru>
+<description_ua>Сукня, у якій можна піти і на свято, і на вечерю в ресторан, і просто красиво вийти в місто.
+
+Ліф із формованими чашками тримає форму, верх чашок оздоблений тонкою чорною рюшею. Широкі бретелі, на спині шнурівка, якою можна підігнати посадку. Спідниця пряма, облягає стегна, довжина міді, ззаду розріз.
+
+Заміри:
+42-44: обхват грудей 80-86 см, талії 60-68 см, стегон 90-96 см; довжина з бретелькою 117 см, від чашки 98 см.
+46-48: обхват грудей 88-96 см, талії 68-74 см, стегон 94-100 см; довжина з бретелькою 118 см, від чашки 98 см.
+
+Тканина: щільна костюмна, добре тримає форму.</description_ua>
+<description_ru>Платье, в котором можно пойти и на праздник, и на ужин в ресторан, и просто красиво выйти в город.
+
+Лиф с формованными чашками держит форму, верх чашек отделан тонкой чёрной рюшей. Широкие бретели, на спине шнуровка, которой можно подогнать посадку. Юбка прямая, облегает бёдра, длина миди, сзади разрез.
+
+Замеры:
+42-44: обхват груди 80-86 см, талии 60-68 см, бёдер 90-96 см; длина с бретелькой 117 см, от чашки 98 см.
+46-48: обхват груди 88-96 см, талии 68-74 см, бёдер 94-100 см; длина с бретелькой 118 см, от чашки 98 см.
+
+Ткань: плотная костюмная, хорошо держит форму.</description_ru>
+<param name="Колір">Блакитний</param>
+<param name="Розмір">46-48</param>
+<param name="Склад">костюмна тканина</param>
+<param name="Тканина">Костюмна тканина</param>
+<param name="Довжина">Міді</param>
+<param name="Рукав">Без рукавів</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.4</param>
+<param name="Габарити в упаковці, см">30х25х5</param>
 </offer>
 </offers>
 </shop>
