@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-20 08:39">
+<yml_catalog date="2026-12-20 08:53">
 <shop>
 <currencies>
 <currency id="UAH" rate="1"/>
@@ -46681,6 +46681,256 @@
 <param name="Тканина">Креп-дайвінг</param>
 <param name="Довжина">Міді</param>
 <param name="Рукав">Без рукавів</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.4</param>
+<param name="Габарити в упаковці, см">30х25х5</param>
+</offer>
+<offer id="VS770BLK4244" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>2</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1300</price>
+<old_price>1800</old_price>
+<price_promo>1200</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/770_black_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/770_black_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/770_black_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/770_black_4.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/770_black_5.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/770_black_6.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>770</article>
+<name_ua>Сукня міні з камінцями, квадратним вирізом і рукавами з об'ємом на плечах</name_ua>
+<name_ru>Платье мини с камушками, квадратным вырезом и рукавами с объёмом на плечах</name_ru>
+<description_ua>Коротка сукня для вечірки, побачення чи святкового вечора. Тканина всіяна дрібними камінцями, які тримаються міцно і м'яко виблискують на світлі.
+
+Ліф щільно облягає фігуру і підкреслює талію, від неї спідниця розходиться легким кльошем. Виріз квадратний, довгі рукави з невеликим об'ємом на плечах. Застібка: блискавка збоку.
+
+Заміри (42-44 / 44-46): обхват грудей 81-89 / 88-98 см, обхват талії 60-66 / 68-74 см, обхват стегон до 100 / до 108 см. Довжина сукні 80 см, довжина рукава 68 см.
+
+Тканина: костюмна тканина з камінцями.</description_ua>
+<description_ru>Короткое платье для вечеринки, свидания или праздничного вечера. Ткань усыпана мелкими камушками, которые держатся прочно и мягко сверкают на свету.
+
+Лиф плотно облегает фигуру и подчёркивает талию, от неё юбка расходится лёгким клёшем. Вырез квадратный, длинные рукава с небольшим объёмом на плечах. Застёжка: молния сбоку.
+
+Замеры (42-44 / 44-46): обхват груди 81-89 / 88-98 см, обхват талии 60-66 / 68-74 см, обхват бёдер до 100 / до 108 см. Длина платья 80 см, длина рукава 68 см.
+
+Ткань: костюмная ткань с камушками.</description_ru>
+<param name="Колір">Чорний</param>
+<param name="Розмір">42-44</param>
+<param name="Склад">костюмна тканина</param>
+<param name="Тканина">Костюмна тканина</param>
+<param name="Довжина">Міні</param>
+<param name="Рукав">Довгий</param>
+<param name="Застібка">Блискавка</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.4</param>
+<param name="Габарити в упаковці, см">30х25х5</param>
+</offer>
+<offer id="VS770BLK4446" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>2</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1300</price>
+<old_price>1800</old_price>
+<price_promo>1200</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/770_black_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/770_black_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/770_black_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/770_black_4.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/770_black_5.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/770_black_6.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>770</article>
+<name_ua>Сукня міні з камінцями, квадратним вирізом і рукавами з об'ємом на плечах</name_ua>
+<name_ru>Платье мини с камушками, квадратным вырезом и рукавами с объёмом на плечах</name_ru>
+<description_ua>Коротка сукня для вечірки, побачення чи святкового вечора. Тканина всіяна дрібними камінцями, які тримаються міцно і м'яко виблискують на світлі.
+
+Ліф щільно облягає фігуру і підкреслює талію, від неї спідниця розходиться легким кльошем. Виріз квадратний, довгі рукави з невеликим об'ємом на плечах. Застібка: блискавка збоку.
+
+Заміри (42-44 / 44-46): обхват грудей 81-89 / 88-98 см, обхват талії 60-66 / 68-74 см, обхват стегон до 100 / до 108 см. Довжина сукні 80 см, довжина рукава 68 см.
+
+Тканина: костюмна тканина з камінцями.</description_ua>
+<description_ru>Короткое платье для вечеринки, свидания или праздничного вечера. Ткань усыпана мелкими камушками, которые держатся прочно и мягко сверкают на свету.
+
+Лиф плотно облегает фигуру и подчёркивает талию, от неё юбка расходится лёгким клёшем. Вырез квадратный, длинные рукава с небольшим объёмом на плечах. Застёжка: молния сбоку.
+
+Замеры (42-44 / 44-46): обхват груди 81-89 / 88-98 см, обхват талии 60-66 / 68-74 см, обхват бёдер до 100 / до 108 см. Длина платья 80 см, длина рукава 68 см.
+
+Ткань: костюмная ткань с камушками.</description_ru>
+<param name="Колір">Чорний</param>
+<param name="Розмір">44-46</param>
+<param name="Склад">костюмна тканина</param>
+<param name="Тканина">Костюмна тканина</param>
+<param name="Довжина">Міні</param>
+<param name="Рукав">Довгий</param>
+<param name="Застібка">Блискавка</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.4</param>
+<param name="Габарити в упаковці, см">30х25х5</param>
+</offer>
+<offer id="VS770CHO4244" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>2</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1300</price>
+<old_price>1800</old_price>
+<price_promo>1200</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/770_chocolate_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/770_chocolate_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/770_chocolate_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/770_chocolate_4.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/770_chocolate_5.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>770</article>
+<name_ua>Сукня міні з камінцями, квадратним вирізом і рукавами з об'ємом на плечах</name_ua>
+<name_ru>Платье мини с камушками, квадратным вырезом и рукавами с объёмом на плечах</name_ru>
+<description_ua>Коротка сукня для вечірки, побачення чи святкового вечора. Тканина всіяна дрібними камінцями, які тримаються міцно і м'яко виблискують на світлі.
+
+Ліф щільно облягає фігуру і підкреслює талію, від неї спідниця розходиться легким кльошем. Виріз квадратний, довгі рукави з невеликим об'ємом на плечах. Застібка: блискавка збоку.
+
+Заміри (42-44 / 44-46): обхват грудей 81-89 / 88-98 см, обхват талії 60-66 / 68-74 см, обхват стегон до 100 / до 108 см. Довжина сукні 80 см, довжина рукава 68 см.
+
+Тканина: костюмна тканина з камінцями.</description_ua>
+<description_ru>Короткое платье для вечеринки, свидания или праздничного вечера. Ткань усыпана мелкими камушками, которые держатся прочно и мягко сверкают на свету.
+
+Лиф плотно облегает фигуру и подчёркивает талию, от неё юбка расходится лёгким клёшем. Вырез квадратный, длинные рукава с небольшим объёмом на плечах. Застёжка: молния сбоку.
+
+Замеры (42-44 / 44-46): обхват груди 81-89 / 88-98 см, обхват талии 60-66 / 68-74 см, обхват бёдер до 100 / до 108 см. Длина платья 80 см, длина рукава 68 см.
+
+Ткань: костюмная ткань с камушками.</description_ru>
+<param name="Колір">Шоколадний</param>
+<param name="Розмір">42-44</param>
+<param name="Склад">костюмна тканина</param>
+<param name="Тканина">Костюмна тканина</param>
+<param name="Довжина">Міні</param>
+<param name="Рукав">Довгий</param>
+<param name="Застібка">Блискавка</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.4</param>
+<param name="Габарити в упаковці, см">30х25х5</param>
+</offer>
+<offer id="VS770CHO4446" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>2</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1300</price>
+<old_price>1800</old_price>
+<price_promo>1200</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/770_chocolate_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/770_chocolate_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/770_chocolate_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/770_chocolate_4.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/770_chocolate_5.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>770</article>
+<name_ua>Сукня міні з камінцями, квадратним вирізом і рукавами з об'ємом на плечах</name_ua>
+<name_ru>Платье мини с камушками, квадратным вырезом и рукавами с объёмом на плечах</name_ru>
+<description_ua>Коротка сукня для вечірки, побачення чи святкового вечора. Тканина всіяна дрібними камінцями, які тримаються міцно і м'яко виблискують на світлі.
+
+Ліф щільно облягає фігуру і підкреслює талію, від неї спідниця розходиться легким кльошем. Виріз квадратний, довгі рукави з невеликим об'ємом на плечах. Застібка: блискавка збоку.
+
+Заміри (42-44 / 44-46): обхват грудей 81-89 / 88-98 см, обхват талії 60-66 / 68-74 см, обхват стегон до 100 / до 108 см. Довжина сукні 80 см, довжина рукава 68 см.
+
+Тканина: костюмна тканина з камінцями.</description_ua>
+<description_ru>Короткое платье для вечеринки, свидания или праздничного вечера. Ткань усыпана мелкими камушками, которые держатся прочно и мягко сверкают на свету.
+
+Лиф плотно облегает фигуру и подчёркивает талию, от неё юбка расходится лёгким клёшем. Вырез квадратный, длинные рукава с небольшим объёмом на плечах. Застёжка: молния сбоку.
+
+Замеры (42-44 / 44-46): обхват груди 81-89 / 88-98 см, обхват талии 60-66 / 68-74 см, обхват бёдер до 100 / до 108 см. Длина платья 80 см, длина рукава 68 см.
+
+Ткань: костюмная ткань с камушками.</description_ru>
+<param name="Колір">Шоколадний</param>
+<param name="Розмір">44-46</param>
+<param name="Склад">костюмна тканина</param>
+<param name="Тканина">Костюмна тканина</param>
+<param name="Довжина">Міні</param>
+<param name="Рукав">Довгий</param>
+<param name="Застібка">Блискавка</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.4</param>
+<param name="Габарити в упаковці, см">30х25х5</param>
+</offer>
+<offer id="VS770RED4244" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>2</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1300</price>
+<old_price>1800</old_price>
+<price_promo>1200</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/770_red_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/770_red_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/770_red_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/770_red_4.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/770_red_5.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/770_red_6.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>770</article>
+<name_ua>Сукня міні з камінцями, квадратним вирізом і рукавами з об'ємом на плечах</name_ua>
+<name_ru>Платье мини с камушками, квадратным вырезом и рукавами с объёмом на плечах</name_ru>
+<description_ua>Коротка сукня для вечірки, побачення чи святкового вечора. Тканина всіяна дрібними камінцями, які тримаються міцно і м'яко виблискують на світлі.
+
+Ліф щільно облягає фігуру і підкреслює талію, від неї спідниця розходиться легким кльошем. Виріз квадратний, довгі рукави з невеликим об'ємом на плечах. Застібка: блискавка збоку.
+
+Заміри (42-44 / 44-46): обхват грудей 81-89 / 88-98 см, обхват талії 60-66 / 68-74 см, обхват стегон до 100 / до 108 см. Довжина сукні 80 см, довжина рукава 68 см.
+
+Тканина: костюмна тканина з камінцями.</description_ua>
+<description_ru>Короткое платье для вечеринки, свидания или праздничного вечера. Ткань усыпана мелкими камушками, которые держатся прочно и мягко сверкают на свету.
+
+Лиф плотно облегает фигуру и подчёркивает талию, от неё юбка расходится лёгким клёшем. Вырез квадратный, длинные рукава с небольшим объёмом на плечах. Застёжка: молния сбоку.
+
+Замеры (42-44 / 44-46): обхват груди 81-89 / 88-98 см, обхват талии 60-66 / 68-74 см, обхват бёдер до 100 / до 108 см. Длина платья 80 см, длина рукава 68 см.
+
+Ткань: костюмная ткань с камушками.</description_ru>
+<param name="Колір">Червоний</param>
+<param name="Розмір">42-44</param>
+<param name="Склад">костюмна тканина</param>
+<param name="Тканина">Костюмна тканина</param>
+<param name="Довжина">Міні</param>
+<param name="Рукав">Довгий</param>
+<param name="Застібка">Блискавка</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.4</param>
+<param name="Габарити в упаковці, см">30х25х5</param>
+</offer>
+<offer id="VS770RED4446" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>2</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1300</price>
+<old_price>1800</old_price>
+<price_promo>1200</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/770_red_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/770_red_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/770_red_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/770_red_4.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/770_red_5.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/770_red_6.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>770</article>
+<name_ua>Сукня міні з камінцями, квадратним вирізом і рукавами з об'ємом на плечах</name_ua>
+<name_ru>Платье мини с камушками, квадратным вырезом и рукавами с объёмом на плечах</name_ru>
+<description_ua>Коротка сукня для вечірки, побачення чи святкового вечора. Тканина всіяна дрібними камінцями, які тримаються міцно і м'яко виблискують на світлі.
+
+Ліф щільно облягає фігуру і підкреслює талію, від неї спідниця розходиться легким кльошем. Виріз квадратний, довгі рукави з невеликим об'ємом на плечах. Застібка: блискавка збоку.
+
+Заміри (42-44 / 44-46): обхват грудей 81-89 / 88-98 см, обхват талії 60-66 / 68-74 см, обхват стегон до 100 / до 108 см. Довжина сукні 80 см, довжина рукава 68 см.
+
+Тканина: костюмна тканина з камінцями.</description_ua>
+<description_ru>Короткое платье для вечеринки, свидания или праздничного вечера. Ткань усыпана мелкими камушками, которые держатся прочно и мягко сверкают на свету.
+
+Лиф плотно облегает фигуру и подчёркивает талию, от неё юбка расходится лёгким клёшем. Вырез квадратный, длинные рукава с небольшим объёмом на плечах. Застёжка: молния сбоку.
+
+Замеры (42-44 / 44-46): обхват груди 81-89 / 88-98 см, обхват талии 60-66 / 68-74 см, обхват бёдер до 100 / до 108 см. Длина платья 80 см, длина рукава 68 см.
+
+Ткань: костюмная ткань с камушками.</description_ru>
+<param name="Колір">Червоний</param>
+<param name="Розмір">44-46</param>
+<param name="Склад">костюмна тканина</param>
+<param name="Тканина">Костюмна тканина</param>
+<param name="Довжина">Міні</param>
+<param name="Рукав">Довгий</param>
+<param name="Застібка">Блискавка</param>
 <param name="Країна виробництва">Україна</param>
 <param name="Вага в упаковці, кг">0.4</param>
 <param name="Габарити в упаковці, см">30х25х5</param>
