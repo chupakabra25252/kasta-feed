@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-15 19:11">
+<yml_catalog date="2026-12-20 08:39">
 <shop>
 <currencies>
 <currency id="UAH" rate="1"/>
@@ -46467,6 +46467,222 @@
 <param name="Рукав">Довгий</param>
 <param name="Країна виробництва">Україна</param>
 <param name="Вага в упаковці, кг">0.3</param>
+<param name="Габарити в упаковці, см">30х25х5</param>
+</offer>
+<offer id="VS464BLK4244" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>2</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1180</price>
+<old_price>1680</old_price>
+<price_promo>1080</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/464_black_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/464_black_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/464_black_3.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>464</article>
+<name_ua>Приталена сукня міді з креп-дайвінгу зі стразами, американською проймою і відкритою спиною</name_ua>
+<name_ru>Приталенное платье миди из креп-дайвинга со стразами, американской проймой и открытой спиной</name_ru>
+<description_ua>Вечірня сукня, яка блищить при кожному русі: по всій тканині розсипані дрібні стрази.
+
+Силует приталений, по фігурі, довжина міді. Спереду високий комір-стійка і американська пройма, ззаду глибокий виріз, що повністю відкриває спину. Внизу ззаду розріз для зручного кроку.
+
+Тканина: креп-дайвінг зі стразами, тримає форму і тягнеться.
+Розміри: 42-44, 46-48.</description_ua>
+<description_ru>Вечернее платье, которое сверкает при каждом движении: по всей ткани рассыпаны мелкие стразы.
+
+Силуэт приталенный, по фигуре, длина миди. Спереди высокий воротник-стойка и американская пройма, сзади глубокий вырез, полностью открывающий спину. Внизу сзади разрез для удобного шага.
+
+Ткань: креп-дайвинг со стразами, держит форму и тянется.
+Размеры: 42-44, 46-48.</description_ru>
+<param name="Колір">Чорний</param>
+<param name="Розмір">42-44</param>
+<param name="Склад">креп-дайвінг</param>
+<param name="Тканина">Креп-дайвінг</param>
+<param name="Довжина">Міді</param>
+<param name="Рукав">Без рукавів</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.4</param>
+<param name="Габарити в упаковці, см">30х25х5</param>
+</offer>
+<offer id="VS464BLK4648" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>2</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1180</price>
+<old_price>1680</old_price>
+<price_promo>1080</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/464_black_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/464_black_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/464_black_3.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>464</article>
+<name_ua>Приталена сукня міді з креп-дайвінгу зі стразами, американською проймою і відкритою спиною</name_ua>
+<name_ru>Приталенное платье миди из креп-дайвинга со стразами, американской проймой и открытой спиной</name_ru>
+<description_ua>Вечірня сукня, яка блищить при кожному русі: по всій тканині розсипані дрібні стрази.
+
+Силует приталений, по фігурі, довжина міді. Спереду високий комір-стійка і американська пройма, ззаду глибокий виріз, що повністю відкриває спину. Внизу ззаду розріз для зручного кроку.
+
+Тканина: креп-дайвінг зі стразами, тримає форму і тягнеться.
+Розміри: 42-44, 46-48.</description_ua>
+<description_ru>Вечернее платье, которое сверкает при каждом движении: по всей ткани рассыпаны мелкие стразы.
+
+Силуэт приталенный, по фигуре, длина миди. Спереди высокий воротник-стойка и американская пройма, сзади глубокий вырез, полностью открывающий спину. Внизу сзади разрез для удобного шага.
+
+Ткань: креп-дайвинг со стразами, держит форму и тянется.
+Размеры: 42-44, 46-48.</description_ru>
+<param name="Колір">Чорний</param>
+<param name="Розмір">46-48</param>
+<param name="Склад">креп-дайвінг</param>
+<param name="Тканина">Креп-дайвінг</param>
+<param name="Довжина">Міді</param>
+<param name="Рукав">Без рукавів</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.4</param>
+<param name="Габарити в упаковці, см">30х25х5</param>
+</offer>
+<offer id="VS464CHO4244" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>2</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1180</price>
+<old_price>1680</old_price>
+<price_promo>1080</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/464_chocolate_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/464_chocolate_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/464_chocolate_3.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>464</article>
+<name_ua>Приталена сукня міді з креп-дайвінгу зі стразами, американською проймою і відкритою спиною</name_ua>
+<name_ru>Приталенное платье миди из креп-дайвинга со стразами, американской проймой и открытой спиной</name_ru>
+<description_ua>Вечірня сукня, яка блищить при кожному русі: по всій тканині розсипані дрібні стрази.
+
+Силует приталений, по фігурі, довжина міді. Спереду високий комір-стійка і американська пройма, ззаду глибокий виріз, що повністю відкриває спину. Внизу ззаду розріз для зручного кроку.
+
+Тканина: креп-дайвінг зі стразами, тримає форму і тягнеться.
+Розміри: 42-44, 46-48.</description_ua>
+<description_ru>Вечернее платье, которое сверкает при каждом движении: по всей ткани рассыпаны мелкие стразы.
+
+Силуэт приталенный, по фигуре, длина миди. Спереди высокий воротник-стойка и американская пройма, сзади глубокий вырез, полностью открывающий спину. Внизу сзади разрез для удобного шага.
+
+Ткань: креп-дайвинг со стразами, держит форму и тянется.
+Размеры: 42-44, 46-48.</description_ru>
+<param name="Колір">Шоколадний</param>
+<param name="Розмір">42-44</param>
+<param name="Склад">креп-дайвінг</param>
+<param name="Тканина">Креп-дайвінг</param>
+<param name="Довжина">Міді</param>
+<param name="Рукав">Без рукавів</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.4</param>
+<param name="Габарити в упаковці, см">30х25х5</param>
+</offer>
+<offer id="VS464CHO4648" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>2</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1180</price>
+<old_price>1680</old_price>
+<price_promo>1080</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/464_chocolate_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/464_chocolate_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/464_chocolate_3.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>464</article>
+<name_ua>Приталена сукня міді з креп-дайвінгу зі стразами, американською проймою і відкритою спиною</name_ua>
+<name_ru>Приталенное платье миди из креп-дайвинга со стразами, американской проймой и открытой спиной</name_ru>
+<description_ua>Вечірня сукня, яка блищить при кожному русі: по всій тканині розсипані дрібні стрази.
+
+Силует приталений, по фігурі, довжина міді. Спереду високий комір-стійка і американська пройма, ззаду глибокий виріз, що повністю відкриває спину. Внизу ззаду розріз для зручного кроку.
+
+Тканина: креп-дайвінг зі стразами, тримає форму і тягнеться.
+Розміри: 42-44, 46-48.</description_ua>
+<description_ru>Вечернее платье, которое сверкает при каждом движении: по всей ткани рассыпаны мелкие стразы.
+
+Силуэт приталенный, по фигуре, длина миди. Спереди высокий воротник-стойка и американская пройма, сзади глубокий вырез, полностью открывающий спину. Внизу сзади разрез для удобного шага.
+
+Ткань: креп-дайвинг со стразами, держит форму и тянется.
+Размеры: 42-44, 46-48.</description_ru>
+<param name="Колір">Шоколадний</param>
+<param name="Розмір">46-48</param>
+<param name="Склад">креп-дайвінг</param>
+<param name="Тканина">Креп-дайвінг</param>
+<param name="Довжина">Міді</param>
+<param name="Рукав">Без рукавів</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.4</param>
+<param name="Габарити в упаковці, см">30х25х5</param>
+</offer>
+<offer id="VS464RED4244" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>2</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1180</price>
+<old_price>1680</old_price>
+<price_promo>1080</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/464_red_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/464_red_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/464_red_3.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>464</article>
+<name_ua>Приталена сукня міді з креп-дайвінгу зі стразами, американською проймою і відкритою спиною</name_ua>
+<name_ru>Приталенное платье миди из креп-дайвинга со стразами, американской проймой и открытой спиной</name_ru>
+<description_ua>Вечірня сукня, яка блищить при кожному русі: по всій тканині розсипані дрібні стрази.
+
+Силует приталений, по фігурі, довжина міді. Спереду високий комір-стійка і американська пройма, ззаду глибокий виріз, що повністю відкриває спину. Внизу ззаду розріз для зручного кроку.
+
+Тканина: креп-дайвінг зі стразами, тримає форму і тягнеться.
+Розміри: 42-44, 46-48.</description_ua>
+<description_ru>Вечернее платье, которое сверкает при каждом движении: по всей ткани рассыпаны мелкие стразы.
+
+Силуэт приталенный, по фигуре, длина миди. Спереди высокий воротник-стойка и американская пройма, сзади глубокий вырез, полностью открывающий спину. Внизу сзади разрез для удобного шага.
+
+Ткань: креп-дайвинг со стразами, держит форму и тянется.
+Размеры: 42-44, 46-48.</description_ru>
+<param name="Колір">Червоний</param>
+<param name="Розмір">42-44</param>
+<param name="Склад">креп-дайвінг</param>
+<param name="Тканина">Креп-дайвінг</param>
+<param name="Довжина">Міді</param>
+<param name="Рукав">Без рукавів</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.4</param>
+<param name="Габарити в упаковці, см">30х25х5</param>
+</offer>
+<offer id="VS464RED4648" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>2</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1180</price>
+<old_price>1680</old_price>
+<price_promo>1080</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/464_red_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/464_red_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/464_red_3.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>464</article>
+<name_ua>Приталена сукня міді з креп-дайвінгу зі стразами, американською проймою і відкритою спиною</name_ua>
+<name_ru>Приталенное платье миди из креп-дайвинга со стразами, американской проймой и открытой спиной</name_ru>
+<description_ua>Вечірня сукня, яка блищить при кожному русі: по всій тканині розсипані дрібні стрази.
+
+Силует приталений, по фігурі, довжина міді. Спереду високий комір-стійка і американська пройма, ззаду глибокий виріз, що повністю відкриває спину. Внизу ззаду розріз для зручного кроку.
+
+Тканина: креп-дайвінг зі стразами, тримає форму і тягнеться.
+Розміри: 42-44, 46-48.</description_ua>
+<description_ru>Вечернее платье, которое сверкает при каждом движении: по всей ткани рассыпаны мелкие стразы.
+
+Силуэт приталенный, по фигуре, длина миди. Спереди высокий воротник-стойка и американская пройма, сзади глубокий вырез, полностью открывающий спину. Внизу сзади разрез для удобного шага.
+
+Ткань: креп-дайвинг со стразами, держит форму и тянется.
+Размеры: 42-44, 46-48.</description_ru>
+<param name="Колір">Червоний</param>
+<param name="Розмір">46-48</param>
+<param name="Склад">креп-дайвінг</param>
+<param name="Тканина">Креп-дайвінг</param>
+<param name="Довжина">Міді</param>
+<param name="Рукав">Без рукавів</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.4</param>
 <param name="Габарити в упаковці, см">30х25х5</param>
 </offer>
 </offers>
