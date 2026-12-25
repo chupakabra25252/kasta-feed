@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-25 11:02">
+<yml_catalog date="2026-12-25 12:05">
 <shop>
 <currencies>
 <currency id="UAH" rate="1"/>
@@ -49228,6 +49228,256 @@
 <param name="Країна виробництва">Україна</param>
 <param name="Вага в упаковці, кг">0.6</param>
 <param name="Габарити в упаковці, см">35х30х8</param>
+</offer>
+<offer id="VS780b1513BEG4244" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>5</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1610</price>
+<old_price>2110</old_price>
+<price_promo>1510</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/780b1513_beige_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/780b1513_beige_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/780b1513_beige_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/780b1513_beige_4.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/780b1513_beige_5.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/780b1513_beige_6.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>780b1513</article>
+<name_ua>Велюровий костюм з вишивкою: укорочена кофта на блискавці з капюшоном і широкі штани</name_ua>
+<name_ru>Велюровый костюм с вышивкой: укороченная кофта на молнии с капюшоном и широкие брюки</name_ru>
+<description_ua>Спортивний велюр, який приємно торкається шкіри, і силует, що одразу виглядає зібраним і модним.
+
+Кофта вкорочена, по фігурі, застібається на блискавку, має капюшон і рельєфні шви на ліфі. На спинці та на поясі штанів акуратна вишивка. Штани вільні, широкі, з високим поясом.
+
+Комплект носять разом, а кофту окремо зручно поєднувати з джинсами.
+
+Тканина: велюр спорт.</description_ua>
+<description_ru>Спортивный велюр, который приятно касается кожи, и силуэт, который сразу выглядит собранным и модным.
+
+Кофта укороченная, по фигуре, застёгивается на молнию, есть капюшон и рельефные швы на лифе. На спинке и на поясе брюк аккуратная вышивка. Брюки свободные, широкие, с высоким поясом.
+
+Комплект носят вместе, а кофту отдельно удобно сочетать с джинсами.
+
+Ткань: велюр спорт.</description_ru>
+<param name="Колір">Бежевий</param>
+<param name="Розмір">42-44</param>
+<param name="Склад">велюр спорт</param>
+<param name="Тканина">Велюр</param>
+<param name="Комплектація">Кофта, штани</param>
+<param name="Застібка">Блискавка</param>
+<param name="Капюшон">Є</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.8</param>
+<param name="Габарити в упаковці, см">35х30х10</param>
+</offer>
+<offer id="VS780b1513BEG4648" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>5</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1610</price>
+<old_price>2110</old_price>
+<price_promo>1510</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/780b1513_beige_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/780b1513_beige_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/780b1513_beige_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/780b1513_beige_4.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/780b1513_beige_5.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/780b1513_beige_6.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>780b1513</article>
+<name_ua>Велюровий костюм з вишивкою: укорочена кофта на блискавці з капюшоном і широкі штани</name_ua>
+<name_ru>Велюровый костюм с вышивкой: укороченная кофта на молнии с капюшоном и широкие брюки</name_ru>
+<description_ua>Спортивний велюр, який приємно торкається шкіри, і силует, що одразу виглядає зібраним і модним.
+
+Кофта вкорочена, по фігурі, застібається на блискавку, має капюшон і рельєфні шви на ліфі. На спинці та на поясі штанів акуратна вишивка. Штани вільні, широкі, з високим поясом.
+
+Комплект носять разом, а кофту окремо зручно поєднувати з джинсами.
+
+Тканина: велюр спорт.</description_ua>
+<description_ru>Спортивный велюр, который приятно касается кожи, и силуэт, который сразу выглядит собранным и модным.
+
+Кофта укороченная, по фигуре, застёгивается на молнию, есть капюшон и рельефные швы на лифе. На спинке и на поясе брюк аккуратная вышивка. Брюки свободные, широкие, с высоким поясом.
+
+Комплект носят вместе, а кофту отдельно удобно сочетать с джинсами.
+
+Ткань: велюр спорт.</description_ru>
+<param name="Колір">Бежевий</param>
+<param name="Розмір">46-48</param>
+<param name="Склад">велюр спорт</param>
+<param name="Тканина">Велюр</param>
+<param name="Комплектація">Кофта, штани</param>
+<param name="Застібка">Блискавка</param>
+<param name="Капюшон">Є</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.8</param>
+<param name="Габарити в упаковці, см">35х30х10</param>
+</offer>
+<offer id="VS780b1513RED4244" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>5</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1610</price>
+<old_price>2110</old_price>
+<price_promo>1510</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/780b1513_red_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/780b1513_red_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/780b1513_red_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/780b1513_red_4.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/780b1513_red_5.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/780b1513_red_6.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>780b1513</article>
+<name_ua>Велюровий костюм з вишивкою: укорочена кофта на блискавці з капюшоном і широкі штани</name_ua>
+<name_ru>Велюровый костюм с вышивкой: укороченная кофта на молнии с капюшоном и широкие брюки</name_ru>
+<description_ua>Спортивний велюр, який приємно торкається шкіри, і силует, що одразу виглядає зібраним і модним.
+
+Кофта вкорочена, по фігурі, застібається на блискавку, має капюшон і рельєфні шви на ліфі. На спинці та на поясі штанів акуратна вишивка. Штани вільні, широкі, з високим поясом.
+
+Комплект носять разом, а кофту окремо зручно поєднувати з джинсами.
+
+Тканина: велюр спорт.</description_ua>
+<description_ru>Спортивный велюр, который приятно касается кожи, и силуэт, который сразу выглядит собранным и модным.
+
+Кофта укороченная, по фигуре, застёгивается на молнию, есть капюшон и рельефные швы на лифе. На спинке и на поясе брюк аккуратная вышивка. Брюки свободные, широкие, с высоким поясом.
+
+Комплект носят вместе, а кофту отдельно удобно сочетать с джинсами.
+
+Ткань: велюр спорт.</description_ru>
+<param name="Колір">Червоний</param>
+<param name="Розмір">42-44</param>
+<param name="Склад">велюр спорт</param>
+<param name="Тканина">Велюр</param>
+<param name="Комплектація">Кофта, штани</param>
+<param name="Застібка">Блискавка</param>
+<param name="Капюшон">Є</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.8</param>
+<param name="Габарити в упаковці, см">35х30х10</param>
+</offer>
+<offer id="VS780b1513RED4648" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>5</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1610</price>
+<old_price>2110</old_price>
+<price_promo>1510</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/780b1513_red_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/780b1513_red_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/780b1513_red_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/780b1513_red_4.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/780b1513_red_5.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/780b1513_red_6.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>780b1513</article>
+<name_ua>Велюровий костюм з вишивкою: укорочена кофта на блискавці з капюшоном і широкі штани</name_ua>
+<name_ru>Велюровый костюм с вышивкой: укороченная кофта на молнии с капюшоном и широкие брюки</name_ru>
+<description_ua>Спортивний велюр, який приємно торкається шкіри, і силует, що одразу виглядає зібраним і модним.
+
+Кофта вкорочена, по фігурі, застібається на блискавку, має капюшон і рельєфні шви на ліфі. На спинці та на поясі штанів акуратна вишивка. Штани вільні, широкі, з високим поясом.
+
+Комплект носять разом, а кофту окремо зручно поєднувати з джинсами.
+
+Тканина: велюр спорт.</description_ua>
+<description_ru>Спортивный велюр, который приятно касается кожи, и силуэт, который сразу выглядит собранным и модным.
+
+Кофта укороченная, по фигуре, застёгивается на молнию, есть капюшон и рельефные швы на лифе. На спинке и на поясе брюк аккуратная вышивка. Брюки свободные, широкие, с высоким поясом.
+
+Комплект носят вместе, а кофту отдельно удобно сочетать с джинсами.
+
+Ткань: велюр спорт.</description_ru>
+<param name="Колір">Червоний</param>
+<param name="Розмір">46-48</param>
+<param name="Склад">велюр спорт</param>
+<param name="Тканина">Велюр</param>
+<param name="Комплектація">Кофта, штани</param>
+<param name="Застібка">Блискавка</param>
+<param name="Капюшон">Є</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.8</param>
+<param name="Габарити в упаковці, см">35х30х10</param>
+</offer>
+<offer id="VS780b1513BLK4244" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>5</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1610</price>
+<old_price>2110</old_price>
+<price_promo>1510</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/780b1513_black_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/780b1513_black_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/780b1513_black_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/780b1513_black_4.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/780b1513_black_5.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>780b1513</article>
+<name_ua>Велюровий костюм з вишивкою: укорочена кофта на блискавці з капюшоном і широкі штани</name_ua>
+<name_ru>Велюровый костюм с вышивкой: укороченная кофта на молнии с капюшоном и широкие брюки</name_ru>
+<description_ua>Спортивний велюр, який приємно торкається шкіри, і силует, що одразу виглядає зібраним і модним.
+
+Кофта вкорочена, по фігурі, застібається на блискавку, має капюшон і рельєфні шви на ліфі. На спинці та на поясі штанів акуратна вишивка. Штани вільні, широкі, з високим поясом.
+
+Комплект носять разом, а кофту окремо зручно поєднувати з джинсами.
+
+Тканина: велюр спорт.</description_ua>
+<description_ru>Спортивный велюр, который приятно касается кожи, и силуэт, который сразу выглядит собранным и модным.
+
+Кофта укороченная, по фигуре, застёгивается на молнию, есть капюшон и рельефные швы на лифе. На спинке и на поясе брюк аккуратная вышивка. Брюки свободные, широкие, с высоким поясом.
+
+Комплект носят вместе, а кофту отдельно удобно сочетать с джинсами.
+
+Ткань: велюр спорт.</description_ru>
+<param name="Колір">Чорний</param>
+<param name="Розмір">42-44</param>
+<param name="Склад">велюр спорт</param>
+<param name="Тканина">Велюр</param>
+<param name="Комплектація">Кофта, штани</param>
+<param name="Застібка">Блискавка</param>
+<param name="Капюшон">Є</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.8</param>
+<param name="Габарити в упаковці, см">35х30х10</param>
+</offer>
+<offer id="VS780b1513BLK4648" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>5</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1610</price>
+<old_price>2110</old_price>
+<price_promo>1510</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/780b1513_black_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/780b1513_black_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/780b1513_black_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/780b1513_black_4.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/780b1513_black_5.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>780b1513</article>
+<name_ua>Велюровий костюм з вишивкою: укорочена кофта на блискавці з капюшоном і широкі штани</name_ua>
+<name_ru>Велюровый костюм с вышивкой: укороченная кофта на молнии с капюшоном и широкие брюки</name_ru>
+<description_ua>Спортивний велюр, який приємно торкається шкіри, і силует, що одразу виглядає зібраним і модним.
+
+Кофта вкорочена, по фігурі, застібається на блискавку, має капюшон і рельєфні шви на ліфі. На спинці та на поясі штанів акуратна вишивка. Штани вільні, широкі, з високим поясом.
+
+Комплект носять разом, а кофту окремо зручно поєднувати з джинсами.
+
+Тканина: велюр спорт.</description_ua>
+<description_ru>Спортивный велюр, который приятно касается кожи, и силуэт, который сразу выглядит собранным и модным.
+
+Кофта укороченная, по фигуре, застёгивается на молнию, есть капюшон и рельефные швы на лифе. На спинке и на поясе брюк аккуратная вышивка. Брюки свободные, широкие, с высоким поясом.
+
+Комплект носят вместе, а кофту отдельно удобно сочетать с джинсами.
+
+Ткань: велюр спорт.</description_ru>
+<param name="Колір">Чорний</param>
+<param name="Розмір">46-48</param>
+<param name="Склад">велюр спорт</param>
+<param name="Тканина">Велюр</param>
+<param name="Комплектація">Кофта, штани</param>
+<param name="Застібка">Блискавка</param>
+<param name="Капюшон">Є</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.8</param>
+<param name="Габарити в упаковці, см">35х30х10</param>
 </offer>
 </offers>
 </shop>
