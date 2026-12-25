@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-25 12:12">
+<yml_catalog date="2026-12-25 12:16">
 <shop>
 <currencies>
 <currency id="UAH" rate="1"/>
@@ -49616,6 +49616,80 @@
 <param name="Країна виробництва">Україна</param>
 <param name="Вага в упаковці, кг">0.3</param>
 <param name="Габарити в упаковці, см">30х25х5</param>
+</offer>
+<offer id="VS762PNK4244" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>7</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1420</price>
+<old_price>1920</old_price>
+<price_promo>1320</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/762_pink_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/762_pink_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/762_pink_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/762_pink_4.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/762_pink_5.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>762</article>
+<name_ua>Тепла махрова піжама трійка в сердечка: топ, шорти і кофта</name_ua>
+<name_ru>Тёплая махровая пижама тройка в сердечки: топ, шорты и кофта</name_ru>
+<description_ua>Пухнаста махра з білими сердечками — піжама, у якій тепло навіть холодними вечорами.
+
+У комплекті три речі: короткий топ на широких бретелях, вільні шорти на резинці та довга кофта з довгими рукавами, яку зручно накинути поверх. Речі можна носити разом або окремо.
+
+Тканина: махра з принтом, Туреччина. Сезон: зима.</description_ua>
+<description_ru>Пушистая махра с белыми сердечками — пижама, в которой тепло даже холодными вечерами.
+
+В комплекте три вещи: короткий топ на широких бретелях, свободные шорты на резинке и длинная кофта с длинными рукавами, которую удобно накинуть сверху. Вещи можно носить вместе или по отдельности.
+
+Ткань: махра с принтом, Турция. Сезон: зима.</description_ru>
+<param name="Колір">Рожевий</param>
+<param name="Розмір">42-44</param>
+<param name="Склад">махра</param>
+<param name="Тканина">Махра</param>
+<param name="Країна виробництва тканини">Туреччина</param>
+<param name="Комплектація">Топ, шорти, кофта</param>
+<param name="Принт">Сердечка</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.7</param>
+<param name="Габарити в упаковці, см">35х30х8</param>
+</offer>
+<offer id="VS762PNK4648" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>7</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1420</price>
+<old_price>1920</old_price>
+<price_promo>1320</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/762_pink_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/762_pink_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/762_pink_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/762_pink_4.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/762_pink_5.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>762</article>
+<name_ua>Тепла махрова піжама трійка в сердечка: топ, шорти і кофта</name_ua>
+<name_ru>Тёплая махровая пижама тройка в сердечки: топ, шорты и кофта</name_ru>
+<description_ua>Пухнаста махра з білими сердечками — піжама, у якій тепло навіть холодними вечорами.
+
+У комплекті три речі: короткий топ на широких бретелях, вільні шорти на резинці та довга кофта з довгими рукавами, яку зручно накинути поверх. Речі можна носити разом або окремо.
+
+Тканина: махра з принтом, Туреччина. Сезон: зима.</description_ua>
+<description_ru>Пушистая махра с белыми сердечками — пижама, в которой тепло даже холодными вечерами.
+
+В комплекте три вещи: короткий топ на широких бретелях, свободные шорты на резинке и длинная кофта с длинными рукавами, которую удобно накинуть сверху. Вещи можно носить вместе или по отдельности.
+
+Ткань: махра с принтом, Турция. Сезон: зима.</description_ru>
+<param name="Колір">Рожевий</param>
+<param name="Розмір">46-48</param>
+<param name="Склад">махра</param>
+<param name="Тканина">Махра</param>
+<param name="Країна виробництва тканини">Туреччина</param>
+<param name="Комплектація">Топ, шорти, кофта</param>
+<param name="Принт">Сердечка</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.7</param>
+<param name="Габарити в упаковці, см">35х30х8</param>
 </offer>
 </offers>
 </shop>
