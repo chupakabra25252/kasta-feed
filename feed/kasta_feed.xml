@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-25 10:24">
+<yml_catalog date="2026-12-25 10:31">
 <shop>
 <currencies>
 <currency id="UAH" rate="1"/>
@@ -48754,6 +48754,339 @@
 <param name="Країна виробництва">Україна</param>
 <param name="Вага в упаковці, кг">0.7</param>
 <param name="Габарити в упаковці, см">35х30х8</param>
+</offer>
+<offer id="VS0611BLK4648" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>59</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1610</price>
+<old_price>2110</old_price>
+<price_promo>1510</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0611_black_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0611_black_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0611_black_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0611_black_4.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>0611</article>
+<name_ua>Куртка чоловіча зимова стьобана з капюшоном на синтепоні 250</name_ua>
+<name_ru>Куртка мужская зимняя стёганая с капюшоном на синтепоне 250</name_ru>
+<description_ua>Коротка стьобана куртка для щоденних виходів, коли на вулиці холодно й вітряно.
+
+Верх із щільної плащової тканини канада, всередині синтепон 250, тож куртка гріє і при цьому не важка. Капюшон зручно прилягає, застібка на блискавці на всю довжину, спереду дві кишені для рук. Крій сучасний, поєднується з джинсами, спортивними штанами та кросівками.
+
+Верх: плащова тканина канада. Утеплювач: синтепон 250. Сезон: зима.</description_ua>
+<description_ru>Короткая стёганая куртка для ежедневных выходов, когда на улице холодно и ветрено.
+
+Верх из плотной плащевой ткани канада, внутри синтепон 250, поэтому куртка греет и при этом не тяжёлая. Капюшон удобно прилегает, застёжка на молнии по всей длине, спереди два кармана для рук. Крой современный, сочетается с джинсами, спортивными брюками и кроссовками.
+
+Верх: плащевая ткань канада. Утеплитель: синтепон 250. Сезон: зима.</description_ru>
+<param name="Колір">Чорний</param>
+<param name="Розмір">46-48</param>
+<param name="Склад">плащова тканина канада; наповнювач: синтепон 250</param>
+<param name="Тканина">Плащова тканина</param>
+<param name="Наповнювач">Синтепон</param>
+<param name="Застібка">Блискавка</param>
+<param name="Капюшон">Є</param>
+<param name="Кишені">Є</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">1.2</param>
+<param name="Габарити в упаковці, см">45х35х15</param>
+</offer>
+<offer id="VS0611BLK5052" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>59</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1610</price>
+<old_price>2110</old_price>
+<price_promo>1510</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0611_black_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0611_black_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0611_black_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0611_black_4.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>0611</article>
+<name_ua>Куртка чоловіча зимова стьобана з капюшоном на синтепоні 250</name_ua>
+<name_ru>Куртка мужская зимняя стёганая с капюшоном на синтепоне 250</name_ru>
+<description_ua>Коротка стьобана куртка для щоденних виходів, коли на вулиці холодно й вітряно.
+
+Верх із щільної плащової тканини канада, всередині синтепон 250, тож куртка гріє і при цьому не важка. Капюшон зручно прилягає, застібка на блискавці на всю довжину, спереду дві кишені для рук. Крій сучасний, поєднується з джинсами, спортивними штанами та кросівками.
+
+Верх: плащова тканина канада. Утеплювач: синтепон 250. Сезон: зима.</description_ua>
+<description_ru>Короткая стёганая куртка для ежедневных выходов, когда на улице холодно и ветрено.
+
+Верх из плотной плащевой ткани канада, внутри синтепон 250, поэтому куртка греет и при этом не тяжёлая. Капюшон удобно прилегает, застёжка на молнии по всей длине, спереди два кармана для рук. Крой современный, сочетается с джинсами, спортивными брюками и кроссовками.
+
+Верх: плащевая ткань канада. Утеплитель: синтепон 250. Сезон: зима.</description_ru>
+<param name="Колір">Чорний</param>
+<param name="Розмір">50-52</param>
+<param name="Склад">плащова тканина канада; наповнювач: синтепон 250</param>
+<param name="Тканина">Плащова тканина</param>
+<param name="Наповнювач">Синтепон</param>
+<param name="Застібка">Блискавка</param>
+<param name="Капюшон">Є</param>
+<param name="Кишені">Є</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">1.2</param>
+<param name="Габарити в упаковці, см">45х35х15</param>
+</offer>
+<offer id="VS0611BLK5456" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>59</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1610</price>
+<old_price>2110</old_price>
+<price_promo>1510</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0611_black_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0611_black_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0611_black_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0611_black_4.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>0611</article>
+<name_ua>Куртка чоловіча зимова стьобана з капюшоном на синтепоні 250</name_ua>
+<name_ru>Куртка мужская зимняя стёганая с капюшоном на синтепоне 250</name_ru>
+<description_ua>Коротка стьобана куртка для щоденних виходів, коли на вулиці холодно й вітряно.
+
+Верх із щільної плащової тканини канада, всередині синтепон 250, тож куртка гріє і при цьому не важка. Капюшон зручно прилягає, застібка на блискавці на всю довжину, спереду дві кишені для рук. Крій сучасний, поєднується з джинсами, спортивними штанами та кросівками.
+
+Верх: плащова тканина канада. Утеплювач: синтепон 250. Сезон: зима.</description_ua>
+<description_ru>Короткая стёганая куртка для ежедневных выходов, когда на улице холодно и ветрено.
+
+Верх из плотной плащевой ткани канада, внутри синтепон 250, поэтому куртка греет и при этом не тяжёлая. Капюшон удобно прилегает, застёжка на молнии по всей длине, спереди два кармана для рук. Крой современный, сочетается с джинсами, спортивными брюками и кроссовками.
+
+Верх: плащевая ткань канада. Утеплитель: синтепон 250. Сезон: зима.</description_ru>
+<param name="Колір">Чорний</param>
+<param name="Розмір">54-56</param>
+<param name="Склад">плащова тканина канада; наповнювач: синтепон 250</param>
+<param name="Тканина">Плащова тканина</param>
+<param name="Наповнювач">Синтепон</param>
+<param name="Застібка">Блискавка</param>
+<param name="Капюшон">Є</param>
+<param name="Кишені">Є</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">1.2</param>
+<param name="Габарити в упаковці, см">45х35х15</param>
+</offer>
+<offer id="VS0611GRF4648" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>59</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1610</price>
+<old_price>2110</old_price>
+<price_promo>1510</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0611_graphite_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0611_graphite_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0611_graphite_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0611_graphite_4.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>0611</article>
+<name_ua>Куртка чоловіча зимова стьобана з капюшоном на синтепоні 250</name_ua>
+<name_ru>Куртка мужская зимняя стёганая с капюшоном на синтепоне 250</name_ru>
+<description_ua>Коротка стьобана куртка для щоденних виходів, коли на вулиці холодно й вітряно.
+
+Верх із щільної плащової тканини канада, всередині синтепон 250, тож куртка гріє і при цьому не важка. Капюшон зручно прилягає, застібка на блискавці на всю довжину, спереду дві кишені для рук. Крій сучасний, поєднується з джинсами, спортивними штанами та кросівками.
+
+Верх: плащова тканина канада. Утеплювач: синтепон 250. Сезон: зима.</description_ua>
+<description_ru>Короткая стёганая куртка для ежедневных выходов, когда на улице холодно и ветрено.
+
+Верх из плотной плащевой ткани канада, внутри синтепон 250, поэтому куртка греет и при этом не тяжёлая. Капюшон удобно прилегает, застёжка на молнии по всей длине, спереди два кармана для рук. Крой современный, сочетается с джинсами, спортивными брюками и кроссовками.
+
+Верх: плащевая ткань канада. Утеплитель: синтепон 250. Сезон: зима.</description_ru>
+<param name="Колір">Графітовий</param>
+<param name="Розмір">46-48</param>
+<param name="Склад">плащова тканина канада; наповнювач: синтепон 250</param>
+<param name="Тканина">Плащова тканина</param>
+<param name="Наповнювач">Синтепон</param>
+<param name="Застібка">Блискавка</param>
+<param name="Капюшон">Є</param>
+<param name="Кишені">Є</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">1.2</param>
+<param name="Габарити в упаковці, см">45х35х15</param>
+</offer>
+<offer id="VS0611GRF5052" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>59</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1610</price>
+<old_price>2110</old_price>
+<price_promo>1510</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0611_graphite_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0611_graphite_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0611_graphite_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0611_graphite_4.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>0611</article>
+<name_ua>Куртка чоловіча зимова стьобана з капюшоном на синтепоні 250</name_ua>
+<name_ru>Куртка мужская зимняя стёганая с капюшоном на синтепоне 250</name_ru>
+<description_ua>Коротка стьобана куртка для щоденних виходів, коли на вулиці холодно й вітряно.
+
+Верх із щільної плащової тканини канада, всередині синтепон 250, тож куртка гріє і при цьому не важка. Капюшон зручно прилягає, застібка на блискавці на всю довжину, спереду дві кишені для рук. Крій сучасний, поєднується з джинсами, спортивними штанами та кросівками.
+
+Верх: плащова тканина канада. Утеплювач: синтепон 250. Сезон: зима.</description_ua>
+<description_ru>Короткая стёганая куртка для ежедневных выходов, когда на улице холодно и ветрено.
+
+Верх из плотной плащевой ткани канада, внутри синтепон 250, поэтому куртка греет и при этом не тяжёлая. Капюшон удобно прилегает, застёжка на молнии по всей длине, спереди два кармана для рук. Крой современный, сочетается с джинсами, спортивными брюками и кроссовками.
+
+Верх: плащевая ткань канада. Утеплитель: синтепон 250. Сезон: зима.</description_ru>
+<param name="Колір">Графітовий</param>
+<param name="Розмір">50-52</param>
+<param name="Склад">плащова тканина канада; наповнювач: синтепон 250</param>
+<param name="Тканина">Плащова тканина</param>
+<param name="Наповнювач">Синтепон</param>
+<param name="Застібка">Блискавка</param>
+<param name="Капюшон">Є</param>
+<param name="Кишені">Є</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">1.2</param>
+<param name="Габарити в упаковці, см">45х35х15</param>
+</offer>
+<offer id="VS0611GRF5456" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>59</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1610</price>
+<old_price>2110</old_price>
+<price_promo>1510</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0611_graphite_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0611_graphite_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0611_graphite_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0611_graphite_4.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>0611</article>
+<name_ua>Куртка чоловіча зимова стьобана з капюшоном на синтепоні 250</name_ua>
+<name_ru>Куртка мужская зимняя стёганая с капюшоном на синтепоне 250</name_ru>
+<description_ua>Коротка стьобана куртка для щоденних виходів, коли на вулиці холодно й вітряно.
+
+Верх із щільної плащової тканини канада, всередині синтепон 250, тож куртка гріє і при цьому не важка. Капюшон зручно прилягає, застібка на блискавці на всю довжину, спереду дві кишені для рук. Крій сучасний, поєднується з джинсами, спортивними штанами та кросівками.
+
+Верх: плащова тканина канада. Утеплювач: синтепон 250. Сезон: зима.</description_ua>
+<description_ru>Короткая стёганая куртка для ежедневных выходов, когда на улице холодно и ветрено.
+
+Верх из плотной плащевой ткани канада, внутри синтепон 250, поэтому куртка греет и при этом не тяжёлая. Капюшон удобно прилегает, застёжка на молнии по всей длине, спереди два кармана для рук. Крой современный, сочетается с джинсами, спортивными брюками и кроссовками.
+
+Верх: плащевая ткань канада. Утеплитель: синтепон 250. Сезон: зима.</description_ru>
+<param name="Колір">Графітовий</param>
+<param name="Розмір">54-56</param>
+<param name="Склад">плащова тканина канада; наповнювач: синтепон 250</param>
+<param name="Тканина">Плащова тканина</param>
+<param name="Наповнювач">Синтепон</param>
+<param name="Застібка">Блискавка</param>
+<param name="Капюшон">Є</param>
+<param name="Кишені">Є</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">1.2</param>
+<param name="Габарити в упаковці, см">45х35х15</param>
+</offer>
+<offer id="VS0611NVY4648" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>59</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1610</price>
+<old_price>2110</old_price>
+<price_promo>1510</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0611_navy_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0611_navy_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0611_navy_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0611_navy_4.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>0611</article>
+<name_ua>Куртка чоловіча зимова стьобана з капюшоном на синтепоні 250</name_ua>
+<name_ru>Куртка мужская зимняя стёганая с капюшоном на синтепоне 250</name_ru>
+<description_ua>Коротка стьобана куртка для щоденних виходів, коли на вулиці холодно й вітряно.
+
+Верх із щільної плащової тканини канада, всередині синтепон 250, тож куртка гріє і при цьому не важка. Капюшон зручно прилягає, застібка на блискавці на всю довжину, спереду дві кишені для рук. Крій сучасний, поєднується з джинсами, спортивними штанами та кросівками.
+
+Верх: плащова тканина канада. Утеплювач: синтепон 250. Сезон: зима.</description_ua>
+<description_ru>Короткая стёганая куртка для ежедневных выходов, когда на улице холодно и ветрено.
+
+Верх из плотной плащевой ткани канада, внутри синтепон 250, поэтому куртка греет и при этом не тяжёлая. Капюшон удобно прилегает, застёжка на молнии по всей длине, спереди два кармана для рук. Крой современный, сочетается с джинсами, спортивными брюками и кроссовками.
+
+Верх: плащевая ткань канада. Утеплитель: синтепон 250. Сезон: зима.</description_ru>
+<param name="Колір">Темно-синій</param>
+<param name="Розмір">46-48</param>
+<param name="Склад">плащова тканина канада; наповнювач: синтепон 250</param>
+<param name="Тканина">Плащова тканина</param>
+<param name="Наповнювач">Синтепон</param>
+<param name="Застібка">Блискавка</param>
+<param name="Капюшон">Є</param>
+<param name="Кишені">Є</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">1.2</param>
+<param name="Габарити в упаковці, см">45х35х15</param>
+</offer>
+<offer id="VS0611NVY5052" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>59</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1610</price>
+<old_price>2110</old_price>
+<price_promo>1510</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0611_navy_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0611_navy_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0611_navy_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0611_navy_4.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>0611</article>
+<name_ua>Куртка чоловіча зимова стьобана з капюшоном на синтепоні 250</name_ua>
+<name_ru>Куртка мужская зимняя стёганая с капюшоном на синтепоне 250</name_ru>
+<description_ua>Коротка стьобана куртка для щоденних виходів, коли на вулиці холодно й вітряно.
+
+Верх із щільної плащової тканини канада, всередині синтепон 250, тож куртка гріє і при цьому не важка. Капюшон зручно прилягає, застібка на блискавці на всю довжину, спереду дві кишені для рук. Крій сучасний, поєднується з джинсами, спортивними штанами та кросівками.
+
+Верх: плащова тканина канада. Утеплювач: синтепон 250. Сезон: зима.</description_ua>
+<description_ru>Короткая стёганая куртка для ежедневных выходов, когда на улице холодно и ветрено.
+
+Верх из плотной плащевой ткани канада, внутри синтепон 250, поэтому куртка греет и при этом не тяжёлая. Капюшон удобно прилегает, застёжка на молнии по всей длине, спереди два кармана для рук. Крой современный, сочетается с джинсами, спортивными брюками и кроссовками.
+
+Верх: плащевая ткань канада. Утеплитель: синтепон 250. Сезон: зима.</description_ru>
+<param name="Колір">Темно-синій</param>
+<param name="Розмір">50-52</param>
+<param name="Склад">плащова тканина канада; наповнювач: синтепон 250</param>
+<param name="Тканина">Плащова тканина</param>
+<param name="Наповнювач">Синтепон</param>
+<param name="Застібка">Блискавка</param>
+<param name="Капюшон">Є</param>
+<param name="Кишені">Є</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">1.2</param>
+<param name="Габарити в упаковці, см">45х35х15</param>
+</offer>
+<offer id="VS0611NVY5456" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>59</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1610</price>
+<old_price>2110</old_price>
+<price_promo>1510</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0611_navy_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0611_navy_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0611_navy_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/0611_navy_4.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>0611</article>
+<name_ua>Куртка чоловіча зимова стьобана з капюшоном на синтепоні 250</name_ua>
+<name_ru>Куртка мужская зимняя стёганая с капюшоном на синтепоне 250</name_ru>
+<description_ua>Коротка стьобана куртка для щоденних виходів, коли на вулиці холодно й вітряно.
+
+Верх із щільної плащової тканини канада, всередині синтепон 250, тож куртка гріє і при цьому не важка. Капюшон зручно прилягає, застібка на блискавці на всю довжину, спереду дві кишені для рук. Крій сучасний, поєднується з джинсами, спортивними штанами та кросівками.
+
+Верх: плащова тканина канада. Утеплювач: синтепон 250. Сезон: зима.</description_ua>
+<description_ru>Короткая стёганая куртка для ежедневных выходов, когда на улице холодно и ветрено.
+
+Верх из плотной плащевой ткани канада, внутри синтепон 250, поэтому куртка греет и при этом не тяжёлая. Капюшон удобно прилегает, застёжка на молнии по всей длине, спереди два кармана для рук. Крой современный, сочетается с джинсами, спортивными брюками и кроссовками.
+
+Верх: плащевая ткань канада. Утеплитель: синтепон 250. Сезон: зима.</description_ru>
+<param name="Колір">Темно-синій</param>
+<param name="Розмір">54-56</param>
+<param name="Склад">плащова тканина канада; наповнювач: синтепон 250</param>
+<param name="Тканина">Плащова тканина</param>
+<param name="Наповнювач">Синтепон</param>
+<param name="Застібка">Блискавка</param>
+<param name="Капюшон">Є</param>
+<param name="Кишені">Є</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">1.2</param>
+<param name="Габарити в упаковці, см">45х35х15</param>
 </offer>
 </offers>
 </shop>
