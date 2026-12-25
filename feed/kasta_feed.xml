@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-25 12:21">
+<yml_catalog date="2026-12-25 12:26">
 <shop>
 <currencies>
 <currency id="UAH" rate="1"/>
@@ -49757,6 +49757,76 @@
 <param name="Тканина">Віскоза</param>
 <param name="Рукав">Довгий</param>
 <param name="Виріз">V-подібний</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.25</param>
+<param name="Габарити в упаковці, см">30х25х4</param>
+</offer>
+<offer id="VS1099BLK4244" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>14</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>860</price>
+<old_price>1360</old_price>
+<price_promo>760</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/1099_black_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/1099_black_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/1099_black_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/1099_black_4.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/1099_black_5.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>1099</article>
+<name_ua>Лонгслів з мереживом і вирізом-краплею на зав'язці, приталений</name_ua>
+<name_ru>Лонгслив с кружевом и вырезом-капелькой на завязке, приталенный</name_ru>
+<description_ua>Кофта, яка однаково доречна вдень із джинсами і ввечері зі спідницею чи штанами.
+
+На грудях фігурний виріз-крапля, обрамлений турецьким мереживом, біля горловини тонка зав'язка. Силует приталений, рукави довгі. Віскоза м'яка, приємна на дотик і добре тягнеться.
+
+Тканина: віскоза, турецьке мереживо.</description_ua>
+<description_ru>Кофта, которая одинаково уместна днём с джинсами и вечером с юбкой или брюками.
+
+На груди фигурный вырез-капелька, обрамлённый турецким кружевом, у горловины тонкая завязка. Силуэт приталенный, рукава длинные. Вискоза мягкая, приятная на ощупь и хорошо тянется.
+
+Ткань: вискоза, турецкое кружево.</description_ru>
+<param name="Колір">Чорний</param>
+<param name="Розмір">42-44</param>
+<param name="Склад">віскоза, мереживо</param>
+<param name="Тканина">Віскоза</param>
+<param name="Рукав">Довгий</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.25</param>
+<param name="Габарити в упаковці, см">30х25х4</param>
+</offer>
+<offer id="VS1099BLK4648" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>14</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>860</price>
+<old_price>1360</old_price>
+<price_promo>760</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/1099_black_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/1099_black_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/1099_black_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/1099_black_4.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/1099_black_5.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>1099</article>
+<name_ua>Лонгслів з мереживом і вирізом-краплею на зав'язці, приталений</name_ua>
+<name_ru>Лонгслив с кружевом и вырезом-капелькой на завязке, приталенный</name_ru>
+<description_ua>Кофта, яка однаково доречна вдень із джинсами і ввечері зі спідницею чи штанами.
+
+На грудях фігурний виріз-крапля, обрамлений турецьким мереживом, біля горловини тонка зав'язка. Силует приталений, рукави довгі. Віскоза м'яка, приємна на дотик і добре тягнеться.
+
+Тканина: віскоза, турецьке мереживо.</description_ua>
+<description_ru>Кофта, которая одинаково уместна днём с джинсами и вечером с юбкой или брюками.
+
+На груди фигурный вырез-капелька, обрамлённый турецким кружевом, у горловины тонкая завязка. Силуэт приталенный, рукава длинные. Вискоза мягкая, приятная на ощупь и хорошо тянется.
+
+Ткань: вискоза, турецкое кружево.</description_ru>
+<param name="Колір">Чорний</param>
+<param name="Розмір">46-48</param>
+<param name="Склад">віскоза, мереживо</param>
+<param name="Тканина">Віскоза</param>
+<param name="Рукав">Довгий</param>
 <param name="Країна виробництва">Україна</param>
 <param name="Вага в упаковці, кг">0.25</param>
 <param name="Габарити в упаковці, см">30х25х4</param>
