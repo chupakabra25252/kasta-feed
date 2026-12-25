@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-25 12:35">
+<yml_catalog date="2026-12-25 12:47">
 <shop>
 <currencies>
 <currency id="UAH" rate="1"/>
@@ -49938,6 +49938,558 @@
 <param name="Комплектація">Сорочка, шорти</param>
 <param name="Країна виробництва">Україна</param>
 <param name="Вага в упаковці, кг">0.5</param>
+<param name="Габарити в упаковці, см">35х30х6</param>
+</offer>
+<offer id="VS536LBG42" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>2</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1420</price>
+<old_price>1920</old_price>
+<price_promo>1320</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/536_lightbeige_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/536_lightbeige_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/536_lightbeige_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/536_lightbeige_4.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/536_lightbeige_5.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/536_lightbeige_6.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>536</article>
+<name_ua>Сукня максі з об'ємними рукавами, приталена, з поясом-зав'язкою на спині</name_ua>
+<name_ru>Платье макси с объёмными рукавами, приталенное, с поясом-завязкой на спине</name_ru>
+<description_ua>Довга сукня з щільної костюмної тканини, яка тримає форму і красиво підкреслює силует.
+
+Ліф приталений, з рельєфними швами, спідниця розширюється донизу і м'яко драпується. Рукави об'ємні, зібрані на манжети. Ззаду пояс, яким можна сильніше підкреслити талію. Підійде і для офісу, і для свята.
+
+Заміри:
+42 (S): обхват грудей 82-85 см, талії 65-68 см, стегон 90-95 см.
+44 (M): обхват грудей 85-89 см, талії 69-72 см, стегон 96-100 см.
+Довжина по спинці 130 см.
+
+Тканина: щільна костюмка.</description_ua>
+<description_ru>Длинное платье из плотной костюмной ткани, которая держит форму и красиво подчёркивает силуэт.
+
+Лиф приталенный, с рельефными швами, юбка расширяется книзу и мягко драпируется. Рукава объёмные, собраны на манжеты. Сзади пояс, которым можно сильнее подчеркнуть талию. Подойдёт и для офиса, и для праздника.
+
+Замеры:
+42 (S): обхват груди 82-85 см, талии 65-68 см, бёдер 90-95 см.
+44 (M): обхват груди 85-89 см, талии 69-72 см, бёдер 96-100 см.
+Длина по спинке 130 см.
+
+Ткань: плотная костюмка.</description_ru>
+<param name="Колір">Світло-бежевий</param>
+<param name="Розмір">42</param>
+<param name="Склад">костюмна тканина</param>
+<param name="Тканина">Костюмна тканина</param>
+<param name="Довжина">Максі</param>
+<param name="Рукав">Довгий</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.6</param>
+<param name="Габарити в упаковці, см">35х30х6</param>
+</offer>
+<offer id="VS536LBG44" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>2</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1420</price>
+<old_price>1920</old_price>
+<price_promo>1320</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/536_lightbeige_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/536_lightbeige_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/536_lightbeige_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/536_lightbeige_4.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/536_lightbeige_5.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/536_lightbeige_6.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>536</article>
+<name_ua>Сукня максі з об'ємними рукавами, приталена, з поясом-зав'язкою на спині</name_ua>
+<name_ru>Платье макси с объёмными рукавами, приталенное, с поясом-завязкой на спине</name_ru>
+<description_ua>Довга сукня з щільної костюмної тканини, яка тримає форму і красиво підкреслює силует.
+
+Ліф приталений, з рельєфними швами, спідниця розширюється донизу і м'яко драпується. Рукави об'ємні, зібрані на манжети. Ззаду пояс, яким можна сильніше підкреслити талію. Підійде і для офісу, і для свята.
+
+Заміри:
+42 (S): обхват грудей 82-85 см, талії 65-68 см, стегон 90-95 см.
+44 (M): обхват грудей 85-89 см, талії 69-72 см, стегон 96-100 см.
+Довжина по спинці 130 см.
+
+Тканина: щільна костюмка.</description_ua>
+<description_ru>Длинное платье из плотной костюмной ткани, которая держит форму и красиво подчёркивает силуэт.
+
+Лиф приталенный, с рельефными швами, юбка расширяется книзу и мягко драпируется. Рукава объёмные, собраны на манжеты. Сзади пояс, которым можно сильнее подчеркнуть талию. Подойдёт и для офиса, и для праздника.
+
+Замеры:
+42 (S): обхват груди 82-85 см, талии 65-68 см, бёдер 90-95 см.
+44 (M): обхват груди 85-89 см, талии 69-72 см, бёдер 96-100 см.
+Длина по спинке 130 см.
+
+Ткань: плотная костюмка.</description_ru>
+<param name="Колір">Світло-бежевий</param>
+<param name="Розмір">44</param>
+<param name="Склад">костюмна тканина</param>
+<param name="Тканина">Костюмна тканина</param>
+<param name="Довжина">Максі</param>
+<param name="Рукав">Довгий</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.6</param>
+<param name="Габарити в упаковці, см">35х30х6</param>
+</offer>
+<offer id="VS536KHK42" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>2</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1420</price>
+<old_price>1920</old_price>
+<price_promo>1320</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/536_khaki_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/536_khaki_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/536_khaki_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/536_khaki_4.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/536_khaki_5.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/536_khaki_6.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>536</article>
+<name_ua>Сукня максі з об'ємними рукавами, приталена, з поясом-зав'язкою на спині</name_ua>
+<name_ru>Платье макси с объёмными рукавами, приталенное, с поясом-завязкой на спине</name_ru>
+<description_ua>Довга сукня з щільної костюмної тканини, яка тримає форму і красиво підкреслює силует.
+
+Ліф приталений, з рельєфними швами, спідниця розширюється донизу і м'яко драпується. Рукави об'ємні, зібрані на манжети. Ззаду пояс, яким можна сильніше підкреслити талію. Підійде і для офісу, і для свята.
+
+Заміри:
+42 (S): обхват грудей 82-85 см, талії 65-68 см, стегон 90-95 см.
+44 (M): обхват грудей 85-89 см, талії 69-72 см, стегон 96-100 см.
+Довжина по спинці 130 см.
+
+Тканина: щільна костюмка.</description_ua>
+<description_ru>Длинное платье из плотной костюмной ткани, которая держит форму и красиво подчёркивает силуэт.
+
+Лиф приталенный, с рельефными швами, юбка расширяется книзу и мягко драпируется. Рукава объёмные, собраны на манжеты. Сзади пояс, которым можно сильнее подчеркнуть талию. Подойдёт и для офиса, и для праздника.
+
+Замеры:
+42 (S): обхват груди 82-85 см, талии 65-68 см, бёдер 90-95 см.
+44 (M): обхват груди 85-89 см, талии 69-72 см, бёдер 96-100 см.
+Длина по спинке 130 см.
+
+Ткань: плотная костюмка.</description_ru>
+<param name="Колір">Хакі</param>
+<param name="Розмір">42</param>
+<param name="Склад">костюмна тканина</param>
+<param name="Тканина">Костюмна тканина</param>
+<param name="Довжина">Максі</param>
+<param name="Рукав">Довгий</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.6</param>
+<param name="Габарити в упаковці, см">35х30х6</param>
+</offer>
+<offer id="VS536KHK44" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>2</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1420</price>
+<old_price>1920</old_price>
+<price_promo>1320</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/536_khaki_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/536_khaki_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/536_khaki_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/536_khaki_4.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/536_khaki_5.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/536_khaki_6.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>536</article>
+<name_ua>Сукня максі з об'ємними рукавами, приталена, з поясом-зав'язкою на спині</name_ua>
+<name_ru>Платье макси с объёмными рукавами, приталенное, с поясом-завязкой на спине</name_ru>
+<description_ua>Довга сукня з щільної костюмної тканини, яка тримає форму і красиво підкреслює силует.
+
+Ліф приталений, з рельєфними швами, спідниця розширюється донизу і м'яко драпується. Рукави об'ємні, зібрані на манжети. Ззаду пояс, яким можна сильніше підкреслити талію. Підійде і для офісу, і для свята.
+
+Заміри:
+42 (S): обхват грудей 82-85 см, талії 65-68 см, стегон 90-95 см.
+44 (M): обхват грудей 85-89 см, талії 69-72 см, стегон 96-100 см.
+Довжина по спинці 130 см.
+
+Тканина: щільна костюмка.</description_ua>
+<description_ru>Длинное платье из плотной костюмной ткани, которая держит форму и красиво подчёркивает силуэт.
+
+Лиф приталенный, с рельефными швами, юбка расширяется книзу и мягко драпируется. Рукава объёмные, собраны на манжеты. Сзади пояс, которым можно сильнее подчеркнуть талию. Подойдёт и для офиса, и для праздника.
+
+Замеры:
+42 (S): обхват груди 82-85 см, талии 65-68 см, бёдер 90-95 см.
+44 (M): обхват груди 85-89 см, талии 69-72 см, бёдер 96-100 см.
+Длина по спинке 130 см.
+
+Ткань: плотная костюмка.</description_ru>
+<param name="Колір">Хакі</param>
+<param name="Розмір">44</param>
+<param name="Склад">костюмна тканина</param>
+<param name="Тканина">Костюмна тканина</param>
+<param name="Довжина">Максі</param>
+<param name="Рукав">Довгий</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.6</param>
+<param name="Габарити в упаковці, см">35х30х6</param>
+</offer>
+<offer id="VS536CHO42" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>2</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1420</price>
+<old_price>1920</old_price>
+<price_promo>1320</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/536_chocolate_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/536_chocolate_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/536_chocolate_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/536_chocolate_4.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/536_chocolate_5.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/536_chocolate_6.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>536</article>
+<name_ua>Сукня максі з об'ємними рукавами, приталена, з поясом-зав'язкою на спині</name_ua>
+<name_ru>Платье макси с объёмными рукавами, приталенное, с поясом-завязкой на спине</name_ru>
+<description_ua>Довга сукня з щільної костюмної тканини, яка тримає форму і красиво підкреслює силует.
+
+Ліф приталений, з рельєфними швами, спідниця розширюється донизу і м'яко драпується. Рукави об'ємні, зібрані на манжети. Ззаду пояс, яким можна сильніше підкреслити талію. Підійде і для офісу, і для свята.
+
+Заміри:
+42 (S): обхват грудей 82-85 см, талії 65-68 см, стегон 90-95 см.
+44 (M): обхват грудей 85-89 см, талії 69-72 см, стегон 96-100 см.
+Довжина по спинці 130 см.
+
+Тканина: щільна костюмка.</description_ua>
+<description_ru>Длинное платье из плотной костюмной ткани, которая держит форму и красиво подчёркивает силуэт.
+
+Лиф приталенный, с рельефными швами, юбка расширяется книзу и мягко драпируется. Рукава объёмные, собраны на манжеты. Сзади пояс, которым можно сильнее подчеркнуть талию. Подойдёт и для офиса, и для праздника.
+
+Замеры:
+42 (S): обхват груди 82-85 см, талии 65-68 см, бёдер 90-95 см.
+44 (M): обхват груди 85-89 см, талии 69-72 см, бёдер 96-100 см.
+Длина по спинке 130 см.
+
+Ткань: плотная костюмка.</description_ru>
+<param name="Колір">Шоколадний</param>
+<param name="Розмір">42</param>
+<param name="Склад">костюмна тканина</param>
+<param name="Тканина">Костюмна тканина</param>
+<param name="Довжина">Максі</param>
+<param name="Рукав">Довгий</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.6</param>
+<param name="Габарити в упаковці, см">35х30х6</param>
+</offer>
+<offer id="VS536CHO44" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>2</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1420</price>
+<old_price>1920</old_price>
+<price_promo>1320</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/536_chocolate_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/536_chocolate_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/536_chocolate_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/536_chocolate_4.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/536_chocolate_5.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/536_chocolate_6.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>536</article>
+<name_ua>Сукня максі з об'ємними рукавами, приталена, з поясом-зав'язкою на спині</name_ua>
+<name_ru>Платье макси с объёмными рукавами, приталенное, с поясом-завязкой на спине</name_ru>
+<description_ua>Довга сукня з щільної костюмної тканини, яка тримає форму і красиво підкреслює силует.
+
+Ліф приталений, з рельєфними швами, спідниця розширюється донизу і м'яко драпується. Рукави об'ємні, зібрані на манжети. Ззаду пояс, яким можна сильніше підкреслити талію. Підійде і для офісу, і для свята.
+
+Заміри:
+42 (S): обхват грудей 82-85 см, талії 65-68 см, стегон 90-95 см.
+44 (M): обхват грудей 85-89 см, талії 69-72 см, стегон 96-100 см.
+Довжина по спинці 130 см.
+
+Тканина: щільна костюмка.</description_ua>
+<description_ru>Длинное платье из плотной костюмной ткани, которая держит форму и красиво подчёркивает силуэт.
+
+Лиф приталенный, с рельефными швами, юбка расширяется книзу и мягко драпируется. Рукава объёмные, собраны на манжеты. Сзади пояс, которым можно сильнее подчеркнуть талию. Подойдёт и для офиса, и для праздника.
+
+Замеры:
+42 (S): обхват груди 82-85 см, талии 65-68 см, бёдер 90-95 см.
+44 (M): обхват груди 85-89 см, талии 69-72 см, бёдер 96-100 см.
+Длина по спинке 130 см.
+
+Ткань: плотная костюмка.</description_ru>
+<param name="Колір">Шоколадний</param>
+<param name="Розмір">44</param>
+<param name="Склад">костюмна тканина</param>
+<param name="Тканина">Костюмна тканина</param>
+<param name="Довжина">Максі</param>
+<param name="Рукав">Довгий</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.6</param>
+<param name="Габарити в упаковці, см">35х30х6</param>
+</offer>
+<offer id="VS536BRG42" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>2</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1420</price>
+<old_price>1920</old_price>
+<price_promo>1320</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/536_burgundy_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/536_burgundy_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/536_burgundy_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/536_burgundy_4.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/536_burgundy_5.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/536_burgundy_6.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>536</article>
+<name_ua>Сукня максі з об'ємними рукавами, приталена, з поясом-зав'язкою на спині</name_ua>
+<name_ru>Платье макси с объёмными рукавами, приталенное, с поясом-завязкой на спине</name_ru>
+<description_ua>Довга сукня з щільної костюмної тканини, яка тримає форму і красиво підкреслює силует.
+
+Ліф приталений, з рельєфними швами, спідниця розширюється донизу і м'яко драпується. Рукави об'ємні, зібрані на манжети. Ззаду пояс, яким можна сильніше підкреслити талію. Підійде і для офісу, і для свята.
+
+Заміри:
+42 (S): обхват грудей 82-85 см, талії 65-68 см, стегон 90-95 см.
+44 (M): обхват грудей 85-89 см, талії 69-72 см, стегон 96-100 см.
+Довжина по спинці 130 см.
+
+Тканина: щільна костюмка.</description_ua>
+<description_ru>Длинное платье из плотной костюмной ткани, которая держит форму и красиво подчёркивает силуэт.
+
+Лиф приталенный, с рельефными швами, юбка расширяется книзу и мягко драпируется. Рукава объёмные, собраны на манжеты. Сзади пояс, которым можно сильнее подчеркнуть талию. Подойдёт и для офиса, и для праздника.
+
+Замеры:
+42 (S): обхват груди 82-85 см, талии 65-68 см, бёдер 90-95 см.
+44 (M): обхват груди 85-89 см, талии 69-72 см, бёдер 96-100 см.
+Длина по спинке 130 см.
+
+Ткань: плотная костюмка.</description_ru>
+<param name="Колір">Бордовий</param>
+<param name="Розмір">42</param>
+<param name="Склад">костюмна тканина</param>
+<param name="Тканина">Костюмна тканина</param>
+<param name="Довжина">Максі</param>
+<param name="Рукав">Довгий</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.6</param>
+<param name="Габарити в упаковці, см">35х30х6</param>
+</offer>
+<offer id="VS536BRG44" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>2</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1420</price>
+<old_price>1920</old_price>
+<price_promo>1320</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/536_burgundy_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/536_burgundy_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/536_burgundy_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/536_burgundy_4.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/536_burgundy_5.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/536_burgundy_6.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>536</article>
+<name_ua>Сукня максі з об'ємними рукавами, приталена, з поясом-зав'язкою на спині</name_ua>
+<name_ru>Платье макси с объёмными рукавами, приталенное, с поясом-завязкой на спине</name_ru>
+<description_ua>Довга сукня з щільної костюмної тканини, яка тримає форму і красиво підкреслює силует.
+
+Ліф приталений, з рельєфними швами, спідниця розширюється донизу і м'яко драпується. Рукави об'ємні, зібрані на манжети. Ззаду пояс, яким можна сильніше підкреслити талію. Підійде і для офісу, і для свята.
+
+Заміри:
+42 (S): обхват грудей 82-85 см, талії 65-68 см, стегон 90-95 см.
+44 (M): обхват грудей 85-89 см, талії 69-72 см, стегон 96-100 см.
+Довжина по спинці 130 см.
+
+Тканина: щільна костюмка.</description_ua>
+<description_ru>Длинное платье из плотной костюмной ткани, которая держит форму и красиво подчёркивает силуэт.
+
+Лиф приталенный, с рельефными швами, юбка расширяется книзу и мягко драпируется. Рукава объёмные, собраны на манжеты. Сзади пояс, которым можно сильнее подчеркнуть талию. Подойдёт и для офиса, и для праздника.
+
+Замеры:
+42 (S): обхват груди 82-85 см, талии 65-68 см, бёдер 90-95 см.
+44 (M): обхват груди 85-89 см, талии 69-72 см, бёдер 96-100 см.
+Длина по спинке 130 см.
+
+Ткань: плотная костюмка.</description_ru>
+<param name="Колір">Бордовий</param>
+<param name="Розмір">44</param>
+<param name="Склад">костюмна тканина</param>
+<param name="Тканина">Костюмна тканина</param>
+<param name="Довжина">Максі</param>
+<param name="Рукав">Довгий</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.6</param>
+<param name="Габарити в упаковці, см">35х30х6</param>
+</offer>
+<offer id="VS536BLK42" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>2</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1420</price>
+<old_price>1920</old_price>
+<price_promo>1320</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/536_black_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/536_black_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/536_black_3.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>536</article>
+<name_ua>Сукня максі з об'ємними рукавами, приталена, з поясом-зав'язкою на спині</name_ua>
+<name_ru>Платье макси с объёмными рукавами, приталенное, с поясом-завязкой на спине</name_ru>
+<description_ua>Довга сукня з щільної костюмної тканини, яка тримає форму і красиво підкреслює силует.
+
+Ліф приталений, з рельєфними швами, спідниця розширюється донизу і м'яко драпується. Рукави об'ємні, зібрані на манжети. Ззаду пояс, яким можна сильніше підкреслити талію. Підійде і для офісу, і для свята.
+
+Заміри:
+42 (S): обхват грудей 82-85 см, талії 65-68 см, стегон 90-95 см.
+44 (M): обхват грудей 85-89 см, талії 69-72 см, стегон 96-100 см.
+Довжина по спинці 130 см.
+
+Тканина: щільна костюмка.</description_ua>
+<description_ru>Длинное платье из плотной костюмной ткани, которая держит форму и красиво подчёркивает силуэт.
+
+Лиф приталенный, с рельефными швами, юбка расширяется книзу и мягко драпируется. Рукава объёмные, собраны на манжеты. Сзади пояс, которым можно сильнее подчеркнуть талию. Подойдёт и для офиса, и для праздника.
+
+Замеры:
+42 (S): обхват груди 82-85 см, талии 65-68 см, бёдер 90-95 см.
+44 (M): обхват груди 85-89 см, талии 69-72 см, бёдер 96-100 см.
+Длина по спинке 130 см.
+
+Ткань: плотная костюмка.</description_ru>
+<param name="Колір">Чорний</param>
+<param name="Розмір">42</param>
+<param name="Склад">костюмна тканина</param>
+<param name="Тканина">Костюмна тканина</param>
+<param name="Довжина">Максі</param>
+<param name="Рукав">Довгий</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.6</param>
+<param name="Габарити в упаковці, см">35х30х6</param>
+</offer>
+<offer id="VS536BLK44" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>2</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1420</price>
+<old_price>1920</old_price>
+<price_promo>1320</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/536_black_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/536_black_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/536_black_3.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>536</article>
+<name_ua>Сукня максі з об'ємними рукавами, приталена, з поясом-зав'язкою на спині</name_ua>
+<name_ru>Платье макси с объёмными рукавами, приталенное, с поясом-завязкой на спине</name_ru>
+<description_ua>Довга сукня з щільної костюмної тканини, яка тримає форму і красиво підкреслює силует.
+
+Ліф приталений, з рельєфними швами, спідниця розширюється донизу і м'яко драпується. Рукави об'ємні, зібрані на манжети. Ззаду пояс, яким можна сильніше підкреслити талію. Підійде і для офісу, і для свята.
+
+Заміри:
+42 (S): обхват грудей 82-85 см, талії 65-68 см, стегон 90-95 см.
+44 (M): обхват грудей 85-89 см, талії 69-72 см, стегон 96-100 см.
+Довжина по спинці 130 см.
+
+Тканина: щільна костюмка.</description_ua>
+<description_ru>Длинное платье из плотной костюмной ткани, которая держит форму и красиво подчёркивает силуэт.
+
+Лиф приталенный, с рельефными швами, юбка расширяется книзу и мягко драпируется. Рукава объёмные, собраны на манжеты. Сзади пояс, которым можно сильнее подчеркнуть талию. Подойдёт и для офиса, и для праздника.
+
+Замеры:
+42 (S): обхват груди 82-85 см, талии 65-68 см, бёдер 90-95 см.
+44 (M): обхват груди 85-89 см, талии 69-72 см, бёдер 96-100 см.
+Длина по спинке 130 см.
+
+Ткань: плотная костюмка.</description_ru>
+<param name="Колір">Чорний</param>
+<param name="Розмір">44</param>
+<param name="Склад">костюмна тканина</param>
+<param name="Тканина">Костюмна тканина</param>
+<param name="Довжина">Максі</param>
+<param name="Рукав">Довгий</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.6</param>
+<param name="Габарити в упаковці, см">35х30х6</param>
+</offer>
+<offer id="VS536MLK42" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>2</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1420</price>
+<old_price>1920</old_price>
+<price_promo>1320</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/536_milk_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/536_milk_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/536_milk_3.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>536</article>
+<name_ua>Сукня максі з об'ємними рукавами, приталена, з поясом-зав'язкою на спині</name_ua>
+<name_ru>Платье макси с объёмными рукавами, приталенное, с поясом-завязкой на спине</name_ru>
+<description_ua>Довга сукня з щільної костюмної тканини, яка тримає форму і красиво підкреслює силует.
+
+Ліф приталений, з рельєфними швами, спідниця розширюється донизу і м'яко драпується. Рукави об'ємні, зібрані на манжети. Ззаду пояс, яким можна сильніше підкреслити талію. Підійде і для офісу, і для свята.
+
+Заміри:
+42 (S): обхват грудей 82-85 см, талії 65-68 см, стегон 90-95 см.
+44 (M): обхват грудей 85-89 см, талії 69-72 см, стегон 96-100 см.
+Довжина по спинці 130 см.
+
+Тканина: щільна костюмка.</description_ua>
+<description_ru>Длинное платье из плотной костюмной ткани, которая держит форму и красиво подчёркивает силуэт.
+
+Лиф приталенный, с рельефными швами, юбка расширяется книзу и мягко драпируется. Рукава объёмные, собраны на манжеты. Сзади пояс, которым можно сильнее подчеркнуть талию. Подойдёт и для офиса, и для праздника.
+
+Замеры:
+42 (S): обхват груди 82-85 см, талии 65-68 см, бёдер 90-95 см.
+44 (M): обхват груди 85-89 см, талии 69-72 см, бёдер 96-100 см.
+Длина по спинке 130 см.
+
+Ткань: плотная костюмка.</description_ru>
+<param name="Колір">Молочний</param>
+<param name="Розмір">42</param>
+<param name="Склад">костюмна тканина</param>
+<param name="Тканина">Костюмна тканина</param>
+<param name="Довжина">Максі</param>
+<param name="Рукав">Довгий</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.6</param>
+<param name="Габарити в упаковці, см">35х30х6</param>
+</offer>
+<offer id="VS536MLK44" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>2</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1420</price>
+<old_price>1920</old_price>
+<price_promo>1320</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/536_milk_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/536_milk_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/536_milk_3.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>536</article>
+<name_ua>Сукня максі з об'ємними рукавами, приталена, з поясом-зав'язкою на спині</name_ua>
+<name_ru>Платье макси с объёмными рукавами, приталенное, с поясом-завязкой на спине</name_ru>
+<description_ua>Довга сукня з щільної костюмної тканини, яка тримає форму і красиво підкреслює силует.
+
+Ліф приталений, з рельєфними швами, спідниця розширюється донизу і м'яко драпується. Рукави об'ємні, зібрані на манжети. Ззаду пояс, яким можна сильніше підкреслити талію. Підійде і для офісу, і для свята.
+
+Заміри:
+42 (S): обхват грудей 82-85 см, талії 65-68 см, стегон 90-95 см.
+44 (M): обхват грудей 85-89 см, талії 69-72 см, стегон 96-100 см.
+Довжина по спинці 130 см.
+
+Тканина: щільна костюмка.</description_ua>
+<description_ru>Длинное платье из плотной костюмной ткани, которая держит форму и красиво подчёркивает силуэт.
+
+Лиф приталенный, с рельефными швами, юбка расширяется книзу и мягко драпируется. Рукава объёмные, собраны на манжеты. Сзади пояс, которым можно сильнее подчеркнуть талию. Подойдёт и для офиса, и для праздника.
+
+Замеры:
+42 (S): обхват груди 82-85 см, талии 65-68 см, бёдер 90-95 см.
+44 (M): обхват груди 85-89 см, талии 69-72 см, бёдер 96-100 см.
+Длина по спинке 130 см.
+
+Ткань: плотная костюмка.</description_ru>
+<param name="Колір">Молочний</param>
+<param name="Розмір">44</param>
+<param name="Склад">костюмна тканина</param>
+<param name="Тканина">Костюмна тканина</param>
+<param name="Довжина">Максі</param>
+<param name="Рукав">Довгий</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.6</param>
 <param name="Габарити в упаковці, см">35х30х6</param>
 </offer>
 </offers>
