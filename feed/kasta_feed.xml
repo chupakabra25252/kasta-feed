@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-25 10:02">
+<yml_catalog date="2026-12-25 10:24">
 <shop>
 <currencies>
 <currency id="UAH" rate="1"/>
@@ -48635,6 +48635,125 @@
 <param name="Країна виробництва">Україна</param>
 <param name="Вага в упаковці, кг">0.9</param>
 <param name="Габарити в упаковці, см">40х30х10</param>
+</offer>
+<offer id="VS1360BLK4246" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>30</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1930</price>
+<old_price>2430</old_price>
+<price_promo>1830</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/1360_black_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/1360_black_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/1360_black_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/1360_black_4.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/1360_black_5.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>1360</article>
+<name_ua>Костюм трійка з альпаки: довгий кардиган, укорочений топ і спідниця міні</name_ua>
+<name_ru>Костюм тройка из альпаки: длинный кардиган, укороченный топ и юбка мини</name_ru>
+<description_ua>Пухнаста альпака робить цей комплект схожим на теплі обійми: тканина м'яка, ніжна й приємна до шкіри.
+
+У комплекті три речі. Кардиган довгий, вільного крою, з об'ємними рукавами. Топ укорочений, на широких бретелях. Спідниця міні тримається на зручній резинці.
+
+Носіть усе разом або комбінуйте окремо: кардиган пасує до джинсів, а топ зі спідницею — до жакета чи пальта.
+
+Тканина: альпака. Розмір: 42-46.</description_ua>
+<description_ru>Пушистая альпака делает этот комплект похожим на тёплые объятия: ткань мягкая, нежная и приятная к коже.
+
+В комплекте три вещи. Кардиган длинный, свободного кроя, с объёмными рукавами. Топ укороченный, на широких бретелях. Юбка мини держится на удобной резинке.
+
+Носите всё вместе или комбинируйте по отдельности: кардиган подходит к джинсам, а топ с юбкой — к жакету или пальто.
+
+Ткань: альпака. Размер: 42-46.</description_ru>
+<param name="Колір">Чорний</param>
+<param name="Розмір">42-46</param>
+<param name="Склад">альпака</param>
+<param name="Тканина">Альпака</param>
+<param name="Комплектація">Кардиган, топ, спідниця</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.7</param>
+<param name="Габарити в упаковці, см">35х30х8</param>
+</offer>
+<offer id="VS1360CHO4246" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>30</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1930</price>
+<old_price>2430</old_price>
+<price_promo>1830</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/1360_chocolate_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/1360_chocolate_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/1360_chocolate_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/1360_chocolate_4.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/1360_chocolate_5.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/1360_chocolate_6.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>1360</article>
+<name_ua>Костюм трійка з альпаки: довгий кардиган, укорочений топ і спідниця міні</name_ua>
+<name_ru>Костюм тройка из альпаки: длинный кардиган, укороченный топ и юбка мини</name_ru>
+<description_ua>Пухнаста альпака робить цей комплект схожим на теплі обійми: тканина м'яка, ніжна й приємна до шкіри.
+
+У комплекті три речі. Кардиган довгий, вільного крою, з об'ємними рукавами. Топ укорочений, на широких бретелях. Спідниця міні тримається на зручній резинці.
+
+Носіть усе разом або комбінуйте окремо: кардиган пасує до джинсів, а топ зі спідницею — до жакета чи пальта.
+
+Тканина: альпака. Розмір: 42-46.</description_ua>
+<description_ru>Пушистая альпака делает этот комплект похожим на тёплые объятия: ткань мягкая, нежная и приятная к коже.
+
+В комплекте три вещи. Кардиган длинный, свободного кроя, с объёмными рукавами. Топ укороченный, на широких бретелях. Юбка мини держится на удобной резинке.
+
+Носите всё вместе или комбинируйте по отдельности: кардиган подходит к джинсам, а топ с юбкой — к жакету или пальто.
+
+Ткань: альпака. Размер: 42-46.</description_ru>
+<param name="Колір">Шоколадний</param>
+<param name="Розмір">42-46</param>
+<param name="Склад">альпака</param>
+<param name="Тканина">Альпака</param>
+<param name="Комплектація">Кардиган, топ, спідниця</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.7</param>
+<param name="Габарити в упаковці, см">35х30х8</param>
+</offer>
+<offer id="VS1360WHT4246" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>30</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1930</price>
+<old_price>2430</old_price>
+<price_promo>1830</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/1360_white_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/1360_white_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/1360_white_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/1360_white_4.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/1360_white_5.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/1360_white_6.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>1360</article>
+<name_ua>Костюм трійка з альпаки: довгий кардиган, укорочений топ і спідниця міні</name_ua>
+<name_ru>Костюм тройка из альпаки: длинный кардиган, укороченный топ и юбка мини</name_ru>
+<description_ua>Пухнаста альпака робить цей комплект схожим на теплі обійми: тканина м'яка, ніжна й приємна до шкіри.
+
+У комплекті три речі. Кардиган довгий, вільного крою, з об'ємними рукавами. Топ укорочений, на широких бретелях. Спідниця міні тримається на зручній резинці.
+
+Носіть усе разом або комбінуйте окремо: кардиган пасує до джинсів, а топ зі спідницею — до жакета чи пальта.
+
+Тканина: альпака. Розмір: 42-46.</description_ua>
+<description_ru>Пушистая альпака делает этот комплект похожим на тёплые объятия: ткань мягкая, нежная и приятная к коже.
+
+В комплекте три вещи. Кардиган длинный, свободного кроя, с объёмными рукавами. Топ укороченный, на широких бретелях. Юбка мини держится на удобной резинке.
+
+Носите всё вместе или комбинируйте по отдельности: кардиган подходит к джинсам, а топ с юбкой — к жакету или пальто.
+
+Ткань: альпака. Размер: 42-46.</description_ru>
+<param name="Колір">Білий</param>
+<param name="Розмір">42-46</param>
+<param name="Склад">альпака</param>
+<param name="Тканина">Альпака</param>
+<param name="Комплектація">Кардиган, топ, спідниця</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.7</param>
+<param name="Габарити в упаковці, см">35х30х8</param>
 </offer>
 </offers>
 </shop>
