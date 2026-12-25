@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-25 12:47">
+<yml_catalog date="2026-12-25 13:28">
 <shop>
 <currencies>
 <currency id="UAH" rate="1"/>
@@ -50491,6 +50491,191 @@
 <param name="Країна виробництва">Україна</param>
 <param name="Вага в упаковці, кг">0.6</param>
 <param name="Габарити в упаковці, см">35х30х6</param>
+</offer>
+<offer id="VS765SPWD4246" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>57</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1030</price>
+<old_price>1530</old_price>
+<price_promo>930</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/765S_powder_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/765S_powder_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/765S_powder_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/765S_powder_4.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/765S_powder_5.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>765S</article>
+<name_ua>Велюрова піжама з футболкою і шортами в принт сердечка</name_ua>
+<name_ru>Велюровая пижама с футболкой и шортами в принт сердечки</name_ru>
+<description_ua>М'який велюр і грайливі сердечка — піжама, в якій приємно і спати, і проводити вихідні вдома.
+
+Футболка вільна, з коротким рукавом і круглим вирізом. Шорти широкі, на резинці із зав'язкою, не тиснуть і не заважають рухатися. Тканина ніжна на дотик і приємна до тіла.
+
+Тканина: велюр. Розмір: 42-46 (one size).</description_ua>
+<description_ru>Мягкий велюр и игривые сердечки — пижама, в которой приятно и спать, и проводить выходные дома.
+
+Футболка свободная, с коротким рукавом и круглым вырезом. Шорты широкие, на резинке с завязкой, не давят и не мешают двигаться. Ткань нежная на ощупь и приятная к телу.
+
+Ткань: велюр. Размер: 42-46 (one size).</description_ru>
+<param name="Колір">Пудровий</param>
+<param name="Розмір">42-46</param>
+<param name="Склад">велюр</param>
+<param name="Тканина">Велюр</param>
+<param name="Рукав">Короткий</param>
+<param name="Комплектація">Футболка, шорти</param>
+<param name="Принт">Сердечка</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.35</param>
+<param name="Габарити в упаковці, см">30х25х5</param>
+</offer>
+<offer id="VS765SMLK4246" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>57</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1030</price>
+<old_price>1530</old_price>
+<price_promo>930</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/765S_milk_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/765S_milk_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/765S_milk_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/765S_milk_4.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/765S_milk_5.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>765S</article>
+<name_ua>Велюрова піжама з футболкою і шортами в принт сердечка</name_ua>
+<name_ru>Велюровая пижама с футболкой и шортами в принт сердечки</name_ru>
+<description_ua>М'який велюр і грайливі сердечка — піжама, в якій приємно і спати, і проводити вихідні вдома.
+
+Футболка вільна, з коротким рукавом і круглим вирізом. Шорти широкі, на резинці із зав'язкою, не тиснуть і не заважають рухатися. Тканина ніжна на дотик і приємна до тіла.
+
+Тканина: велюр. Розмір: 42-46 (one size).</description_ua>
+<description_ru>Мягкий велюр и игривые сердечки — пижама, в которой приятно и спать, и проводить выходные дома.
+
+Футболка свободная, с коротким рукавом и круглым вырезом. Шорты широкие, на резинке с завязкой, не давят и не мешают двигаться. Ткань нежная на ощупь и приятная к телу.
+
+Ткань: велюр. Размер: 42-46 (one size).</description_ru>
+<param name="Колір">Молочний</param>
+<param name="Розмір">42-46</param>
+<param name="Склад">велюр</param>
+<param name="Тканина">Велюр</param>
+<param name="Рукав">Короткий</param>
+<param name="Комплектація">Футболка, шорти</param>
+<param name="Принт">Сердечка</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.35</param>
+<param name="Габарити в упаковці, см">30х25х5</param>
+</offer>
+<offer id="VS765SCHO4246" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>57</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1030</price>
+<old_price>1530</old_price>
+<price_promo>930</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/765S_chocolate_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/765S_chocolate_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/765S_chocolate_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/765S_chocolate_4.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/765S_chocolate_5.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>765S</article>
+<name_ua>Велюрова піжама з футболкою і шортами в принт сердечка</name_ua>
+<name_ru>Велюровая пижама с футболкой и шортами в принт сердечки</name_ru>
+<description_ua>М'який велюр і грайливі сердечка — піжама, в якій приємно і спати, і проводити вихідні вдома.
+
+Футболка вільна, з коротким рукавом і круглим вирізом. Шорти широкі, на резинці із зав'язкою, не тиснуть і не заважають рухатися. Тканина ніжна на дотик і приємна до тіла.
+
+Тканина: велюр. Розмір: 42-46 (one size).</description_ua>
+<description_ru>Мягкий велюр и игривые сердечки — пижама, в которой приятно и спать, и проводить выходные дома.
+
+Футболка свободная, с коротким рукавом и круглым вырезом. Шорты широкие, на резинке с завязкой, не давят и не мешают двигаться. Ткань нежная на ощупь и приятная к телу.
+
+Ткань: велюр. Размер: 42-46 (one size).</description_ru>
+<param name="Колір">Шоколадний</param>
+<param name="Розмір">42-46</param>
+<param name="Склад">велюр</param>
+<param name="Тканина">Велюр</param>
+<param name="Рукав">Короткий</param>
+<param name="Комплектація">Футболка, шорти</param>
+<param name="Принт">Сердечка</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.35</param>
+<param name="Габарити в упаковці, см">30х25х5</param>
+</offer>
+<offer id="VS765SNVY4246" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>57</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1030</price>
+<old_price>1530</old_price>
+<price_promo>930</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/765S_navy_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/765S_navy_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/765S_navy_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/765S_navy_4.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/765S_navy_5.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>765S</article>
+<name_ua>Велюрова піжама з футболкою і шортами в принт сердечка</name_ua>
+<name_ru>Велюровая пижама с футболкой и шортами в принт сердечки</name_ru>
+<description_ua>М'який велюр і грайливі сердечка — піжама, в якій приємно і спати, і проводити вихідні вдома.
+
+Футболка вільна, з коротким рукавом і круглим вирізом. Шорти широкі, на резинці із зав'язкою, не тиснуть і не заважають рухатися. Тканина ніжна на дотик і приємна до тіла.
+
+Тканина: велюр. Розмір: 42-46 (one size).</description_ua>
+<description_ru>Мягкий велюр и игривые сердечки — пижама, в которой приятно и спать, и проводить выходные дома.
+
+Футболка свободная, с коротким рукавом и круглым вырезом. Шорты широкие, на резинке с завязкой, не давят и не мешают двигаться. Ткань нежная на ощупь и приятная к телу.
+
+Ткань: велюр. Размер: 42-46 (one size).</description_ru>
+<param name="Колір">Темно-синій</param>
+<param name="Розмір">42-46</param>
+<param name="Склад">велюр</param>
+<param name="Тканина">Велюр</param>
+<param name="Рукав">Короткий</param>
+<param name="Комплектація">Футболка, шорти</param>
+<param name="Принт">Сердечка</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.35</param>
+<param name="Габарити в упаковці, см">30х25х5</param>
+</offer>
+<offer id="VS765LMLK4246" available="true">
+<currencyId>UAH</currencyId>
+<categoryId>57</categoryId>
+<stock_quantity>20</stock_quantity>
+<price>1030</price>
+<old_price>1530</old_price>
+<price_promo>930</price_promo>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/765L_milk_1.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/765L_milk_2.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/765L_milk_3.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/765L_milk_4.jpg</picture>
+<picture>https://chupakabra25252.github.io/kasta-feed/img/765L_milk_5.jpg</picture>
+<vendor>queensleep_7km</vendor>
+<article>765L</article>
+<name_ua>Велюрова піжама з футболкою і шортами в леопардовий принт</name_ua>
+<name_ru>Велюровая пижама с футболкой и шортами в леопардовый принт</name_ru>
+<description_ua>Леопардовий принт робить цю домашню піжаму помітною, а м'який велюр — затишною.
+
+У комплекті вільна футболка з коротким рукавом і широкі шорти на резинці. Нічого не тисне, рухатися легко, а тканина ніжна й приємна до шкіри.
+
+Тканина: велюр. Розмір: 42-46 (one size).</description_ua>
+<description_ru>Леопардовый принт делает эту домашнюю пижаму заметной, а мягкий велюр — уютной.
+
+В комплекте свободная футболка с коротким рукавом и широкие шорты на резинке. Ничего не давит, двигаться легко, а ткань нежная и приятная к коже.
+
+Ткань: велюр. Размер: 42-46 (one size).</description_ru>
+<param name="Колір">Молочний</param>
+<param name="Розмір">42-46</param>
+<param name="Склад">велюр</param>
+<param name="Тканина">Велюр</param>
+<param name="Рукав">Короткий</param>
+<param name="Комплектація">Футболка, шорти</param>
+<param name="Принт">Леопардовий</param>
+<param name="Країна виробництва">Україна</param>
+<param name="Вага в упаковці, кг">0.35</param>
+<param name="Габарити в упаковці, см">30х25х5</param>
 </offer>
 </offers>
 </shop>
